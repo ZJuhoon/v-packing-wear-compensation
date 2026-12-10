@@ -1,0 +1,58 @@
+{
+  "mu": 0.1,
+  "mesh_mm": 0.4,
+  "reference_temperature_C": 20,
+  "precompression_mm": 0.2,
+  "unloading_points_independently_rechecked": 14,
+  "source_case": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\mapdl_cases\\mu100_fkn100_mesh040_verify1130_unsym_fine_unload",
+  "independent_audit_csv": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\spring_rebound_recheck_20261203\\rebound_audit.csv",
+  "maximum_force_balance_fraction": 3.3653878632026583e-06,
+  "all_contact_stabilization_energies_zero": true,
+  "actual_wear_or_lifetime_simulated": false,
+  "four_stack_conversion_requires_equal_compression": true,
+  "different_mesh_from_primary_loading_curves": true,
+  "lookup": [
+    {
+      "rebound_travel_mm": 0,
+      "remaining_compression_mm": 0.2,
+      "single_stack_remaining_force_N": 57.788451595473,
+      "equal_four_stacks_remaining_force_N": 231.153806381892,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    },
+    {
+      "rebound_travel_mm": 0.02,
+      "remaining_compression_mm": 0.18000000000000002,
+      "single_stack_remaining_force_N": 52.259650186399085,
+      "equal_four_stacks_remaining_force_N": 209.03860074559634,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    },
+    {
+      "rebound_travel_mm": 0.05,
+      "remaining_compression_mm": 0.15000000000000002,
+      "single_stack_remaining_force_N": 43.86101580282331,
+      "equal_four_stacks_remaining_force_N": 175.44406321129324,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    },
+    {
+      "rebound_travel_mm": 0.1,
+      "remaining_compression_mm": 0.1,
+      "single_stack_remaining_force_N": 29.595700847104858,
+      "equal_four_stacks_remaining_force_N": 118.38280338841943,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    },
+    {
+      "rebound_travel_mm": 0.15,
+      "remaining_compression_mm": 0.05000000000000002,
+      "single_stack_remaining_force_N": 14.969368188144795,
+      "equal_four_stacks_remaining_force_N": 59.87747275257918,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    },
+    {
+      "rebound_travel_mm": 0.2,
+      "remaining_compression_mm": 0.0,
+      "single_stack_remaining_force_N": 8.5721975754626e-07,
+      "equal_four_stacks_remaining_force_N": 3.42887903018504e-06,
+      "method": "piecewise linear interpolation of independently checked unloading results"
+    }
+  ]
+}

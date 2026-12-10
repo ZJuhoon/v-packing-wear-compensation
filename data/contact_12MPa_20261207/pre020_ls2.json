@@ -1,0 +1,46 @@
+{
+  "pre020_LS2_12MPa": {
+    "R1": {
+      "n_total": 20,
+      "n_closed": 6,
+      "n_near": 1,
+      "A_closed_mm2": 103.6726,
+      "A_near_mm2": 120.9513,
+      "F_N_N": 307.999,
+      "p_avg_MPa": 2.9709,
+      "p_avg_near_MPa": 2.5465,
+      "p_max_MPa": 4.8684,
+      "max_gap_mm": 0.0,
+      "min_gap_mm": -0.17549,
+      "dA_unit_mm2": 17.2788
+    },
+    "R2": {
+      "n_total": 20,
+      "n_closed": 16,
+      "n_near": 1,
+      "A_closed_mm2": 276.4602,
+      "A_near_mm2": 293.7389,
+      "F_N_N": 502.986,
+      "p_avg_MPa": 1.8194,
+      "p_avg_near_MPa": 1.7124,
+      "p_max_MPa": 2.6637,
+      "max_gap_mm": 0.0,
+      "min_gap_mm": -0.01403,
+      "dA_unit_mm2": 17.2788
+    },
+    "R3": {
+      "n_total": 20,
+      "n_closed": 20,
+      "n_near": 0,
+      "A_closed_mm2": 345.5752,
+      "A_near_mm2": 345.5752,
+      "F_N_N": 584.038,
+      "p_avg_MPa": 1.69,
+      "p_avg_near_MPa": 1.69,
+      "p_max_MPa": 2.9447,
+      "max_gap_mm": 0.0,
+      "min_gap_mm": 0.0,
+      "dA_unit_mm2": 17.2788
+    }
+  }
+}

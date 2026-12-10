@@ -1,0 +1,17 @@
+/FILNAME,proof35inner
+RESUME,ring,db
+/POST1
+FILE,ring,rst
+SET,,,,,,,74
+/VIEW,1,1,1,1
+/EDGE,1,1
+/ESHAPE,1
+/DSCALE,1,1
+/TITLE,R3 Inner Lip to Shaft Contact Pressure at 35 MPa Mean
+ESEL,S,TYPE,,3
+ESEL,R,REAL,,3
+/SHOW,PNG
+PLNSOL,CONT,PRES
+/SHOW,CLOSE
+ALLSEL,ALL
+FINISH

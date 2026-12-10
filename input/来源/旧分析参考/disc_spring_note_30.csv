@@ -1,0 +1,9 @@
+﻿item,value,evidence
+排列口径(修正后),"4 个周向支承组, 每组 4 片轴向排列; 共 16 片","disc_spring_29.csv: sector 0~3, plate_order 0~3"
+串并联判定,"在片间朝向与受力接触确认前, 不认定每组 4 片为力学串联, 亦不给出总刚度","叠合/对合方向未能由 COM 判定, 待 GUI 剖面确认"
+单片轴向包络,1.000 mm/片(装配状态高度); 不得当作自由锥高 h0,disc_spring_29.csv stack_per_sector_z=1.0; h0 未取得
+外径,81.7252 mm (边圆 r=40.8626),measured_edge_radius_2_mm=40.8626
+另一组边圆半径,r=37.7017 mm,measured_edge_radius_1_mm=37.7017
+内径(待复核),"记录内径 56.7186 mm (r≈28.359); 边曲线未恢复内孔圆边, 由扇区径向切边表示, 待 GUI 测量复核",recorded_inner_diameter_23=56.7186; inner_radius_status
+材料,60Si2Mn,material_record
+缺失参数,片厚 t、自由锥高 h0、预压量、f–δ 曲线、真实预紧力均缺失; 不编造弹簧刚度,t/h0 字段未能从零件草图/特征/实体测量取得

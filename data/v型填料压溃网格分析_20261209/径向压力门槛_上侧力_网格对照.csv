@@ -1,0 +1,16 @@
+﻿mesh,upper_displacement_mm,upper_axial_force_N,inner_lip_area_weighted_pressure_MPa,inner_lip_max_element_average_pressure_MPa,packing_max_equivalent_plastic_strain,force_balance_residual_N,target_pressure_MPa,metric,bracket_idx_start,bracket_idx_end,status,last_valid_pressure_MPa,last_valid_force_N,last_valid_displacement_mm
+0.06 mm,-0.17211225232377952,12526.016036188927,22.0,31.449981259304693,0.05618650312858921,-3.9221554033715185,22.0,inner_lip_area_weighted_pressure_MPa,104,105,interpolated_between_converged_substeps,,,
+0.06 mm,-0.22857154262945295,21106.93986066997,35.0,45.07889284462242,0.20640094989393976,-6.29636476597498,35.0,inner_lip_area_weighted_pressure_MPa,131,132,interpolated_between_converged_substeps,,,
+0.06 mm,,,,,,,85.0,inner_lip_area_weighted_pressure_MPa,,,not_reached_in_valid_converged_results,61.295911506486114,36220.97,-0.33425
+0.06 mm,-0.18888028747433266,15160.656540041067,25.783739114085577,35.0,0.09731723207392198,-4.439412525667101,35.0,inner_lip_max_element_average_pressure_MPa,112,113,interpolated_between_converged_substeps,,,
+0.06 mm,,,,,,,85.0,inner_lip_max_element_average_pressure_MPa,,,not_reached_in_valid_converged_results,75.8823,36220.97,-0.33425
+0.08 mm,-0.1716043681290842,12429.72382081075,22.0,29.7948710053787,0.05172108358086624,-19.96455265538955,22.0,inner_lip_area_weighted_pressure_MPa,59,60,interpolated_between_converged_substeps,,,
+0.08 mm,-0.22827336757369776,20941.968413568466,35.0,42.788595624449606,0.17851243309707313,83.31399047021313,35.0,inner_lip_area_weighted_pressure_MPa,73,74,interpolated_between_converged_substeps,,,
+0.08 mm,,,,,,,85.0,inner_lip_area_weighted_pressure_MPa,,,not_reached_in_valid_converged_results,37.775711916897976,22732.48,-0.24
+0.08 mm,-0.19640167947624845,16278.844792935442,27.511504247684933,35.0,0.10361261416565164,-0.09225213154679546,35.0,inner_lip_max_element_average_pressure_MPa,65,66,interpolated_between_converged_substeps,,,
+0.08 mm,,,,,,,85.0,inner_lip_max_element_average_pressure_MPa,,,not_reached_in_valid_converged_results,45.9099,22732.48,-0.24
+0.08 mm延伸档,-0.1716043681290842,12429.72382081075,22.0,29.7948710053787,0.05172108358086624,-19.96455265538955,22.0,inner_lip_area_weighted_pressure_MPa,59,60,interpolated_between_converged_substeps,,,
+0.08 mm延伸档,-0.22827336757369776,20941.968413568466,35.0,42.788595624449606,0.17851243309707313,83.31399047021313,35.0,inner_lip_area_weighted_pressure_MPa,73,74,interpolated_between_converged_substeps,,,
+0.08 mm延伸档,,,,,,,85.0,inner_lip_area_weighted_pressure_MPa,,,not_reached_in_valid_converged_results,69.3971007536076,40980.26,-0.3661456
+0.08 mm延伸档,-0.19640167947624845,16278.844792935442,27.511504247684933,35.0,0.10361261416565164,-0.09225213154679546,35.0,inner_lip_max_element_average_pressure_MPa,65,66,interpolated_between_converged_substeps,,,
+0.08 mm延伸档,-0.3601498554316398,40250.152639405205,67.754211190638,85.0,0.49384886045022713,-184.14471850475002,85.0,inner_lip_max_element_average_pressure_MPa,123,124,interpolated_between_converged_substeps,,,

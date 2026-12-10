@@ -1,0 +1,198 @@
+﻿{
+  "created_for": "碟簧资料整理",
+  "date": "2026-12-07",
+  "files": [
+    {
+      "file": "02_曲线与数据/加载曲线原始数据_摩擦0和0.1和0.2.csv",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_force_displacement.csv",
+      "bytes": 2604,
+      "sha256": "2dbac338840f2ddd2de33d6cfb1673f73b9aa99a3171e6a40de8a883957e997a"
+    },
+    {
+      "file": "02_曲线与数据/加载力与压缩量曲线.png",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\disc_spring_force_curve.png",
+      "bytes": 55052,
+      "sha256": "62c88a3e8f18186b75a8ed8b07e40e6fe82a89256ec4de0a1fd2f4d9420bd938"
+    },
+    {
+      "file": "02_曲线与数据/加载力与压缩量曲线.pdf",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\disc_spring_force_curve.pdf",
+      "bytes": 26332,
+      "sha256": "d6ece0bb664c520548818cb37a93e23227ff5fc7b1ce1396d73aa04e3f924b1c"
+    },
+    {
+      "file": "02_曲线与数据/回弹行程与剩余弹力_查询数据.csv",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_rebound_capacity.csv",
+      "bytes": 892,
+      "sha256": "cb9d5305cad89e029d8480f07da5777f94ad0b8e5af877d1ac2ec04864d57e59"
+    },
+    {
+      "file": "02_曲线与数据/回弹原始计算点.csv",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_rebound_original_points.csv",
+      "bytes": 1031,
+      "sha256": "f900af896b6ce7e8bd9816af75c2d44de02dde4541208cdbb3eea9090e29c169"
+    },
+    {
+      "file": "02_曲线与数据/回弹行程与剩余弹力曲线.png",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_rebound_capacity.png",
+      "bytes": 42396,
+      "sha256": "9861b3b4c03a7220492d6adc13f23edce309b59ce0419db1df7de5f10bb1655f"
+    },
+    {
+      "file": "02_曲线与数据/回弹行程与剩余弹力曲线.pdf",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_rebound_capacity.pdf",
+      "bytes": 26845,
+      "sha256": "d5cac11269b90036e535bb030eebb1759a94cfffc6c7c9ae45248206aed44fb6"
+    },
+    {
+      "file": "03_限位组件承载/限位接触后的承载计算点.csv",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\original_stack_capacity_search_points.csv",
+      "bytes": 740,
+      "sha256": "80fac8a54814cb5207bd2424e33aee649be2587bb0de4891009c425a52fedf7e"
+    },
+    {
+      "file": "03_限位组件承载/原限位组件结果说明.txt",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\原限位组件_最新结果说明.txt",
+      "bytes": 1076,
+      "sha256": "34673bcaaa138601c21ac873e1251842c3ae3ca160d8765c9542d9c39b25667d"
+    },
+    {
+      "file": "05_计算核对记录/组件承载结果复核.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\spring_stack_numerical_review.json",
+      "bytes": 2594,
+      "sha256": "ef03131d805680ba12630df77fc61c61da6a4bf51a64d05562731c9b25c163f3"
+    },
+    {
+      "file": "05_计算核对记录/不同网格与接触刚度比较.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\capacity_verification_audit.json",
+      "bytes": 21364,
+      "sha256": "9c71a85093b78bfa351f9f436b683e698279e75ff39a5e38b59f298806c88271"
+    },
+    {
+      "file": "05_计算核对记录/原始组件几何尺寸.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\original_geometry_audit.json",
+      "bytes": 2720,
+      "sha256": "3fb83bb767d92d00179bafd53395eaac3c268b196c060ad5daff103adb483d57"
+    },
+    {
+      "file": "05_计算核对记录/接触与材料对应关系.csv",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\contact_materials.csv",
+      "bytes": 6506,
+      "sha256": "b1123d3242e871a8fa887aca796446f9a5b3c1b4891eff0fd07fb70dda525fba"
+    },
+    {
+      "file": "05_计算核对记录/回弹曲线独立核对.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\report_20261204\\spring_rebound_audit.json",
+      "bytes": 2648,
+      "sha256": "8172c7e80fff336cd9fa97383ba201fd3593285a8767564af8fb4e837175d879"
+    },
+    {
+      "file": "05_计算核对记录/精细网格工况与接触参数.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\reference\\reusable_spring\\case_settings.json",
+      "bytes": 1846,
+      "sha256": "1f6721c31ea16b907c794b595b9de0a35ce6a3331e8b91a6f68c53752c1968cb"
+    },
+    {
+      "file": "05_计算核对记录/精细网格有效计算记录.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\reference\\reusable_spring\\capacity_status.json",
+      "bytes": 27804,
+      "sha256": "c88d3fb3bdb83d16726c2feaba9177253b3bb8a43d5499b0b4b88ea2164003bd"
+    },
+    {
+      "file": "05_计算核对记录/19版与20版碟簧零件一致性.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\reference\\spring_geometry_reuse.json",
+      "bytes": 2231,
+      "sha256": "2ae45404ea85db2e84991d0cdf94fe381c4fd5081d03241a730ee2cf9fdcee9b"
+    },
+    {
+      "file": "05_计算核对记录/剩余弹力对应可补偿行程_条件示例.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\reference\\conditional_compensation_envelope.json",
+      "bytes": 1739,
+      "sha256": "cb6c944775c013368f3b22dde259dfe0f59b87789a3dee02b8bdf24f69eff637"
+    },
+    {
+      "file": "05_计算核对记录/应力变形截图与计算值核对.json",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Stop_MaxForce_20261204\\view_audit.json",
+      "bytes": 1223,
+      "sha256": "3decbf906f935d31bb75c52e0782579c59940bf6ec77f6d787f129d408cc0303"
+    },
+    {
+      "file": "04_截图与结构图/组件首次参考屈服_应力.png",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Stop_MaxForce_20261204\\original_stack_first_yield_stress.png",
+      "bytes": 527768,
+      "sha256": "6fbe788cc375666d91927dce767ff361fe09b25522ccece6d3befe601fc22317"
+    },
+    {
+      "file": "04_截图与结构图/组件首次参考屈服_变形.png",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Stop_MaxForce_20261204\\original_stack_first_yield_deformation.png",
+      "bytes": 478075,
+      "sha256": "b1cb0fd08eaf5528fb6e9c46770d16450afa61534c319dfaa57145e82a19690b"
+    },
+    {
+      "file": "04_截图与结构图/碟簧及上下垫圈截面与间隙.png",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\input_review\\spring_seat_clearance.png",
+      "bytes": 61256,
+      "sha256": "77657b8acd5ae1cbb6a49af2afc4c044ece7e541d954b328ac46fb4695faedc9"
+    },
+    {
+      "file": "01_原生CAD零件_单组/第1片碟簧.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_097_R00_DISC_0_0.SLDPRT",
+      "bytes": 55549,
+      "sha256": "e60744848749855b0e125c13b8820c2526be5fc9b660f952a7e11b25dd526ed6"
+    },
+    {
+      "file": "01_原生CAD零件_单组/第2片碟簧.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_098_R00_DISC_0_1.SLDPRT",
+      "bytes": 56425,
+      "sha256": "f06238f78574f6ba0bb1f74867d76517a61a664f24557e9daf30c5aef879015b"
+    },
+    {
+      "file": "01_原生CAD零件_单组/第3片碟簧.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_099_R00_DISC_0_2.SLDPRT",
+      "bytes": 54823,
+      "sha256": "42f64f3fe9eda09ca331016ba17aacede8b26f60518011cea7ade24136f78b86"
+    },
+    {
+      "file": "01_原生CAD零件_单组/第4片碟簧.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_100_R00_DISC_0_3.SLDPRT",
+      "bytes": 55343,
+      "sha256": "14bfb0068b5323a0126cc67b0bd4f957703cad276fce58ae0f10e940586545b1"
+    },
+    {
+      "file": "01_原生CAD零件_单组/上限位垫圈.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_096_R00_WASHER_TOP_0.SLDPRT",
+      "bytes": 55031,
+      "sha256": "53cc69abf1fb31910528895cecdb34ab7d6fd60fbcfe33cb32d17d5e3a53e1d4"
+    },
+    {
+      "file": "01_原生CAD零件_单组/下限位垫圈.SLDPRT",
+      "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-12-07\\v20-fea\\source\\model20\\01_原生CAD\\A22R03_R56_R55_R54_R53_G24_CTX_R00_095_R00_WASHER_MOVING_0.SLDPRT",
+      "bytes": 54047,
+      "sha256": "b8cfbe7846db80cc46923cce30b1b81c826ccfaa8c9fbae341f5a385c02bb610"
+    },
+    {
+      "file": "00_先看这里.txt",
+      "source": "本次整理说明，依据包内计算数据",
+      "bytes": 2047,
+      "sha256": "2fe8967671289c251d89b396dd180121dbeb366eb8b4baf831f8cc391da5452a"
+    },
+    {
+      "file": "材料与参数说明.txt",
+      "source": "本次整理说明，依据包内计算数据",
+      "bytes": 1904,
+      "sha256": "83b8a98ad0e8e99f8830d53ae65849ed7725978a3e58aedeb38818bf9873c949"
+    },
+    {
+      "file": "结果怎么理解.txt",
+      "source": "本次整理说明，依据包内计算数据",
+      "bytes": 1628,
+      "sha256": "b2f7cbcca4a580db91a059ad8764249fb8469d1c205555cf24fe0f955b217a15"
+    },
+    {
+      "file": "02_曲线与数据/数据列说明.txt",
+      "source": "本次整理说明，依据包内计算数据",
+      "bytes": 772,
+      "sha256": "3bea63dd10050332b1020682fce704dee79ffa32001b2a83bb26aa73affa292b"
+    }
+  ]
+}

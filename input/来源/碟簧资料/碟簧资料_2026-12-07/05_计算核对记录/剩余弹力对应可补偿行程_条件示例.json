@@ -1,0 +1,46 @@
+{
+  "baseline": "19.zip",
+  "assumptions": {
+    "initial_compression_mm": 0.2,
+    "steel_contact_friction_mu": 0.1,
+    "equal_independent_stacks": 4,
+    "reference_temperature_C": 20
+  },
+  "source_points": 15,
+  "maximum_audited_total_spring_force_at_release_start_N": 231.153806381892,
+  "conditional_design_examples_not_colleague_requirements": [
+    {
+      "example_required_total_remaining_force_N": 50.0,
+      "conditional_max_release_travel_mm": 0.15832765624387216,
+      "remaining_compression_mm": 0.041672343756127855
+    },
+    {
+      "example_required_total_remaining_force_N": 100.0,
+      "conditional_max_release_travel_mm": 0.11585980394434436,
+      "remaining_compression_mm": 0.08414019605565565
+    },
+    {
+      "example_required_total_remaining_force_N": 150.0,
+      "conditional_max_release_travel_mm": 0.07244920113204677,
+      "remaining_compression_mm": 0.12755079886795323
+    },
+    {
+      "example_required_total_remaining_force_N": 200.0,
+      "conditional_max_release_travel_mm": 0.028113564064336023,
+      "remaining_compression_mm": 0.171886435935664
+    },
+    {
+      "example_required_total_remaining_force_N": 230.0,
+      "conditional_max_release_travel_mm": 0.0010478220511680736,
+      "remaining_compression_mm": 0.19895217794883194
+    }
+  ],
+  "actual_wear_prediction": false,
+  "whole_assembly_qualification": false,
+  "method": "Inverse piecewise-linear interpolation of independently audited unloading points; no extrapolation",
+  "missing_final_inputs": [
+    "validated required sealing clamping force_N",
+    "validated required axial compensation travel_mm",
+    "transverse rod shear demand and its relation to gland force"
+  ]
+}

@@ -1,0 +1,37 @@
+﻿FEA_state,hcrit_case,wear_coef_ks,ring,FN_N,dV_mm3_per_cycle,dh_mm_per_cycle,N_first_leak_cycles
+eq21 steady,tight 1.5um w26,PCI 1.21e-7,R1,226.25,1.375e-05,3.979e-08,653446
+eq21 steady,tight 1.5um w26,PCI 1.21e-7,R2,95.08,5.779e-06,1.672e-08,1554925
+eq21 steady,tight 1.5um w26,PCI 1.21e-7,R3,100.78,6.125e-06,1.772e-08,1466980
+eq21 steady,tight 1.5um w26,Redco 2.42e-7,R1,226.25,2.750e-05,7.958e-08,326723
+eq21 steady,tight 1.5um w26,Redco 2.42e-7,R2,95.08,1.156e-05,3.344e-08,777462
+eq21 steady,tight 1.5um w26,Redco 2.42e-7,R3,100.78,1.225e-05,3.545e-08,733490
+eq21 steady,main 2.0um w27,PCI 1.21e-7,R1,226.25,1.375e-05,3.979e-08,678579
+eq21 steady,main 2.0um w27,PCI 1.21e-7,R2,95.08,5.779e-06,1.672e-08,1614729
+eq21 steady,main 2.0um w27,PCI 1.21e-7,R3,100.78,6.125e-06,1.772e-08,1523402
+eq21 steady,main 2.0um w27,Redco 2.42e-7,R1,226.25,2.750e-05,7.958e-08,339289
+eq21 steady,main 2.0um w27,Redco 2.42e-7,R2,95.08,1.156e-05,3.344e-08,807365
+eq21 steady,main 2.0um w27,Redco 2.42e-7,R3,100.78,1.225e-05,3.545e-08,761701
+eq21 steady,loose 5.0um w30,PCI 1.21e-7,R1,226.25,1.375e-05,3.979e-08,753977
+eq21 steady,loose 5.0um w30,PCI 1.21e-7,R2,95.08,5.779e-06,1.672e-08,1794144
+eq21 steady,loose 5.0um w30,PCI 1.21e-7,R3,100.78,6.125e-06,1.772e-08,1692669
+eq21 steady,loose 5.0um w30,Redco 2.42e-7,R1,226.25,2.750e-05,7.958e-08,376988
+eq21 steady,loose 5.0um w30,Redco 2.42e-7,R2,95.08,1.156e-05,3.344e-08,897072
+eq21 steady,loose 5.0um w30,Redco 2.42e-7,R3,100.78,1.225e-05,3.545e-08,846335
+eq27 first leak,tight 1.5um w26,PCI 1.21e-7,R1,192.78,1.172e-05,3.390e-08,766896
+eq27 first leak,tight 1.5um w26,PCI 1.21e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,tight 1.5um w26,PCI 1.21e-7,R3,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,tight 1.5um w26,Redco 2.42e-7,R1,192.78,2.343e-05,6.781e-08,383448
+eq27 first leak,tight 1.5um w26,Redco 2.42e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,tight 1.5um w26,Redco 2.42e-7,R3,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,main 2.0um w27,PCI 1.21e-7,R1,192.78,1.172e-05,3.390e-08,796392
+eq27 first leak,main 2.0um w27,PCI 1.21e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,main 2.0um w27,PCI 1.21e-7,R3,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,main 2.0um w27,Redco 2.42e-7,R1,192.78,2.343e-05,6.781e-08,398196
+eq27 first leak,main 2.0um w27,Redco 2.42e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,main 2.0um w27,Redco 2.42e-7,R3,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,loose 5.0um w30,PCI 1.21e-7,R1,192.78,1.172e-05,3.390e-08,884880
+eq27 first leak,loose 5.0um w30,PCI 1.21e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,loose 5.0um w30,PCI 1.21e-7,R3,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,loose 5.0um w30,Redco 2.42e-7,R1,192.78,2.343e-05,6.781e-08,442440
+eq27 first leak,loose 5.0um w30,Redco 2.42e-7,R2,0.0,0.000e+00,0.000e+00,inf
+eq27 first leak,loose 5.0um w30,Redco 2.42e-7,R3,0.0,0.000e+00,0.000e+00,inf

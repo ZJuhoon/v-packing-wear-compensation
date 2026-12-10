@@ -1,0 +1,133 @@
+{
+  "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\mapdl_cases\\reviewed_native_stack_mu100_1201\\case_model.db",
+  "mesh_units": "m; converted to mm",
+  "bodies": [
+    {
+      "mat": 1,
+      "nodes": 17410,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        16.0,
+        17.5,
+        30.5
+      ],
+      "bounding_max_mm": [
+        34.0,
+        35.5,
+        31.5
+      ],
+      "radius_min_mm": 4.999999995233816,
+      "radius_max_mm": 9.000000005311836,
+      "free_axial_extent_mm": 1.0
+    },
+    {
+      "mat": 2,
+      "nodes": 16467,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        16.0,
+        17.5,
+        29.5
+      ],
+      "bounding_max_mm": [
+        34.0,
+        35.5,
+        30.5
+      ],
+      "radius_min_mm": 4.999999995233816,
+      "radius_max_mm": 9.000000005311836,
+      "free_axial_extent_mm": 1.0
+    },
+    {
+      "mat": 3,
+      "nodes": 17781,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        16.0,
+        17.50086954,
+        28.5
+      ],
+      "bounding_max_mm": [
+        34.0,
+        35.49913046,
+        29.5
+      ],
+      "radius_min_mm": 4.999999995233816,
+      "radius_max_mm": 9.000000005296044,
+      "free_axial_extent_mm": 1.0
+    },
+    {
+      "mat": 4,
+      "nodes": 16533,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        16.0,
+        17.5,
+        27.5
+      ],
+      "bounding_max_mm": [
+        34.0,
+        35.5,
+        28.5
+      ],
+      "radius_min_mm": 4.999999995233816,
+      "radius_max_mm": 9.000000005311836,
+      "free_axial_extent_mm": 1.0
+    },
+    {
+      "mat": 5,
+      "nodes": 9938,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        19.0,
+        20.5,
+        28.299999999999997
+      ],
+      "bounding_max_mm": [
+        31.0,
+        32.5,
+        33.0
+      ],
+      "radius_min_mm": 3.2999999933525697,
+      "radius_max_mm": 6.000000006607064,
+      "free_axial_extent_mm": 4.700000000000003
+    },
+    {
+      "mat": 6,
+      "nodes": 6172,
+      "center_xy_mm": [
+        25.0,
+        26.5
+      ],
+      "bounding_min_mm": [
+        19.0,
+        20.5,
+        26.0
+      ],
+      "bounding_max_mm": [
+        31.0,
+        32.5,
+        28.1
+      ],
+      "radius_min_mm": 3.299999993701343,
+      "radius_max_mm": 6.000000006173489,
+      "free_axial_extent_mm": 2.1000000000000014
+    }
+  ],
+  "original_CAD_changed": false
+}

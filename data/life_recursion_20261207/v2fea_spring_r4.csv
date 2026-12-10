@@ -1,0 +1,20 @@
+phase,compression_or_travel_mm,remaining_compression_mm,four_stack_force_N,incr_vs_pre020_N,note
+loading,0.0,,0.0,-230.24,audited mu0.1
+loading,0.01,,12.1,-218.14,audited mu0.1
+loading,0.02,,23.91,-206.33,audited mu0.1
+loading,0.035,,41.44,-188.8,audited mu0.1
+loading,0.055,,64.5,-165.74,audited mu0.1
+loading,0.075,,87.1,-143.14,audited mu0.1
+loading,0.095,,109.32,-120.92,audited mu0.1
+loading,0.115,,131.3,-98.94,audited mu0.1
+loading,0.135,,153.24,-77.0,audited mu0.1
+loading,0.155,,175.43,-54.81,audited mu0.1
+loading,0.175,,198.29,-31.95,audited mu0.1
+loading,0.1875,,212.59,-17.65,audited mu0.1
+loading,0.2,,230.24,0.0,audited mu0.1
+unloading,0.0,0.2,231.15,0.91,released from 0.20 preload
+unloading,0.02,0.18,209.04,-21.2,released from 0.20 preload
+unloading,0.05,0.15,175.44,-54.8,released from 0.20 preload
+unloading,0.1,0.1,118.38,-111.86,released from 0.20 preload
+unloading,0.15,0.05,59.88,-170.36,released from 0.20 preload
+unloading,0.2,0.0,0.0,-230.24,released from 0.20 preload

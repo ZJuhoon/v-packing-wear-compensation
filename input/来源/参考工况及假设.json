@@ -1,0 +1,97 @@
+{
+  "purpose": "Design-stage comparison, not as-built or high-temperature qualification",
+  "source": "User explicitly confirmed three proposed conditions in this conversation on 2026-11-26",
+  "variants": [
+    "R57_V",
+    "R58_RECT"
+  ],
+  "geometry": "Original 3D geometry, no axisymmetric substitution and no geometry edits",
+  "temperature_reference_C": 20,
+  "fluid_pressure_MPa": 1,
+  "PTFE": {
+    "E_MPa": 500,
+    "nu": 0.42,
+    "seal_shaft_friction": 0.085,
+    "status": "Assumed reference parameters supplied and approved by user",
+    "other_contact_friction": 0.085,
+    "other_contact_status": "Assumed for housing, gland, support and packing/packing interfaces; explicitly approved on 2026-11-27"
+  },
+  "steel": {
+    "E_MPa": 206000,
+    "nu": 0.3,
+    "rho_kg_m3": 7850,
+    "constitutive_model": "Linear elastic from supplied workbook; no yield pass/fail"
+  },
+  "disc_washer_friction_cases": [
+    0,
+    0.1,
+    0.2
+  ],
+  "relative_stack_compression_mm": {
+    "start": 0,
+    "end": 0.2,
+    "interpretation": "Exploratory range, not a validated allowable stroke; inspect hard-stop contact"
+  },
+  "retained_geometry_gap_mm": 0.2,
+  "support_concept": "Lower split plates fixed; upper gland can move along four long bolts",
+  "outputs": [
+    "force-compression curves",
+    "gland deformation and stress",
+    "bolt forces and stresses",
+    "disc deformation and stress",
+    "end-face hard-stop contact",
+    "friction sensitivity",
+    "comparison of the two sealing geometries"
+  ],
+  "not_yet_available": [
+    "required sealing clamp force from colleague 1",
+    "wear compensation demand from colleague 2",
+    "yield strength of actual gland and disc material"
+  ],
+  "not_authorized": [
+    "Changing source CAD geometry",
+    "Claiming high-temperature qualification",
+    "Using specific wear coefficient to claim calibrated lifetime",
+    "Assuming the clearance equals useful compensation"
+  ],
+  "force_scope": [
+    "gland",
+    "split lower plates",
+    "four long bolts and their nuts",
+    "16 native disc springs",
+    "washers and guide sleeves",
+    "three packing rings",
+    "adjacent housing and shaft"
+  ],
+  "excluded_from_mesh": [
+    "side valves",
+    "collection cups",
+    "remote original-machine components"
+  ],
+  "shaft": {
+    "material": "2Cr13",
+    "E_MPa": 215000,
+    "nu": 0.3,
+    "nu_status": "reference assumption explicitly approved by user on 2026-11-26"
+  },
+  "thread_connection": {
+    "method": "bonded nut/bolt engagement on original smooth CAD surfaces",
+    "status": "explicitly approved by user on 2026-11-26",
+    "limitation": "No local thread stress or thread stripping qualification"
+  },
+  "pressure_direction": "From inside the machine along the shaft toward the added seal; leaked material collected by side cups. Explicitly confirmed by user on 2026-11-26.",
+  "static_reference_boundary": {
+    "shaft": "held in original location; no rotation or reciprocation",
+    "foundation": "lower split plates and connected original housing fixed",
+    "pressure": "1MPa on packing end facing into the machine",
+    "status": "explicitly approved on 2026-11-27"
+  },
+  "audit_20261127": {
+    "not_a_verified_solution": true,
+    "other_steel_contacts_mu": 0.1,
+    "other_steel_contacts_status": "Pending explicit confirmation; 71 pairs per full model",
+    "native_retainers_outside_scope": 32,
+    "retainer_scope_status": "Pending explicit confirmation",
+    "full_assembly_solve_status": "Paused for audit; no verified full result"
+  }
+}

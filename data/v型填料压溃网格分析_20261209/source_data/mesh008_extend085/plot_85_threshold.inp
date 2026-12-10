@@ -1,0 +1,22 @@
+/FILNAME,proof85
+RESUME,ring,db
+/POST1
+FILE,ring,rst
+SET,,,,,,,123
+/VIEW,1,1,1,1
+/EDGE,1,1
+/ESHAPE,1
+/DSCALE,1,1
+/TITLE,R3 Inner Lip Local Element Average Reaches 85 MPa
+ESEL,S,TYPE,,3
+ESEL,R,REAL,,3
+/SHOW,PNG
+PLESOL,CONT,PRES
+/SHOW,CLOSE
+/TITLE,Equivalent Plastic Strain at First Local 85 MPa
+ESEL,S,MAT,,1
+/SHOW,PNG
+PLNSOL,EPPL,EQV
+/SHOW,CLOSE
+ALLSEL,ALL
+FINISH

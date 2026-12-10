@@ -1,0 +1,23 @@
+/FILNAME,proof35
+RESUME,ring,db
+/POST1
+FILE,ring,rst
+SET,,,,,,,74
+/VIEW,1,1,1,1
+/EDGE,1,1
+/ESHAPE,1
+/DSCALE,1,1
+/TITLE,Single V Packing 0.08 mm Mesh - About 35 MPa Mean
+/SHOW,PNG
+EPLOT
+/SHOW,CLOSE
+/TITLE,Contact Pressure at About 35 MPa Mean - MPa
+/SHOW,PNG
+PLNSOL,CONT,PRES
+/SHOW,CLOSE
+/TITLE,Equivalent Plastic Strain at About 35 MPa Mean
+/SHOW,PNG
+PLNSOL,EPPL,EQV
+/SHOW,CLOSE
+ALLSEL,ALL
+FINISH

@@ -1,0 +1,30 @@
+{
+  "chosen_static_load_parameter": 3.0, 
+  "native_view_matches_solver": true, 
+  "load_parameter_is_not_physical_time": true, 
+  "expected_Umax_mm": 0.20676155081958, 
+  "active_body_names": [
+    "R57_R56_R55_R54_R53_G24_CTX_R00_100_R00_DISC_0_3", 
+    "R57_R56_R55_R54_R53_G24_CTX_R00_099_R00_DISC_0_2", 
+    "R57_R56_R55_R54_R53_G24_CTX_R00_098_R00_DISC_0_1", 
+    "R57_R56_R55_R54_R53_G24_CTX_R00_097_R00_DISC_0_0", 
+    "R57_R56_R55_R54_R53_G24_CTX_R00_096_R00_WASHER_TOP_0", 
+    "R57_R56_R55_R54_R53_G24_CTX_R00_095_R00_WASHER_MOVING_0"
+  ], 
+  "native_view_Umax": "0.20676155691035092 [mm]", 
+  "external_result_file": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\mapdl_cases\\V19_065_original_spring_mesh030_full\\file.rst", 
+  "review_only_no_new_solve": true, 
+  "display_units": "mm-N-MPa", 
+  "native_view_VM": "355.0068825323591 [MPa]", 
+  "source_RST_units": "m-N-Pa", 
+  "includes_stop_load_path": true, 
+  "scope": "Original four discs and both original stepped limit washers, ten original contacts", 
+  "force_N": 9203.6073982119, 
+  "expected_VM_MPa": 355.00688510696, 
+  "result_times": [
+    1.0, 
+    2.0, 
+    3.0
+  ], 
+  "chosen_result_set": 3
+}

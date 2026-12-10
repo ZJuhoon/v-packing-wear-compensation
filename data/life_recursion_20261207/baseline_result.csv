@@ -1,0 +1,12 @@
+item,value,unit,status
+circumference_per_turn,0.06912,m,source
+s1_plastification,0.1216,m,assumed_placeholder
+s2_injection,0.1,m,source
+s3_backoff,0.005,m,assumed_placeholder
+s_c_per_cycle,0.2266,m,assumed
+F_N_per_ring,1762.8,N,assumed_pn
+wear_depth_per_cycle,8.156e-06,mm/cycle,assumed
+wear_volume_per_cycle,1.1981e-03,mm3/cycle,assumed
+first_leak_cycles_per_ring,9809,cycle,conditional_assumed
+recompression_steps,2,-,conditional_placeholder
+conditional_total_cycles,29426,cycle,conditional_not_fea

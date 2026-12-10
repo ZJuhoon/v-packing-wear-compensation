@@ -1,0 +1,55 @@
+{
+  "baseline": "19.zip; original spring/washer geometry identity separately verified",
+  "source": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-25\\third-person-fea\\outputs\\V19_Spring_Capacity_20261204\\fine_mesh_preparation",
+  "physical_scope": "Original four discs and both original stepped washers, ten original contact pairs, original support/load faces",
+  "physical_geometry_changed": false,
+  "limit_washers_removed": false,
+  "flat_platens_added": false,
+  "upper_component": "_CM2459UZ_ZP",
+  "mu": 0.1,
+  "discs_reference_yield_MPa": 1375,
+  "washers_reference_yield_MPa": 355,
+  "original_units": "m-N-Pa",
+  "reference_temperature_C": 20,
+  "capacity_definition": "First local reaching approved reference yield among all original six parts; not fracture or actual whole-assembly allowable load",
+  "normal_contact_stiffness_N_per_m3": 1000000000000000.0,
+  "contact_penetration_tolerance_m": 5e-07,
+  "numerical_contact_formulation": "Retain original pure penalty, use explicit stiffness to audit penetration",
+  "initial_compression_targets_mm": [
+    0.2,
+    0.20707799300435,
+    0.212
+  ],
+  "sparse_memory_mode": "outofcore",
+  "newton_method": "full",
+  "restart_maximum_total_files": 4,
+  "solver_command_references": [
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/pdf/ANSYS_Mechanical_APDL_Contact_Technology_Guide.pdf#page=145",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/pdf/Ansys_Mechanical_APDL_Command_Reference.pdf#page=1662"
+  ],
+  "contact_roles": {
+    "stop_real": 17,
+    "upper_to_discs_reals": [
+      15,
+      21,
+      23,
+      25
+    ],
+    "lower_to_discs_reals": [
+      7,
+      19
+    ]
+  },
+  "contact_real_ids": [
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25
+  ]
+}

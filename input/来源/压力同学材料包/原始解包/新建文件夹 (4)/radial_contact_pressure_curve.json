@@ -1,0 +1,4122 @@
+[
+  {
+    "set_id": 1,
+    "time_s": 1.0,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596882925256594,
+        "interface_area_weighted_mean_pressure_MPa": 3.2284657222458057,
+        "maximum_contact_pressure_MPa": 12.84450626373291,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6927204457113,
+        "radial_inward_change_um": 0.0,
+        "axial_shortening_um": 0.0
+      },
+      {
+        "radial_inward_absolute_um": -19.66113747017137,
+        "interface_area_weighted_mean_pressure_MPa": 2.405759350951011,
+        "maximum_contact_pressure_MPa": 14.062592506408691,
+        "nominal_interface_active_area_fraction": 0.9961274855935177,
+        "interface_area_mm2": 345.87846420753004,
+        "radial_inward_change_um": 0.0,
+        "axial_shortening_um": 0.0
+      },
+      {
+        "radial_inward_absolute_um": -19.683073618801146,
+        "interface_area_weighted_mean_pressure_MPa": 2.131988961216706,
+        "maximum_contact_pressure_MPa": 15.559916496276855,
+        "nominal_interface_active_area_fraction": 0.9239121205853481,
+        "interface_area_mm2": 345.9463416113822,
+        "radial_inward_change_um": 0.0,
+        "axial_shortening_um": 0.0
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.0,
+      "interface_area_weighted_mean_pressure_MPa": 2.588593601022686,
+      "maximum_contact_pressure_MPa": 15.559916496276855,
+      "nominal_interface_active_area_fraction": 0.9733385295575748,
+      "interface_area_mm2": 1037.5175262646235
+    }
+  },
+  {
+    "set_id": 2,
+    "time_s": 1.025,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59688018385204,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289994415725123,
+        "maximum_contact_pressure_MPa": 12.852676391601562,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69291181055377,
+        "radial_inward_change_um": 2.741404554029714e-06,
+        "axial_shortening_um": -0.0001354152445506157
+      },
+      {
+        "radial_inward_absolute_um": -19.661137413667113,
+        "interface_area_weighted_mean_pressure_MPa": 2.405768328653964,
+        "maximum_contact_pressure_MPa": 14.06315803527832,
+        "nominal_interface_active_area_fraction": 0.9961274857604477,
+        "interface_area_mm2": 345.8784500511963,
+        "radial_inward_change_um": 5.6504255496747646e-08,
+        "axial_shortening_um": -5.03295540139892e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073203161065,
+        "interface_area_weighted_mean_pressure_MPa": 2.1319952199131578,
+        "maximum_contact_pressure_MPa": 15.562067031860352,
+        "nominal_interface_active_area_fraction": 0.9239121197666517,
+        "interface_area_mm2": 345.9463352163907,
+        "radial_inward_change_um": 4.156400805754856e-07,
+        "axial_shortening_um": 3.069643750991391e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013737855620102324,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887766353102264,
+      "maximum_contact_pressure_MPa": 15.562067031860352,
+      "nominal_interface_active_area_fraction": 0.9733385342515226,
+      "interface_area_mm2": 1037.5176970781408
+    }
+  },
+  {
+    "set_id": 3,
+    "time_s": 1.0499999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59688024232781,
+        "interface_area_weighted_mean_pressure_MPa": 3.2290130882844528,
+        "maximum_contact_pressure_MPa": 12.85299015045166,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6929181442511,
+        "radial_inward_change_um": 2.682928784025762e-06,
+        "axial_shortening_um": -0.00014347105546305694
+      },
+      {
+        "radial_inward_absolute_um": -19.661137569218702,
+        "interface_area_weighted_mean_pressure_MPa": 2.405763717476355,
+        "maximum_contact_pressure_MPa": 14.063152313232422,
+        "nominal_interface_active_area_fraction": 0.9961274857716882,
+        "interface_area_mm2": 345.8784476861202,
+        "radial_inward_change_um": -9.904733389021203e-08,
+        "axial_shortening_um": -8.385125250393033e-07
+      },
+      {
+        "radial_inward_absolute_um": -19.68307361983198,
+        "interface_area_weighted_mean_pressure_MPa": 2.1319917629148204,
+        "maximum_contact_pressure_MPa": 15.561942100524902,
+        "nominal_interface_active_area_fraction": 0.9239121195543593,
+        "interface_area_mm2": 345.9463338625377,
+        "radial_inward_change_um": -1.0308340847586805e-09,
+        "axial_shortening_um": 6.958524517014508e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013735104347108174,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887784972881382,
+      "maximum_contact_pressure_MPa": 15.561942100524902,
+      "nominal_interface_active_area_fraction": 0.9733385343597907,
+      "interface_area_mm2": 1037.517699692909
+    }
+  },
+  {
+    "set_id": 4,
+    "time_s": 1.0749999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59688035436541,
+        "interface_area_weighted_mean_pressure_MPa": 3.228992088906328,
+        "maximum_contact_pressure_MPa": 12.852643966674805,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69291099349516,
+        "radial_inward_change_um": 2.570891183495405e-06,
+        "axial_shortening_um": -0.00014214121775435462
+      },
+      {
+        "radial_inward_absolute_um": -19.661137566311186,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057623669553387,
+        "maximum_contact_pressure_MPa": 14.063124656677246,
+        "nominal_interface_active_area_fraction": 0.9961274857763843,
+        "interface_area_mm2": 345.87844874681383,
+        "radial_inward_change_um": -9.613981788447745e-08,
+        "axial_shortening_um": -3.793474638580374e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.68307361823447,
+        "interface_area_weighted_mean_pressure_MPa": 2.1319908819891036,
+        "maximum_contact_pressure_MPa": 15.561845779418945,
+        "nominal_interface_active_area_fraction": 0.9239121197452853,
+        "interface_area_mm2": 345.9463347975414,
+        "radial_inward_change_um": 5.666755953370739e-10,
+        "axial_shortening_um": 5.401101833141242e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00014053359055979375,
+      "interface_area_weighted_mean_pressure_MPa": 2.58877075148803,
+      "maximum_contact_pressure_MPa": 15.561845779418945,
+      "nominal_interface_active_area_fraction": 0.973338534220018,
+      "interface_area_mm2": 1037.5176945378503
+    }
+  },
+  {
+    "set_id": 5,
+    "time_s": 1.0999999999999996,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880351186428,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289883719830113,
+        "maximum_contact_pressure_MPa": 12.852579116821289,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69290944360716,
+        "radial_inward_change_um": 2.5740701659060505e-06,
+        "axial_shortening_um": -0.0001397945265215264
+      },
+      {
+        "radial_inward_absolute_um": -19.66113756079311,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057628003239278,
+        "maximum_contact_pressure_MPa": 14.063111305236816,
+        "nominal_interface_active_area_fraction": 0.996127485774238,
+        "interface_area_mm2": 345.8784490247847,
+        "radial_inward_change_um": -9.062174299856451e-08,
+        "axial_shortening_um": -3.4013792823972544e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.68307359193305,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991111377838,
+        "maximum_contact_pressure_MPa": 15.561784744262695,
+        "nominal_interface_active_area_fraction": 0.923912119727549,
+        "interface_area_mm2": 345.94633475110686,
+        "radial_inward_change_um": 2.6868097080523512e-08,
+        "axial_shortening_um": 5.324931232064678e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013787097457185898,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887697330119814,
+      "maximum_contact_pressure_MPa": 15.561784744262695,
+      "nominal_interface_active_area_fraction": 0.9733385341818782,
+      "interface_area_mm2": 1037.5176932194986
+    }
+  },
+  {
+    "set_id": 6,
+    "time_s": 1.1249999999999996,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59688035056679,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289886871300593,
+        "maximum_contact_pressure_MPa": 12.852583885192871,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.6929095660124,
+        "radial_inward_change_um": 2.574689805356911e-06,
+        "axial_shortening_um": -0.00013978615334003797
+      },
+      {
+        "radial_inward_absolute_um": -19.661137560099213,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057628342300497,
+        "maximum_contact_pressure_MPa": 14.063111305236816,
+        "nominal_interface_active_area_fraction": 0.9961274857738804,
+        "interface_area_mm2": 345.87844899016324,
+        "radial_inward_change_um": -8.99278447263896e-08,
+        "axial_shortening_um": -3.2935594720256978e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073589022765,
+        "interface_area_weighted_mean_pressure_MPa": 2.1319911328212067,
+        "maximum_contact_pressure_MPa": 15.561785697937012,
+        "nominal_interface_active_area_fraction": 0.923912119715924,
+        "interface_area_mm2": 345.94633469898315,
+        "radial_inward_change_um": 2.9778380650213876e-08,
+        "axial_shortening_um": 5.419786338473065e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.0001376599264735906,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887698565744643,
+      "maximum_contact_pressure_MPa": 15.561785697937012,
+      "nominal_interface_active_area_fraction": 0.9733385341827507,
+      "interface_area_mm2": 1037.517693255159
+    }
+  },
+  {
+    "set_id": 7,
+    "time_s": 1.1499999999999995,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880350288,
+        "interface_area_weighted_mean_pressure_MPa": 3.228988769225921,
+        "maximum_contact_pressure_MPa": 12.852584838867188,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6929095913686,
+        "radial_inward_change_um": 2.574968593904714e-06,
+        "axial_shortening_um": -0.00013981746291823194
+      },
+      {
+        "radial_inward_absolute_um": -19.66113756001872,
+        "interface_area_weighted_mean_pressure_MPa": 2.405762839542754,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739125,
+        "interface_area_mm2": 345.87844898978665,
+        "radial_inward_change_um": -8.984735089256901e-08,
+        "axial_shortening_um": -3.309777073939868e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073588986193,
+        "interface_area_weighted_mean_pressure_MPa": 2.1319911404709178,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.9239121197172216,
+        "interface_area_mm2": 345.94633470435826,
+        "radial_inward_change_um": 2.981495228482345e-08,
+        "axial_shortening_um": 5.405792802976039e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013772144718919577,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887698882633168,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341835814,
+      "interface_area_mm2": 1037.5176932855134
+    }
+  },
+  {
+    "set_id": 8,
+    "time_s": 1.1749999999999994,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880350321346,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289887510957533,
+        "maximum_contact_pressure_MPa": 12.852584838867188,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.69290958272563,
+        "radial_inward_change_um": 2.5749352481341248e-06,
+        "axial_shortening_um": -0.0001398132427983187
+      },
+      {
+        "radial_inward_absolute_um": -19.66113756007589,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057628349345537,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739026,
+        "interface_area_mm2": 345.87844898927926,
+        "radial_inward_change_um": -8.990452116108827e-08,
+        "axial_shortening_um": -3.309261347589354e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073589102726,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991134065031,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.9239121197171335,
+        "interface_area_mm2": 345.9463347039814,
+        "radial_inward_change_um": 2.9698419723445113e-08,
+        "axial_shortening_um": 5.406384822465027e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013771611932344302,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887698785452073,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341833332,
+      "interface_area_mm2": 1037.5176932759864
+    }
+  },
+  {
+    "set_id": 9,
+    "time_s": 1.1999999999999993,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59688035038422,
+        "interface_area_weighted_mean_pressure_MPa": 3.228988737367134,
+        "maximum_contact_pressure_MPa": 12.852584838867188,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69290957877445,
+        "radial_inward_change_um": 2.5748723722074374e-06,
+        "axial_shortening_um": -0.0001398160410963703
+      },
+      {
+        "radial_inward_absolute_um": -19.661137560105438,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057628335795394,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739296,
+        "interface_area_mm2": 345.87844899170756,
+        "radial_inward_change_um": -8.993406908075485e-08,
+        "axial_shortening_um": -3.316103211470356e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073589257987,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991134348242,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.923912119717937,
+        "interface_area_mm2": 345.9463347075899,
+        "radial_inward_change_um": 2.9543159030254174e-08,
+        "axial_shortening_um": 5.400657799442543e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013773148650839812,
+      "interface_area_weighted_mean_pressure_MPa": 2.588769873609193,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341833902,
+      "interface_area_mm2": 1037.5176932780719
+    }
+  },
+  {
+    "set_id": 10,
+    "time_s": 1.2249999999999992,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880350383064,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289887367111683,
+        "maximum_contact_pressure_MPa": 12.852583885192871,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6929095786302,
+        "radial_inward_change_um": 2.5748735303920967e-06,
+        "axial_shortening_um": -0.00013981388143503165
+      },
+      {
+        "radial_inward_absolute_um": -19.661137560102908,
+        "interface_area_weighted_mean_pressure_MPa": 2.405762833647564,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739222,
+        "interface_area_mm2": 345.87844899118613,
+        "radial_inward_change_um": -8.993153954861555e-08,
+        "axial_shortening_um": -3.31359338232029e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073589224215,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991133485042,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.9239121197176419,
+        "interface_area_mm2": 345.94633470629594,
+        "radial_inward_change_um": 2.957693112648485e-08,
+        "axial_shortening_um": 5.402965203710197e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013772450961364174,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887698731260573,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341833357,
+      "interface_area_mm2": 1037.5176932761124
+    }
+  },
+  {
+    "set_id": 11,
+    "time_s": 1.2499999999999991,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880350380236,
+        "interface_area_weighted_mean_pressure_MPa": 3.228988737866187,
+        "maximum_contact_pressure_MPa": 12.852583885192871,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.69290957914404,
+        "radial_inward_change_um": 2.574876358352185e-06,
+        "axial_shortening_um": -0.00013981445752628968
+      },
+      {
+        "radial_inward_absolute_um": -19.66113756009938,
+        "interface_area_weighted_mean_pressure_MPa": 2.4057628337664636,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739241,
+        "interface_area_mm2": 345.87844899131466,
+        "radial_inward_change_um": -8.99280117039325e-08,
+        "axial_shortening_um": -3.314101246904011e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.68307358922184,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991134151168,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.9239121197177136,
+        "interface_area_mm2": 345.9463347066092,
+        "radial_inward_change_um": 2.957930433922229e-08,
+        "axial_shortening_um": 5.402460229175787e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.0001377260985440179,
+      "interface_area_weighted_mean_pressure_MPa": 2.588769873772806,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341833616,
+      "interface_area_mm2": 1037.5176932770678
+    }
+  },
+  {
+    "set_id": 12,
+    "time_s": 1.274999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596880350378125,
+        "interface_area_weighted_mean_pressure_MPa": 3.2289887382544826,
+        "maximum_contact_pressure_MPa": 12.852584838867188,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.69290957918884,
+        "radial_inward_change_um": 2.57487846866411e-06,
+        "axial_shortening_um": -0.00013981420934894295
+      },
+      {
+        "radial_inward_absolute_um": -19.66113756009858,
+        "interface_area_weighted_mean_pressure_MPa": 2.405762833798472,
+        "maximum_contact_pressure_MPa": 14.063112258911133,
+        "nominal_interface_active_area_fraction": 0.9961274857739224,
+        "interface_area_mm2": 345.87844899117607,
+        "radial_inward_change_um": -8.992721234335477e-08,
+        "axial_shortening_um": -3.313709898492001e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.683073589215454,
+        "interface_area_weighted_mean_pressure_MPa": 2.131991134002957,
+        "maximum_contact_pressure_MPa": 15.561787605285645,
+        "nominal_interface_active_area_fraction": 0.9239121197176623,
+        "interface_area_mm2": 345.9463347063845,
+        "radial_inward_change_um": 2.9585692118416773e-08,
+        "axial_shortening_um": 5.40279368813068e-06
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": -0.00013772512555930427,
+      "interface_area_weighted_mean_pressure_MPa": 2.5887698738635856,
+      "maximum_contact_pressure_MPa": 15.561787605285645,
+      "nominal_interface_active_area_fraction": 0.9733385341833525,
+      "interface_area_mm2": 1037.5176932767495
+    }
+  },
+  {
+    "set_id": 13,
+    "time_s": 1.299999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596879903983847,
+        "interface_area_weighted_mean_pressure_MPa": 3.2290264055006292,
+        "maximum_contact_pressure_MPa": 12.852607727050781,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69290456835097,
+        "radial_inward_change_um": 3.0212727466505385e-06,
+        "axial_shortening_um": 4.581889481540535e-06
+      },
+      {
+        "radial_inward_absolute_um": -19.661136800431972,
+        "interface_area_weighted_mean_pressure_MPa": 2.405802764059717,
+        "maximum_contact_pressure_MPa": 14.063131332397461,
+        "nominal_interface_active_area_fraction": 0.9961274857001821,
+        "interface_area_mm2": 345.8784451169305,
+        "radial_inward_change_um": 6.697393963861487e-07,
+        "axial_shortening_um": 0.00018934129959735646
+      },
+      {
+        "radial_inward_absolute_um": -19.6830661671335,
+        "interface_area_weighted_mean_pressure_MPa": 2.132107400395996,
+        "maximum_contact_pressure_MPa": 15.56183910369873,
+        "nominal_interface_active_area_fraction": 0.9239121164698246,
+        "interface_area_mm2": 345.9463240112077,
+        "radial_inward_change_um": 7.4516676455971265e-06,
+        "axial_shortening_um": 0.0005456574801478153
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.0007395806692267123,
+      "interface_area_weighted_mean_pressure_MPa": 2.588834505662821,
+      "maximum_contact_pressure_MPa": 15.56183910369873,
+      "nominal_interface_active_area_fraction": 0.973338533371468,
+      "interface_area_mm2": 1037.517673696489
+    }
+  },
+  {
+    "set_id": 14,
+    "time_s": 1.3249999999999988,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596873180337937,
+        "interface_area_weighted_mean_pressure_MPa": 3.229605575378492,
+        "maximum_contact_pressure_MPa": 12.853845596313477,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.692843983662,
+        "radial_inward_change_um": 9.74491865690652e-06,
+        "axial_shortening_um": 0.0020207614244947825
+      },
+      {
+        "radial_inward_absolute_um": -19.661126863551665,
+        "interface_area_weighted_mean_pressure_MPa": 2.406301949762018,
+        "maximum_contact_pressure_MPa": 14.063446998596191,
+        "nominal_interface_active_area_fraction": 0.9961274849183657,
+        "interface_area_mm2": 345.878390549864,
+        "radial_inward_change_um": 1.0606619703423803e-05,
+        "axial_shortening_um": 0.0028761715051058706
+      },
+      {
+        "radial_inward_absolute_um": -19.682956059690245,
+        "interface_area_weighted_mean_pressure_MPa": 2.1341353917978703,
+        "maximum_contact_pressure_MPa": 15.590984344482422,
+        "nominal_interface_active_area_fraction": 0.9239119979492865,
+        "interface_area_mm2": 345.9458925492744,
+        "radial_inward_change_um": 0.00011755911090105542,
+        "axial_shortening_um": 0.007630731687871539
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.012527664617472192,
+      "interface_area_weighted_mean_pressure_MPa": 2.589870263009967,
+      "maximum_contact_pressure_MPa": 15.590984344482422,
+      "nominal_interface_active_area_fraction": 0.9733385113908262,
+      "interface_area_mm2": 1037.5171270828005
+    }
+  },
+  {
+    "set_id": 15,
+    "time_s": 1.3499999999999988,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596859957026215,
+        "interface_area_weighted_mean_pressure_MPa": 3.2307361482274337,
+        "maximum_contact_pressure_MPa": 12.857091903686523,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6927230409925,
+        "radial_inward_change_um": 2.296823037895024e-05,
+        "axial_shortening_um": 0.006004252402014645
+      },
+      {
+        "radial_inward_absolute_um": -19.661106860318007,
+        "interface_area_weighted_mean_pressure_MPa": 2.4072984755518063,
+        "maximum_contact_pressure_MPa": 14.06362247467041,
+        "nominal_interface_active_area_fraction": 0.9961274835421187,
+        "interface_area_mm2": 345.87829006300694,
+        "radial_inward_change_um": 3.060985336134081e-05,
+        "axial_shortening_um": 0.00822581597952586
+      },
+      {
+        "radial_inward_absolute_um": -19.68273552202293,
+        "interface_area_weighted_mean_pressure_MPa": 2.1381305563503807,
+        "maximum_contact_pressure_MPa": 15.702817916870117,
+        "nominal_interface_active_area_fraction": 0.924147058536689,
+        "interface_area_mm2": 345.9450827628557,
+        "radial_inward_change_um": 0.0003380967782149469,
+        "axial_shortening_um": 0.02187648792080152
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.036106556302342024,
+      "interface_area_weighted_mean_pressure_MPa": 2.591911604928367,
+      "maximum_contact_pressure_MPa": 15.702817916870117,
+      "nominal_interface_active_area_fraction": 0.9734169218261809,
+      "interface_area_mm2": 1037.5160958668553
+    }
+  },
+  {
+    "set_id": 16,
+    "time_s": 1.3749999999999987,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596841858149503,
+        "interface_area_weighted_mean_pressure_MPa": 3.23226458487414,
+        "maximum_contact_pressure_MPa": 12.861599922180176,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.6925589077605,
+        "radial_inward_change_um": 4.106710709095296e-05,
+        "axial_shortening_um": 0.011504056972834291
+      },
+      {
+        "radial_inward_absolute_um": -19.66107884503313,
+        "interface_area_weighted_mean_pressure_MPa": 2.4086625064294864,
+        "maximum_contact_pressure_MPa": 14.061769485473633,
+        "nominal_interface_active_area_fraction": 0.9961274812249172,
+        "interface_area_mm2": 345.8781546663035,
+        "radial_inward_change_um": 5.862513823728932e-05,
+        "axial_shortening_um": 0.015639127706166406
+      },
+      {
+        "radial_inward_absolute_um": -19.682440158558716,
+        "interface_area_weighted_mean_pressure_MPa": 2.143600213341465,
+        "maximum_contact_pressure_MPa": 15.835942268371582,
+        "nominal_interface_active_area_fraction": 0.9243849446424991,
+        "interface_area_mm2": 345.94397695701457,
+        "radial_inward_change_um": 0.0006334602424296065,
+        "axial_shortening_um": 0.041508477687572654
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.06865166236657336,
+      "interface_area_weighted_mean_pressure_MPa": 2.594699781822923,
+      "maximum_contact_pressure_MPa": 15.835942268371582,
+      "nominal_interface_active_area_fraction": 0.9734962860121437,
+      "interface_area_mm2": 1037.5146905310785
+    }
+  },
+  {
+    "set_id": 17,
+    "time_s": 1.3999999999999986,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596817328947612,
+        "interface_area_weighted_mean_pressure_MPa": 3.234299834851937,
+        "maximum_contact_pressure_MPa": 12.868253707885742,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.69234079535886,
+        "radial_inward_change_um": 6.559630898195223e-05,
+        "axial_shortening_um": 0.019051953712327825
+      },
+      {
+        "radial_inward_absolute_um": -19.661039642758784,
+        "interface_area_weighted_mean_pressure_MPa": 2.410514525551407,
+        "maximum_contact_pressure_MPa": 14.054205894470215,
+        "nominal_interface_active_area_fraction": 0.9961274777096918,
+        "interface_area_mm2": 345.87798134395257,
+        "radial_inward_change_um": 9.782741258490546e-05,
+        "axial_shortening_um": 0.025909179899993515
+      },
+      {
+        "radial_inward_absolute_um": -19.682049639596435,
+        "interface_area_weighted_mean_pressure_MPa": 2.1509962767698374,
+        "maximum_contact_pressure_MPa": 15.974562644958496,
+        "nominal_interface_active_area_fraction": 0.9246282282564924,
+        "interface_area_mm2": 345.9425328175349,
+        "radial_inward_change_um": 0.0010239792047102014,
+        "axial_shortening_um": 0.0685922908475467
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.11355342445986805,
+      "interface_area_weighted_mean_pressure_MPa": 2.598461952571164,
+      "maximum_contact_pressure_MPa": 15.974562644958496,
+      "nominal_interface_active_area_fraction": 0.9735774629862147,
+      "interface_area_mm2": 1037.5128549568462
+    }
+  },
+  {
+    "set_id": 18,
+    "time_s": 1.4249999999999985,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596789231205086,
+        "interface_area_weighted_mean_pressure_MPa": 3.2366155321315335,
+        "maximum_contact_pressure_MPa": 12.875865936279297,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.69210127896383,
+        "radial_inward_change_um": 9.369405150749799e-05,
+        "axial_shortening_um": 0.027782980094545953
+      },
+      {
+        "radial_inward_absolute_um": -19.660994487818964,
+        "interface_area_weighted_mean_pressure_MPa": 2.4126278408414543,
+        "maximum_contact_pressure_MPa": 14.044699668884277,
+        "nominal_interface_active_area_fraction": 0.9961274730803763,
+        "interface_area_mm2": 345.8777851462863,
+        "radial_inward_change_um": 0.00014298235240417512,
+        "axial_shortening_um": 0.03775180738700354
+      },
+      {
+        "radial_inward_absolute_um": -19.681620335141005,
+        "interface_area_weighted_mean_pressure_MPa": 2.1594075980050875,
+        "maximum_contact_pressure_MPa": 16.115467071533203,
+        "nominal_interface_active_area_fraction": 0.9254200070687558,
+        "interface_area_mm2": 345.94093689044706,
+        "radial_inward_change_um": 0.0014532836601404142,
+        "axial_shortening_um": 0.09954583675638243
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.1650806242379319,
+      "interface_area_weighted_mean_pressure_MPa": 2.6027432439302287,
+      "maximum_contact_pressure_MPa": 16.115467071533203,
+      "nominal_interface_active_area_fraction": 0.9738415320092153,
+      "interface_area_mm2": 1037.5108233156973
+    }
+  },
+  {
+    "set_id": 19,
+    "time_s": 1.4499999999999984,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596757078119513,
+        "interface_area_weighted_mean_pressure_MPa": 3.2392498571942965,
+        "maximum_contact_pressure_MPa": 12.8841552734375,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.69182846987974,
+        "radial_inward_change_um": 0.00012584713708108097,
+        "axial_shortening_um": 0.03791329167229535
+      },
+      {
+        "radial_inward_absolute_um": -19.66094224588303,
+        "interface_area_weighted_mean_pressure_MPa": 2.4150621120678806,
+        "maximum_contact_pressure_MPa": 14.031900405883789,
+        "nominal_interface_active_area_fraction": 0.9961274672405696,
+        "interface_area_mm2": 345.87756789166997,
+        "radial_inward_change_um": 0.00019522428833695926,
+        "axial_shortening_um": 0.05151903300945962
+      },
+      {
+        "radial_inward_absolute_um": -19.681159471944458,
+        "interface_area_weighted_mean_pressure_MPa": 2.168962151282243,
+        "maximum_contact_pressure_MPa": 16.254703521728516,
+        "nominal_interface_active_area_fraction": 0.9256077693654309,
+        "interface_area_mm2": 345.9391972377296,
+        "radial_inward_change_um": 0.0019141468566878928,
+        "axial_shortening_um": 0.13548313259813954
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.2249154572798945,
+      "interface_area_weighted_mean_pressure_MPa": 2.6076189226555715,
+      "maximum_contact_pressure_MPa": 16.254703521728516,
+      "nominal_interface_active_area_fraction": 0.9739042057811459,
+      "interface_area_mm2": 1037.5085935992793
+    }
+  },
+  {
+    "set_id": 20,
+    "time_s": 1.4749999999999983,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59672060674358,
+        "interface_area_weighted_mean_pressure_MPa": 3.2422429766437135,
+        "maximum_contact_pressure_MPa": 12.892969131469727,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6915150825251,
+        "radial_inward_change_um": 0.00016231851301284905,
+        "axial_shortening_um": 0.04948281571997681
+      },
+      {
+        "radial_inward_absolute_um": -19.66088452980206,
+        "interface_area_weighted_mean_pressure_MPa": 2.417835635569566,
+        "maximum_contact_pressure_MPa": 14.018209457397461,
+        "nominal_interface_active_area_fraction": 0.9961274590125382,
+        "interface_area_mm2": 345.8773236139539,
+        "radial_inward_change_um": 0.0002529403693074528,
+        "axial_shortening_um": 0.06720724696528645
+      },
+      {
+        "radial_inward_absolute_um": -19.680650221322328,
+        "interface_area_weighted_mean_pressure_MPa": 2.1795789455057735,
+        "maximum_contact_pressure_MPa": 16.390520095825195,
+        "nominal_interface_active_area_fraction": 0.9256072147939458,
+        "interface_area_mm2": 345.93732466121475,
+        "radial_inward_change_um": 0.0024233974788181456,
+        "axial_shortening_um": 0.17645707826186713
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.29314714094713035,
+      "interface_area_weighted_mean_pressure_MPa": 2.6130814548157844,
+      "maximum_contact_pressure_MPa": 16.390520095825195,
+      "nominal_interface_active_area_fraction": 0.9739040921810188,
+      "interface_area_mm2": 1037.5061633576936
+    }
+  },
+  {
+    "set_id": 21,
+    "time_s": 1.4999999999999982,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59667935049155,
+        "interface_area_weighted_mean_pressure_MPa": 3.2456669187062297,
+        "maximum_contact_pressure_MPa": 12.902166366577148,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6911670585664,
+        "radial_inward_change_um": 0.00020357476504528904,
+        "axial_shortening_um": 0.0626150664496351
+      },
+      {
+        "radial_inward_absolute_um": -19.660819588408277,
+        "interface_area_weighted_mean_pressure_MPa": 2.4209383365961914,
+        "maximum_contact_pressure_MPa": 14.004925727844238,
+        "nominal_interface_active_area_fraction": 0.9961274476938219,
+        "interface_area_mm2": 345.8770444752099,
+        "radial_inward_change_um": 0.0003178817630917763,
+        "axial_shortening_um": 0.08524944817716457
+      },
+      {
+        "radial_inward_absolute_um": -19.680080081233246,
+        "interface_area_weighted_mean_pressure_MPa": 2.1915343774471516,
+        "maximum_contact_pressure_MPa": 16.53173065185547,
+        "nominal_interface_active_area_fraction": 0.9256066075684953,
+        "interface_area_mm2": 345.93530188474836,
+        "radial_inward_change_um": 0.0029935375678995513,
+        "axial_shortening_um": 0.224253176678995
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.37211769130579464,
+      "interface_area_weighted_mean_pressure_MPa": 2.6192436488514583,
+      "maximum_contact_pressure_MPa": 16.53173065185547,
+      "nominal_interface_active_area_fraction": 0.9739039653696694,
+      "interface_area_mm2": 1037.5035134185246
+    }
+  },
+  {
+    "set_id": 22,
+    "time_s": 1.5249999999999981,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596636583532238,
+        "interface_area_weighted_mean_pressure_MPa": 3.2492218610266526,
+        "maximum_contact_pressure_MPa": 12.911517143249512,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.69081560493214,
+        "radial_inward_change_um": 0.0002463417243561139,
+        "axial_shortening_um": 0.0763384184769185
+      },
+      {
+        "radial_inward_absolute_um": -19.660752866686654,
+        "interface_area_weighted_mean_pressure_MPa": 2.4240993529371355,
+        "maximum_contact_pressure_MPa": 13.991728782653809,
+        "nominal_interface_active_area_fraction": 0.996127434911998,
+        "interface_area_mm2": 345.8767705070278,
+        "radial_inward_change_um": 0.00038460348471502925,
+        "axial_shortening_um": 0.10446866283212244
+      },
+      {
+        "radial_inward_absolute_um": -19.679490452635942,
+        "interface_area_weighted_mean_pressure_MPa": 2.2042217741503523,
+        "maximum_contact_pressure_MPa": 16.677587509155273,
+        "nominal_interface_active_area_fraction": 0.9258537075497535,
+        "interface_area_mm2": 345.93315850860785,
+        "radial_inward_change_um": 0.0035831661652032665,
+        "axial_shortening_um": 0.2752015892958405
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.4560086706048814,
+      "interface_area_weighted_mean_pressure_MPa": 2.6257130178574575,
+      "maximum_contact_pressure_MPa": 16.677587509155273,
+      "nominal_interface_active_area_fraction": 0.973986436554218,
+      "interface_area_mm2": 1037.5007446205677
+    }
+  },
+  {
+    "set_id": 23,
+    "time_s": 1.549999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59659007109904,
+        "interface_area_weighted_mean_pressure_MPa": 3.2530923987082225,
+        "maximum_contact_pressure_MPa": 12.921041488647461,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6904375062809,
+        "radial_inward_change_um": 0.00029285415755353483,
+        "axial_shortening_um": 0.09150408038148972
+      },
+      {
+        "radial_inward_absolute_um": -19.660679692574924,
+        "interface_area_weighted_mean_pressure_MPa": 2.42756943960785,
+        "maximum_contact_pressure_MPa": 13.978558540344238,
+        "nominal_interface_active_area_fraction": 0.9961274200541287,
+        "interface_area_mm2": 345.87649078457383,
+        "radial_inward_change_um": 0.00045777759644494154,
+        "axial_shortening_um": 0.12609387840126218
+      },
+      {
+        "radial_inward_absolute_um": -19.678867038547608,
+        "interface_area_weighted_mean_pressure_MPa": 2.2180749974530003,
+        "maximum_contact_pressure_MPa": 16.821012496948242,
+        "nominal_interface_active_area_fraction": 0.9265739930918366,
+        "interface_area_mm2": 345.93099390784397,
+        "radial_inward_change_um": 0.004206580253537595,
+        "axial_shortening_um": 0.33310596294463046
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.5507039217273824,
+      "interface_area_weighted_mean_pressure_MPa": 2.6327792696756505,
+      "maximum_contact_pressure_MPa": 16.821012496948242,
+      "nominal_interface_active_area_fraction": 0.9742266800364109,
+      "interface_area_mm2": 1037.4979221986987
+    }
+  },
+  {
+    "set_id": 24,
+    "time_s": 1.574999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596542221381988,
+        "interface_area_weighted_mean_pressure_MPa": 3.2570721460689573,
+        "maximum_contact_pressure_MPa": 12.93058967590332,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.69005054280296,
+        "radial_inward_change_um": 0.000340703874606163,
+        "axial_shortening_um": 0.10718736458838717
+      },
+      {
+        "radial_inward_absolute_um": -19.66060445337677,
+        "interface_area_weighted_mean_pressure_MPa": 2.431141437044447,
+        "maximum_contact_pressure_MPa": 13.965372085571289,
+        "nominal_interface_active_area_fraction": 0.9963568998025258,
+        "interface_area_mm2": 345.87621277023504,
+        "radial_inward_change_um": 0.0005330167945984954,
+        "axial_shortening_um": 0.1485465589430735
+      },
+      {
+        "radial_inward_absolute_um": -19.678259921422118,
+        "interface_area_weighted_mean_pressure_MPa": 2.2323187867746377,
+        "maximum_contact_pressure_MPa": 16.964073181152344,
+        "nominal_interface_active_area_fraction": 0.9274151426784553,
+        "interface_area_mm2": 345.9288543618426,
+        "radial_inward_change_um": 0.004813697379027815,
+        "axial_shortening_um": 0.3934710890239369
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.6492050125553976,
+      "interface_area_weighted_mean_pressure_MPa": 2.640046070161415,
+      "maximum_contact_pressure_MPa": 16.964073181152344,
+      "nominal_interface_active_area_fraction": 0.9745837278777751,
+      "interface_area_mm2": 1037.4951176748805
+    }
+  },
+  {
+    "set_id": 25,
+    "time_s": 1.5999999999999979,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596493578008936,
+        "interface_area_weighted_mean_pressure_MPa": 3.2611183383544877,
+        "maximum_contact_pressure_MPa": 12.9403657913208,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.68966152042253,
+        "radial_inward_change_um": 0.00038934724765837814,
+        "axial_shortening_um": 0.12316582328755851
+      },
+      {
+        "radial_inward_absolute_um": -19.6605282953367,
+        "interface_area_weighted_mean_pressure_MPa": 2.434784139451219,
+        "maximum_contact_pressure_MPa": 13.952343940734863,
+        "nominal_interface_active_area_fraction": 0.9965878357330004,
+        "interface_area_mm2": 345.8759311910976,
+        "radial_inward_change_um": 0.0006091748346683801,
+        "axial_shortening_um": 0.17142861873467063
+      },
+      {
+        "radial_inward_absolute_um": -19.67765315715858,
+        "interface_area_weighted_mean_pressure_MPa": 2.246679163480134,
+        "maximum_contact_pressure_MPa": 17.105125427246094,
+        "nominal_interface_active_area_fraction": 0.9277054298279066,
+        "interface_area_mm2": 345.9267794969619,
+        "radial_inward_change_um": 0.005420461642565044,
+        "axial_shortening_um": 0.4549252808101409
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.74951972283237,
+      "interface_area_weighted_mean_pressure_MPa": 2.6473974047488107,
+      "maximum_contact_pressure_MPa": 17.105125427246094,
+      "nominal_interface_active_area_fraction": 0.9747575847018254,
+      "interface_area_mm2": 1037.492372208482
+    }
+  },
+  {
+    "set_id": 26,
+    "time_s": 1.6249999999999978,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596444946394495,
+        "interface_area_weighted_mean_pressure_MPa": 3.2651646073932876,
+        "maximum_contact_pressure_MPa": 12.950089454650879,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6892761004471,
+        "radial_inward_change_um": 0.00043797886209873127,
+        "axial_shortening_um": 0.1391954273369826
+      },
+      {
+        "radial_inward_absolute_um": -19.660452740867772,
+        "interface_area_weighted_mean_pressure_MPa": 2.438423777109429,
+        "maximum_contact_pressure_MPa": 13.939181327819824,
+        "nominal_interface_active_area_fraction": 0.9965878198552538,
+        "interface_area_mm2": 345.87564940158825,
+        "radial_inward_change_um": 0.0006847293035967539,
+        "axial_shortening_um": 0.19441262229464956
+      },
+      {
+        "radial_inward_absolute_um": -19.677054684916577,
+        "interface_area_weighted_mean_pressure_MPa": 2.2610553913367677,
+        "maximum_contact_pressure_MPa": 17.246898651123047,
+        "nominal_interface_active_area_fraction": 0.9277047731797342,
+        "interface_area_mm2": 345.9247318224661,
+        "radial_inward_change_um": 0.006018933884568867,
+        "axial_shortening_um": 0.516451017710598
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.8500590673422301,
+      "interface_area_weighted_mean_pressure_MPa": 2.6547529966605006,
+      "maximum_contact_pressure_MPa": 17.246898651123047,
+      "nominal_interface_active_area_fraction": 0.9747574380251456,
+      "interface_area_mm2": 1037.4896573245014
+    }
+  },
+  {
+    "set_id": 27,
+    "time_s": 1.6499999999999977,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596396399896804,
+        "interface_area_weighted_mean_pressure_MPa": 3.269203288917281,
+        "maximum_contact_pressure_MPa": 12.95969009399414,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6888925993319,
+        "radial_inward_change_um": 0.00048652535978988,
+        "axial_shortening_um": 0.15524586127828657
+      },
+      {
+        "radial_inward_absolute_um": -19.660378095045946,
+        "interface_area_weighted_mean_pressure_MPa": 2.442057218289579,
+        "maximum_contact_pressure_MPa": 13.925893783569336,
+        "nominal_interface_active_area_fraction": 0.9968187127976448,
+        "interface_area_mm2": 345.8753676881015,
+        "radial_inward_change_um": 0.0007593751254226788,
+        "axial_shortening_um": 0.21743799638172628
+      },
+      {
+        "radial_inward_absolute_um": -19.676460162432058,
+        "interface_area_weighted_mean_pressure_MPa": 2.2754409119619825,
+        "maximum_contact_pressure_MPa": 17.388813018798828,
+        "nominal_interface_active_area_fraction": 0.9279486667842709,
+        "interface_area_mm2": 345.92270628111106,
+        "radial_inward_change_um": 0.0066134563690880555,
+        "axial_shortening_um": 0.5780307070714606
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 0.9507145647314735,
+      "interface_area_weighted_mean_pressure_MPa": 2.6621070627062906,
+      "maximum_contact_pressure_MPa": 17.388813018798828,
+      "nominal_interface_active_area_fraction": 0.9749158091652386,
+      "interface_area_mm2": 1037.4869665685444
+    }
+  },
+  {
+    "set_id": 28,
+    "time_s": 1.6749999999999976,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5963478642873,
+        "interface_area_weighted_mean_pressure_MPa": 3.2732403603383284,
+        "maximum_contact_pressure_MPa": 12.969307899475098,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6885106464325,
+        "radial_inward_change_um": 0.0005350609692946762,
+        "axial_shortening_um": 0.17131995047668397
+      },
+      {
+        "radial_inward_absolute_um": -19.660304175457128,
+        "interface_area_weighted_mean_pressure_MPa": 2.445690363916664,
+        "maximum_contact_pressure_MPa": 13.912625312805176,
+        "nominal_interface_active_area_fraction": 0.9968186978307851,
+        "interface_area_mm2": 345.87508352616703,
+        "radial_inward_change_um": 0.000833294714240651,
+        "axial_shortening_um": 0.24047750262955364
+      },
+      {
+        "radial_inward_absolute_um": -19.675875241821853,
+        "interface_area_weighted_mean_pressure_MPa": 2.2898306540190165,
+        "maximum_contact_pressure_MPa": 17.530363082885742,
+        "nominal_interface_active_area_fraction": 0.9279480186107446,
+        "interface_area_mm2": 345.9207090888663,
+        "radial_inward_change_um": 0.007198376979292931,
+        "axial_shortening_um": 0.6396714013659766
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.0514688544722142,
+      "interface_area_weighted_mean_pressure_MPa": 2.6694618693288072,
+      "maximum_contact_pressure_MPa": 17.530363082885742,
+      "nominal_interface_active_area_fraction": 0.9749156632393218,
+      "interface_area_mm2": 1037.4843032614658
+    }
+  },
+  {
+    "set_id": 29,
+    "time_s": 1.6999999999999975,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596293279936173,
+        "interface_area_weighted_mean_pressure_MPa": 3.2777965985021793,
+        "maximum_contact_pressure_MPa": 12.979544639587402,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6880713670089,
+        "radial_inward_change_um": 0.0005896453204208285,
+        "axial_shortening_um": 0.18931988202877842
+      },
+      {
+        "radial_inward_absolute_um": -19.66022130978971,
+        "interface_area_weighted_mean_pressure_MPa": 2.4499773593030545,
+        "maximum_contact_pressure_MPa": 13.899250030517578,
+        "nominal_interface_active_area_fraction": 0.9972919319765009,
+        "interface_area_mm2": 345.8747580080941,
+        "radial_inward_change_um": 0.0009161603816600916,
+        "axial_shortening_um": 0.2659516087077981
+      },
+      {
+        "radial_inward_absolute_um": -19.675241931035597,
+        "interface_area_weighted_mean_pressure_MPa": 2.3048783139815123,
+        "maximum_contact_pressure_MPa": 17.674936294555664,
+        "nominal_interface_active_area_fraction": 0.9283087389733972,
+        "interface_area_mm2": 345.9190362033772,
+        "radial_inward_change_um": 0.007831687765548878,
+        "axial_shortening_um": 0.7085725963706796
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.1638440871072562,
+      "interface_area_weighted_mean_pressure_MPa": 2.6774268426692207,
+      "maximum_contact_pressure_MPa": 17.674936294555664,
+      "nominal_interface_active_area_fraction": 0.9751937598673356,
+      "interface_area_mm2": 1037.4818655784802
+    }
+  },
+  {
+    "set_id": 30,
+    "time_s": 1.7249999999999974,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5962247225983,
+        "interface_area_weighted_mean_pressure_MPa": 3.283546696052358,
+        "maximum_contact_pressure_MPa": 12.993330955505371,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.68750770183857,
+        "radial_inward_change_um": 0.0006582026582933054,
+        "axial_shortening_um": 0.2116075476234604
+      },
+      {
+        "radial_inward_absolute_um": -19.660116975950693,
+        "interface_area_weighted_mean_pressure_MPa": 2.4557469360629933,
+        "maximum_contact_pressure_MPa": 13.887465476989746,
+        "nominal_interface_active_area_fraction": 0.9977321026101541,
+        "interface_area_mm2": 345.8743457706199,
+        "radial_inward_change_um": 0.0010204942206755163,
+        "axial_shortening_um": 0.29682214817550007
+      },
+      {
+        "radial_inward_absolute_um": -19.674533898713513,
+        "interface_area_weighted_mean_pressure_MPa": 2.3213117592638555,
+        "maximum_contact_pressure_MPa": 17.76998519897461,
+        "nominal_interface_active_area_fraction": 0.9291683592005167,
+        "interface_area_mm2": 345.91812549888533,
+        "radial_inward_change_um": 0.00853972008763293,
+        "axial_shortening_um": 0.7932174821198151
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.3016471779187757,
+      "interface_area_weighted_mean_pressure_MPa": 2.6867455831742877,
+      "maximum_contact_pressure_MPa": 17.76998519897461,
+      "nominal_interface_active_area_fraction": 0.9756271384027798,
+      "interface_area_mm2": 1037.4799789713438
+    }
+  },
+  {
+    "set_id": 31,
+    "time_s": 1.7499999999999973,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596149867016532,
+        "interface_area_weighted_mean_pressure_MPa": 3.2898119293825414,
+        "maximum_contact_pressure_MPa": 13.00978946685791,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.68688554909136,
+        "radial_inward_change_um": 0.000733058240061979,
+        "axial_shortening_um": 0.23591836483368225
+      },
+      {
+        "radial_inward_absolute_um": -19.660001999336863,
+        "interface_area_weighted_mean_pressure_MPa": 2.4621893020763275,
+        "maximum_contact_pressure_MPa": 13.87602424621582,
+        "nominal_interface_active_area_fraction": 0.997961633755274,
+        "interface_area_mm2": 345.8738888501189,
+        "radial_inward_change_um": 0.00113547083450527,
+        "axial_shortening_um": 0.33022806558094187
+      },
+      {
+        "radial_inward_absolute_um": -19.673822826416394,
+        "interface_area_weighted_mean_pressure_MPa": 2.3383926881586135,
+        "maximum_contact_pressure_MPa": 17.833036422729492,
+        "nominal_interface_active_area_fraction": 0.9291679384150278,
+        "interface_area_mm2": 345.9175683733714,
+        "radial_inward_change_um": 0.00925079238475135,
+        "axial_shortening_um": 0.8854247393847505
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.4515711697993745,
+      "interface_area_weighted_mean_pressure_MPa": 2.696675994236123,
+      "maximum_contact_pressure_MPa": 17.833036422729492,
+      "nominal_interface_active_area_fraction": 0.9757035196523266,
+      "interface_area_mm2": 1037.4783427725815
+    }
+  },
+  {
+    "set_id": 32,
+    "time_s": 1.7749999999999972,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.596068980273902,
+        "interface_area_weighted_mean_pressure_MPa": 3.296561843253645,
+        "maximum_contact_pressure_MPa": 13.028346061706543,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.68621366111813,
+        "radial_inward_change_um": 0.0008139449826920497,
+        "axial_shortening_um": 0.26216338686129925
+      },
+      {
+        "radial_inward_absolute_um": -19.65987625357808,
+        "interface_area_weighted_mean_pressure_MPa": 2.469269843765063,
+        "maximum_contact_pressure_MPa": 13.867644309997559,
+        "nominal_interface_active_area_fraction": 0.9981928818235676,
+        "interface_area_mm2": 345.87339630716497,
+        "radial_inward_change_um": 0.0012612165932885944,
+        "axial_shortening_um": 0.36617485265015226
+      },
+      {
+        "radial_inward_absolute_um": -19.673103142649577,
+        "interface_area_weighted_mean_pressure_MPa": 2.3560621422937524,
+        "maximum_contact_pressure_MPa": 17.896713256835938,
+        "nominal_interface_active_area_fraction": 0.9293893324917384,
+        "interface_area_mm2": 345.91737779785734,
+        "radial_inward_change_um": 0.009970476151568874,
+        "axial_shortening_um": 0.984838962047211
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.6131772015586625,
+      "interface_area_weighted_mean_pressure_MPa": 2.707176737668624,
+      "maximum_contact_pressure_MPa": 17.896713256835938,
+      "nominal_interface_active_area_fraction": 0.9758544128249406,
+      "interface_area_mm2": 1037.4769877661404
+    }
+  },
+  {
+    "set_id": 33,
+    "time_s": 1.7999999999999972,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.595982607293394,
+        "interface_area_weighted_mean_pressure_MPa": 3.3037454201792964,
+        "maximum_contact_pressure_MPa": 13.047999382019043,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6854990162698,
+        "radial_inward_change_um": 0.0009003179632003366,
+        "axial_shortening_um": 0.2901984115667444
+      },
+      {
+        "radial_inward_absolute_um": -19.659742267730405,
+        "interface_area_weighted_mean_pressure_MPa": 2.4769289596692188,
+        "maximum_contact_pressure_MPa": 13.86280632019043,
+        "nominal_interface_active_area_fraction": 0.9981928701183216,
+        "interface_area_mm2": 345.8728733105863,
+        "radial_inward_change_um": 0.0013952024409640273,
+        "axial_shortening_um": 0.40444086279501495
+      },
+      {
+        "radial_inward_absolute_um": -19.67239003296565,
+        "interface_area_weighted_mean_pressure_MPa": 2.374278278517491,
+        "maximum_contact_pressure_MPa": 17.9611759185791,
+        "nominal_interface_active_area_fraction": 0.9307072224680465,
+        "interface_area_mm2": 345.9175160654412,
+        "radial_inward_change_um": 0.010683585835494114,
+        "axial_shortening_um": 1.0907357543826144
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.7853750287443737,
+      "interface_area_weighted_mean_pressure_MPa": 2.71819701698065,
+      "maximum_contact_pressure_MPa": 17.9611759185791,
+      "nominal_interface_active_area_fraction": 0.9762937886413315,
+      "interface_area_mm2": 1037.4758883922973
+    }
+  },
+  {
+    "set_id": 34,
+    "time_s": 1.824999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59589292842499,
+        "interface_area_weighted_mean_pressure_MPa": 3.311187303231497,
+        "maximum_contact_pressure_MPa": 13.068081855773926,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6847600785565,
+        "radial_inward_change_um": 0.0009899968316027241,
+        "axial_shortening_um": 0.31939099631534196
+      },
+      {
+        "radial_inward_absolute_um": -19.659605027865794,
+        "interface_area_weighted_mean_pressure_MPa": 2.4849309219389357,
+        "maximum_contact_pressure_MPa": 13.858871459960938,
+        "nominal_interface_active_area_fraction": 0.9981928569972894,
+        "interface_area_mm2": 345.87233808827034,
+        "radial_inward_change_um": 0.0015324423055744774,
+        "axial_shortening_um": 0.44430647336947576
+      },
+      {
+        "radial_inward_absolute_um": -19.67169879331448,
+        "interface_area_weighted_mean_pressure_MPa": 2.3928539530535584,
+        "maximum_contact_pressure_MPa": 18.03200340270996,
+        "nominal_interface_active_area_fraction": 0.9314687682191708,
+        "interface_area_mm2": 345.9178617910992,
+        "radial_inward_change_um": 0.011374825486665685,
+        "axial_shortening_um": 1.2007800289706299
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 1.9644774986554476,
+      "interface_area_weighted_mean_pressure_MPa": 2.729537472003288,
+      "maximum_contact_pressure_MPa": 18.03200340270996,
+      "nominal_interface_active_area_fraction": 0.9765476576512954,
+      "interface_area_mm2": 1037.4749599579259
+    }
+  },
+  {
+    "set_id": 35,
+    "time_s": 1.849999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59579971689782,
+        "interface_area_weighted_mean_pressure_MPa": 3.3189012682031227,
+        "maximum_contact_pressure_MPa": 13.088448524475098,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.68399800108114,
+        "radial_inward_change_um": 0.0010832083587750674,
+        "axial_shortening_um": 0.3499008073050954
+      },
+      {
+        "radial_inward_absolute_um": -19.659462357296334,
+        "interface_area_weighted_mean_pressure_MPa": 2.4933106810477375,
+        "maximum_contact_pressure_MPa": 13.855417251586914,
+        "nominal_interface_active_area_fraction": 0.9986473634071569,
+        "interface_area_mm2": 345.8717887113172,
+        "radial_inward_change_um": 0.0016751128750343014,
+        "axial_shortening_um": 0.48604625117952377
+      },
+      {
+        "radial_inward_absolute_um": -19.671006178726568,
+        "interface_area_weighted_mean_pressure_MPa": 2.411807367662772,
+        "maximum_contact_pressure_MPa": 18.104909896850586,
+        "nominal_interface_active_area_fraction": 0.93221328990386,
+        "interface_area_mm2": 345.91844903619875,
+        "radial_inward_change_um": 0.012067440074577718,
+        "axial_shortening_um": 1.3157108566809184
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 2.1516579151655373,
+      "interface_area_weighted_mean_pressure_MPa": 2.741220408595729,
+      "maximum_contact_pressure_MPa": 18.104909896850586,
+      "nominal_interface_active_area_fraction": 0.9769473673316726,
+      "interface_area_mm2": 1037.474235748597
+    }
+  },
+  {
+    "set_id": 36,
+    "time_s": 1.874999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59570355106692,
+        "interface_area_weighted_mean_pressure_MPa": 3.3268449975007437,
+        "maximum_contact_pressure_MPa": 13.108994483947754,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6832188110959,
+        "radial_inward_change_um": 0.0011793741896752863,
+        "axial_shortening_um": 0.3816132055442624
+      },
+      {
+        "radial_inward_absolute_um": -19.65931379947704,
+        "interface_area_weighted_mean_pressure_MPa": 2.502022474374876,
+        "maximum_contact_pressure_MPa": 13.852099418640137,
+        "nominal_interface_active_area_fraction": 0.9986473519616813,
+        "interface_area_mm2": 345.87123582858703,
+        "radial_inward_change_um": 0.0018236706943284275,
+        "axial_shortening_um": 0.5295647289859339
+      },
+      {
+        "radial_inward_absolute_um": -19.67030921971602,
+        "interface_area_weighted_mean_pressure_MPa": 2.431087089344192,
+        "maximum_contact_pressure_MPa": 18.177785873413086,
+        "nominal_interface_active_area_fraction": 0.9326937521826548,
+        "interface_area_mm2": 345.9192689337026,
+        "radial_inward_change_um": 0.012764399085124722,
+        "axial_shortening_um": 1.4351072131098055
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 2.3462851476400015,
+      "interface_area_weighted_mean_pressure_MPa": 2.7531993305107045,
+      "maximum_contact_pressure_MPa": 18.177785873413086,
+      "nominal_interface_active_area_fraction": 0.977107497232318,
+      "interface_area_mm2": 1037.4737235733855
+    }
+  },
+  {
+    "set_id": 37,
+    "time_s": 1.8999999999999968,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.595604935397258,
+        "interface_area_weighted_mean_pressure_MPa": 3.334983790722572,
+        "maximum_contact_pressure_MPa": 13.129672050476074,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.68242751498593,
+        "radial_inward_change_um": 0.0012779898593358041,
+        "axial_shortening_um": 0.41439880006938123
+      },
+      {
+        "radial_inward_absolute_um": -19.659159529409802,
+        "interface_area_weighted_mean_pressure_MPa": 2.5110150640930504,
+        "maximum_contact_pressure_MPa": 13.848440170288086,
+        "nominal_interface_active_area_fraction": 0.9986473398055761,
+        "interface_area_mm2": 345.8706818418177,
+        "radial_inward_change_um": 0.0019779407615665434,
+        "axial_shortening_um": 0.5748058442681895
+      },
+      {
+        "radial_inward_absolute_um": -19.66963325880792,
+        "interface_area_weighted_mean_pressure_MPa": 2.4506725517146166,
+        "maximum_contact_pressure_MPa": 18.250913619995117,
+        "nominal_interface_active_area_fraction": 0.9340759708059735,
+        "interface_area_mm2": 345.9202985645848,
+        "radial_inward_change_um": 0.01344035999322557,
+        "axial_shortening_um": 1.5586704375945941
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 2.547875081932165,
+      "interface_area_weighted_mean_pressure_MPa": 2.765438751200837,
+      "maximum_contact_pressure_MPa": 18.250913619995117,
+      "nominal_interface_active_area_fraction": 0.9775682873532628,
+      "interface_area_mm2": 1037.4734079213883
+    }
+  },
+  {
+    "set_id": 38,
+    "time_s": 1.9249999999999967,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.595502362522016,
+        "interface_area_weighted_mean_pressure_MPa": 3.3434671762944626,
+        "maximum_contact_pressure_MPa": 13.150494575500488,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.68161006829376,
+        "radial_inward_change_um": 0.0013805627345782057,
+        "axial_shortening_um": 0.4488354575990262
+      },
+      {
+        "radial_inward_absolute_um": -19.658999208698688,
+        "interface_area_weighted_mean_pressure_MPa": 2.5204715977411984,
+        "maximum_contact_pressure_MPa": 13.845022201538086,
+        "nominal_interface_active_area_fraction": 0.9986473245098384,
+        "interface_area_mm2": 345.87013572492475,
+        "radial_inward_change_um": 0.0021382614726803695,
+        "axial_shortening_um": 0.6230898123758318
+      },
+      {
+        "radial_inward_absolute_um": -19.668952894430756,
+        "interface_area_weighted_mean_pressure_MPa": 2.470677657290621,
+        "maximum_contact_pressure_MPa": 18.323862075805664,
+        "nominal_interface_active_area_fraction": 0.9347964596484272,
+        "interface_area_mm2": 345.9216811665076,
+        "radial_inward_change_um": 0.014120724370389581,
+        "axial_shortening_um": 1.690240392447858
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 2.762165662422716,
+      "interface_area_weighted_mean_pressure_MPa": 2.7780874808429306,
+      "maximum_contact_pressure_MPa": 18.323862075805664,
+      "nominal_interface_active_area_fraction": 0.9778084259764931,
+      "interface_area_mm2": 1037.473426959726
+    }
+  },
+  {
+    "set_id": 39,
+    "time_s": 1.9499999999999966,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.595397269565865,
+        "interface_area_weighted_mean_pressure_MPa": 3.352173233550502,
+        "maximum_contact_pressure_MPa": 13.171520233154297,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6807740565904,
+        "radial_inward_change_um": 0.0014856556907290042,
+        "axial_shortening_um": 0.4843314324258288
+      },
+      {
+        "radial_inward_absolute_um": -19.658836980459455,
+        "interface_area_weighted_mean_pressure_MPa": 2.530212063580849,
+        "maximum_contact_pressure_MPa": 13.841348648071289,
+        "nominal_interface_active_area_fraction": 0.9986473070500969,
+        "interface_area_mm2": 345.8695915145998,
+        "radial_inward_change_um": 0.002300489711913656,
+        "axial_shortening_um": 0.6733832312308553
+      },
+      {
+        "radial_inward_absolute_um": -19.668272115850712,
+        "interface_area_weighted_mean_pressure_MPa": 2.490996850427386,
+        "maximum_contact_pressure_MPa": 18.397796630859375,
+        "nominal_interface_active_area_fraction": 0.9350646007778953,
+        "interface_area_mm2": 345.92325630445987,
+        "radial_inward_change_um": 0.014801502950433587,
+        "axial_shortening_um": 1.8269994883400795
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 2.984714151996764,
+      "interface_area_weighted_mean_pressure_MPa": 2.791009748980971,
+      "maximum_contact_pressure_MPa": 18.397796630859375,
+      "nominal_interface_active_area_fraction": 0.9778977319298853,
+      "interface_area_mm2": 1037.4736218756502
+    }
+  },
+  {
+    "set_id": 40,
+    "time_s": 1.9749999999999965,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59529199969305,
+        "interface_area_weighted_mean_pressure_MPa": 3.36089687904723,
+        "maximum_contact_pressure_MPa": 13.1925630569458,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.67994153699084,
+        "radial_inward_change_um": 0.001590925563544232,
+        "axial_shortening_um": 0.5199646807592175
+      },
+      {
+        "radial_inward_absolute_um": -19.658676334545802,
+        "interface_area_weighted_mean_pressure_MPa": 2.5399803906139344,
+        "maximum_contact_pressure_MPa": 13.838045120239258,
+        "nominal_interface_active_area_fraction": 0.998647289418967,
+        "interface_area_mm2": 345.86905088733135,
+        "radial_inward_change_um": 0.0024611356255661576,
+        "axial_shortening_um": 0.7240400786293917
+      },
+      {
+        "radial_inward_absolute_um": -19.667605232797253,
+        "interface_area_weighted_mean_pressure_MPa": 2.511301136023294,
+        "maximum_contact_pressure_MPa": 18.47218132019043,
+        "nominal_interface_active_area_fraction": 0.935859816610852,
+        "interface_area_mm2": 345.92485732589205,
+        "radial_inward_change_um": 0.01546838600389222,
+        "axial_shortening_um": 1.9642687693816885
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 3.208273528770298,
+      "interface_area_weighted_mean_pressure_MPa": 2.8039422213066563,
+      "maximum_contact_pressure_MPa": 18.47218132019043,
+      "nominal_interface_active_area_fraction": 0.9781627801818913,
+      "interface_area_mm2": 1037.4738497502144
+    }
+  },
+  {
+    "set_id": 41,
+    "time_s": 2.0,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.595186386492674,
+        "interface_area_weighted_mean_pressure_MPa": 3.3696470442081647,
+        "maximum_contact_pressure_MPa": 13.213675498962402,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.67910789654434,
+        "radial_inward_change_um": 0.0016965387639196194,
+        "axial_shortening_um": 0.5558058025754535
+      },
+      {
+        "radial_inward_absolute_um": -19.658517175327315,
+        "interface_area_weighted_mean_pressure_MPa": 2.5497828710797292,
+        "maximum_contact_pressure_MPa": 13.83460521697998,
+        "nominal_interface_active_area_fraction": 0.998647271696099,
+        "interface_area_mm2": 345.8685081168851,
+        "radial_inward_change_um": 0.0026202948440534612,
+        "axial_shortening_um": 0.7751166298531897
+      },
+      {
+        "radial_inward_absolute_um": -19.66695375423896,
+        "interface_area_weighted_mean_pressure_MPa": 2.5316371743670514,
+        "maximum_contact_pressure_MPa": 18.54660987854004,
+        "nominal_interface_active_area_fraction": 0.9368504376106039,
+        "interface_area_mm2": 345.92650114675456,
+        "radial_inward_change_um": 0.01611986456218517,
+        "axial_shortening_um": 2.1019203045119195
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 3.4328427369405627,
+      "interface_area_weighted_mean_pressure_MPa": 2.8169055240739724,
+      "maximum_contact_pressure_MPa": 18.54660987854004,
+      "nominal_interface_active_area_fraction": 0.9784929831813576,
+      "interface_area_mm2": 1037.474117160184
+    }
+  },
+  {
+    "set_id": 42,
+    "time_s": 2.05,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59497680701319,
+        "interface_area_weighted_mean_pressure_MPa": 3.386890937356487,
+        "maximum_contact_pressure_MPa": 13.253181457519531,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.67739360757736,
+        "radial_inward_change_um": 0.0019061182434043644,
+        "axial_shortening_um": 0.6278683080787129
+      },
+      {
+        "radial_inward_absolute_um": -19.658199174813866,
+        "interface_area_weighted_mean_pressure_MPa": 2.5693892853955,
+        "maximum_contact_pressure_MPa": 13.823698997497559,
+        "nominal_interface_active_area_fraction": 0.9988704883796871,
+        "interface_area_mm2": 345.8674512237052,
+        "radial_inward_change_um": 0.0029382953575023407,
+        "axial_shortening_um": 0.8784458120375798
+      },
+      {
+        "radial_inward_absolute_um": -19.665670286798758,
+        "interface_area_weighted_mean_pressure_MPa": 2.572491403259335,
+        "maximum_contact_pressure_MPa": 18.68170928955078,
+        "nominal_interface_active_area_fraction": 0.9396911909361306,
+        "interface_area_mm2": 345.92984042061823,
+        "radial_inward_change_um": 0.017403332002388083,
+        "axial_shortening_um": 2.3787181741410297
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 3.8850322942573223,
+      "interface_area_weighted_mean_pressure_MPa": 2.8428079620049362,
+      "maximum_contact_pressure_MPa": 18.68170928955078,
+      "nominal_interface_active_area_fraction": 0.9795144129270908,
+      "interface_area_mm2": 1037.4746852519006
+    }
+  },
+  {
+    "set_id": 43,
+    "time_s": 2.0999999999999996,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.594758478882113,
+        "interface_area_weighted_mean_pressure_MPa": 3.405039853296249,
+        "maximum_contact_pressure_MPa": 13.29915714263916,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6757562057537,
+        "radial_inward_change_um": 0.0021244463744807263,
+        "axial_shortening_um": 0.7018432176839609
+      },
+      {
+        "radial_inward_absolute_um": -19.657881380478326,
+        "interface_area_weighted_mean_pressure_MPa": 2.5894394281930277,
+        "maximum_contact_pressure_MPa": 13.82023811340332,
+        "nominal_interface_active_area_fraction": 0.9988704501985073,
+        "interface_area_mm2": 345.86626680633856,
+        "radial_inward_change_um": 0.0032560896930426964,
+        "axial_shortening_um": 0.9843096971306093
+      },
+      {
+        "radial_inward_absolute_um": -19.664446978448908,
+        "interface_area_weighted_mean_pressure_MPa": 2.6141244208664633,
+        "maximum_contact_pressure_MPa": 18.866539001464844,
+        "nominal_interface_active_area_fraction": 0.9417096130187915,
+        "interface_area_mm2": 345.93306335086805,
+        "radial_inward_change_um": 0.018626640352238155,
+        "axial_shortening_um": 2.657752723743936
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 4.343905638558506,
+      "interface_area_weighted_mean_pressure_MPa": 2.8694197888414026,
+      "maximum_contact_pressure_MPa": 18.866539001464844,
+      "nominal_interface_active_area_fraction": 0.9801872396016844,
+      "interface_area_mm2": 1037.4750863629604
+    }
+  },
+  {
+    "set_id": 44,
+    "time_s": 2.1499999999999995,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.594542154147824,
+        "interface_area_weighted_mean_pressure_MPa": 3.422932263446578,
+        "maximum_contact_pressure_MPa": 13.342672348022461,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6740831033582,
+        "radial_inward_change_um": 0.0023407711087699568,
+        "axial_shortening_um": 0.7761918877815079
+      },
+      {
+        "radial_inward_absolute_um": -19.65756352507263,
+        "interface_area_weighted_mean_pressure_MPa": 2.609441451352439,
+        "maximum_contact_pressure_MPa": 13.807548522949219,
+        "nominal_interface_active_area_fraction": 0.9988704110196774,
+        "interface_area_mm2": 345.8650950142775,
+        "radial_inward_change_um": 0.0035739450987399835,
+        "axial_shortening_um": 1.0914184311748356
+      },
+      {
+        "radial_inward_absolute_um": -19.663237458205455,
+        "interface_area_weighted_mean_pressure_MPa": 2.655967646277278,
+        "maximum_contact_pressure_MPa": 19.044456481933594,
+        "nominal_interface_active_area_fraction": 0.9445168499434143,
+        "interface_area_mm2": 345.93632260091056,
+        "radial_inward_change_um": 0.019836160595691155,
+        "axial_shortening_um": 2.939435862157697
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 4.807046181114041,
+      "interface_area_weighted_mean_pressure_MPa": 2.8960003061443387,
+      "maximum_contact_pressure_MPa": 19.044456481933594,
+      "nominal_interface_active_area_fraction": 0.9811230990193675,
+      "interface_area_mm2": 1037.4755007185463
+    }
+  },
+  {
+    "set_id": 45,
+    "time_s": 2.1999999999999993,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59432359717149,
+        "interface_area_weighted_mean_pressure_MPa": 3.440993378135348,
+        "maximum_contact_pressure_MPa": 13.386460304260254,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.67239743851843,
+        "radial_inward_change_um": 0.0025593280851055056,
+        "axial_shortening_um": 0.8516350156919745
+      },
+      {
+        "radial_inward_absolute_um": -19.657247461411924,
+        "interface_area_weighted_mean_pressure_MPa": 2.6296132310864317,
+        "maximum_contact_pressure_MPa": 13.792421340942383,
+        "nominal_interface_active_area_fraction": 0.9988703710285348,
+        "interface_area_mm2": 345.86386272746654,
+        "radial_inward_change_um": 0.003890008759444896,
+        "axial_shortening_um": 1.200623236475488
+      },
+      {
+        "radial_inward_absolute_um": -19.662011511415912,
+        "interface_area_weighted_mean_pressure_MPa": 2.6984889878885525,
+        "maximum_contact_pressure_MPa": 19.23284149169922,
+        "nominal_interface_active_area_fraction": 0.9475277168382832,
+        "interface_area_mm2": 345.93954291663,
+        "radial_inward_change_um": 0.02106210738523373,
+        "axial_shortening_um": 3.2246455813651105
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 5.2769038335325735,
+      "interface_area_weighted_mean_pressure_MPa": 2.9229198967324432,
+      "maximum_contact_pressure_MPa": 19.23284149169922,
+      "nominal_interface_active_area_fraction": 0.982126874248845,
+      "interface_area_mm2": 1037.475803082615
+    }
+  },
+  {
+    "set_id": 46,
+    "time_s": 2.249999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.594101815412355,
+        "interface_area_weighted_mean_pressure_MPa": 3.4593113568071736,
+        "maximum_contact_pressure_MPa": 13.430827140808105,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.6706926587924,
+        "radial_inward_change_um": 0.0027811098442391824,
+        "axial_shortening_um": 0.9285548996625388
+      },
+      {
+        "radial_inward_absolute_um": -19.65693295562037,
+        "interface_area_weighted_mean_pressure_MPa": 2.6500314639281575,
+        "maximum_contact_pressure_MPa": 13.777368545532227,
+        "nominal_interface_active_area_fraction": 0.9991014118032965,
+        "interface_area_mm2": 345.86256739746193,
+        "radial_inward_change_um": 0.004204514550998795,
+        "axial_shortening_um": 1.3126235598120688
+      },
+      {
+        "radial_inward_absolute_um": -19.660766369016713,
+        "interface_area_weighted_mean_pressure_MPa": 2.7419470882009067,
+        "maximum_contact_pressure_MPa": 19.437105178833008,
+        "nominal_interface_active_area_fraction": 0.9504209999685321,
+        "interface_area_mm2": 345.9427676516271,
+        "radial_inward_change_um": 0.02230724978443277,
+        "axial_shortening_um": 3.514318381819384
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 5.755496841293992,
+      "interface_area_weighted_mean_pressure_MPa": 2.950319738796504,
+      "maximum_contact_pressure_MPa": 19.437105178833008,
+      "nominal_interface_active_area_fraction": 0.9831684934951114,
+      "interface_area_mm2": 1037.4760277078815
+    }
+  },
+  {
+    "set_id": 47,
+    "time_s": 2.299999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.593877084019198,
+        "interface_area_weighted_mean_pressure_MPa": 3.4778638714283154,
+        "maximum_contact_pressure_MPa": 13.475597381591797,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.66898005759083,
+        "radial_inward_change_um": 0.003005841237396112,
+        "axial_shortening_um": 1.0069048499834885
+      },
+      {
+        "radial_inward_absolute_um": -19.65662155132057,
+        "interface_area_weighted_mean_pressure_MPa": 2.6707067730914194,
+        "maximum_contact_pressure_MPa": 13.761045455932617,
+        "nominal_interface_active_area_fraction": 0.9991013792744282,
+        "interface_area_mm2": 345.8612507149487,
+        "radial_inward_change_um": 0.004515918850799494,
+        "axial_shortening_um": 1.4274387057519842
+      },
+      {
+        "radial_inward_absolute_um": -19.6595243075773,
+        "interface_area_weighted_mean_pressure_MPa": 2.7863101586475785,
+        "maximum_contact_pressure_MPa": 19.649215698242188,
+        "nominal_interface_active_area_fraction": 0.9553132730274406,
+        "interface_area_mm2": 345.9459694529751,
+        "radial_inward_change_um": 0.023549311223845848,
+        "axial_shortening_um": 3.808559473293671
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 6.242903029029144,
+      "interface_area_weighted_mean_pressure_MPa": 2.9781853409345076,
+      "maximum_contact_pressure_MPa": 19.649215698242188,
+      "nominal_interface_active_area_fraction": 0.9847996598198211,
+      "interface_area_mm2": 1037.4762002255147
+    }
+  },
+  {
+    "set_id": 48,
+    "time_s": 2.3499999999999988,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.593650251419067,
+        "interface_area_weighted_mean_pressure_MPa": 3.4965862652521555,
+        "maximum_contact_pressure_MPa": 13.520959854125977,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6672741076286,
+        "radial_inward_change_um": 0.0032326738375267894,
+        "axial_shortening_um": 1.0868306638759642
+      },
+      {
+        "radial_inward_absolute_um": -19.65631197705314,
+        "interface_area_weighted_mean_pressure_MPa": 2.6915162648861086,
+        "maximum_contact_pressure_MPa": 13.742927551269531,
+        "nominal_interface_active_area_fraction": 0.999325366707489,
+        "interface_area_mm2": 345.8599450618998,
+        "radial_inward_change_um": 0.004825493118229218,
+        "axial_shortening_um": 1.545116549654689
+      },
+      {
+        "radial_inward_absolute_um": -19.658408045015086,
+        "interface_area_weighted_mean_pressure_MPa": 2.831012916685917,
+        "maximum_contact_pressure_MPa": 19.86787223815918,
+        "nominal_interface_active_area_fraction": 0.9594626720664066,
+        "interface_area_mm2": 345.9495978309998,
+        "radial_inward_change_um": 0.02466557378605927,
+        "axial_shortening_um": 4.105671084646787
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 6.73761829817744,
+      "interface_area_weighted_mean_pressure_MPa": 3.0062656238408034,
+      "maximum_contact_pressure_MPa": 19.86787223815918,
+      "nominal_interface_active_area_fraction": 0.9862578125162602,
+      "interface_area_mm2": 1037.4768170005282
+    }
+  },
+  {
+    "set_id": 49,
+    "time_s": 2.3999999999999986,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5934211666592,
+        "interface_area_weighted_mean_pressure_MPa": 3.5154708920061486,
+        "maximum_contact_pressure_MPa": 13.566784858703613,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.66556928584487,
+        "radial_inward_change_um": 0.003461758597392617,
+        "axial_shortening_um": 1.1682315381965824
+      },
+      {
+        "radial_inward_absolute_um": -19.656000257313526,
+        "interface_area_weighted_mean_pressure_MPa": 2.71253798187963,
+        "maximum_contact_pressure_MPa": 13.724218368530273,
+        "nominal_interface_active_area_fraction": 0.999325340803658,
+        "interface_area_mm2": 345.8586325830861,
+        "radial_inward_change_um": 0.005137212857842854,
+        "axial_shortening_um": 1.6654150959983656
+      },
+      {
+        "radial_inward_absolute_um": -19.657317254450696,
+        "interface_area_weighted_mean_pressure_MPa": 2.8765386100315102,
+        "maximum_contact_pressure_MPa": 20.098102569580078,
+        "nominal_interface_active_area_fraction": 0.9632521344234325,
+        "interface_area_mm2": 345.9532996699771,
+        "radial_inward_change_um": 0.0257563643504497,
+        "axial_shortening_um": 4.407034723971821
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 7.240681358166769,
+      "interface_area_weighted_mean_pressure_MPa": 3.034745277400224,
+      "maximum_contact_pressure_MPa": 20.098102569580078,
+      "nominal_interface_active_area_fraction": 0.9875212888569196,
+      "interface_area_mm2": 1037.4775015389082
+    }
+  },
+  {
+    "set_id": 50,
+    "time_s": 2.4499999999999984,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.593188745452704,
+        "interface_area_weighted_mean_pressure_MPa": 3.534610659247477,
+        "maximum_contact_pressure_MPa": 13.613004684448242,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.66384270105743,
+        "radial_inward_change_um": 0.0036941798038903073,
+        "axial_shortening_um": 1.2514444514077099
+      },
+      {
+        "radial_inward_absolute_um": -19.65568160173163,
+        "interface_area_weighted_mean_pressure_MPa": 2.7338416545078084,
+        "maximum_contact_pressure_MPa": 13.697114944458008,
+        "nominal_interface_active_area_fraction": 0.9997889584390949,
+        "interface_area_mm2": 345.857282621845,
+        "radial_inward_change_um": 0.00545586843973922,
+        "axial_shortening_um": 1.7890896511413708
+      },
+      {
+        "radial_inward_absolute_um": -19.656236139737647,
+        "interface_area_weighted_mean_pressure_MPa": 2.9230491219794836,
+        "maximum_contact_pressure_MPa": 20.33913803100586,
+        "nominal_interface_active_area_fraction": 0.9668842412509384,
+        "interface_area_mm2": 345.9571349875848,
+        "radial_inward_change_um": 0.026837479063498648,
+        "axial_shortening_um": 4.713322000669158
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 7.753856103218238,
+      "interface_area_weighted_mean_pressure_MPa": 3.0637324847566707,
+      "maximum_contact_pressure_MPa": 20.33913803100586,
+      "nominal_interface_active_area_fraction": 0.9888868772275867,
+      "interface_area_mm2": 1037.4782603104873
+    }
+  },
+  {
+    "set_id": 51,
+    "time_s": 2.4999999999999982,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59295272942582,
+        "interface_area_weighted_mean_pressure_MPa": 3.5540313433667405,
+        "maximum_contact_pressure_MPa": 13.659550666809082,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6621033380204,
+        "radial_inward_change_um": 0.003930195830772476,
+        "axial_shortening_um": 1.336761781327348
+      },
+      {
+        "radial_inward_absolute_um": -19.65535556541871,
+        "interface_area_weighted_mean_pressure_MPa": 2.755466990498757,
+        "maximum_contact_pressure_MPa": 13.664093017578125,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.85593463652435,
+        "radial_inward_change_um": 0.005781904752659273,
+        "axial_shortening_um": 1.916658105232505
+      },
+      {
+        "radial_inward_absolute_um": -19.65516626530098,
+        "interface_area_weighted_mean_pressure_MPa": 2.9705533083127285,
+        "maximum_contact_pressure_MPa": 20.589872360229492,
+        "nominal_interface_active_area_fraction": 0.9706715220320421,
+        "interface_area_mm2": 345.96115763442094,
+        "radial_inward_change_um": 0.027907353500165044,
+        "axial_shortening_um": 5.0250122596143285
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 8.278432146174183,
+      "interface_area_weighted_mean_pressure_MPa": 3.0932520245009663,
+      "maximum_contact_pressure_MPa": 20.589872360229492,
+      "nominal_interface_active_area_fraction": 0.9902200311751845,
+      "interface_area_mm2": 1037.4791956089657
+    }
+  },
+  {
+    "set_id": 52,
+    "time_s": 2.549999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.592713834713397,
+        "interface_area_weighted_mean_pressure_MPa": 3.573660782466765,
+        "maximum_contact_pressure_MPa": 13.705709457397461,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6603664186741,
+        "radial_inward_change_um": 0.004169090543197029,
+        "axial_shortening_um": 1.4241688893146063
+      },
+      {
+        "radial_inward_absolute_um": -19.65502375479887,
+        "interface_area_weighted_mean_pressure_MPa": 2.777350623029676,
+        "maximum_contact_pressure_MPa": 13.63058090209961,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.85461111631,
+        "radial_inward_change_um": 0.006113715372499939,
+        "axial_shortening_um": 2.0479835807206883
+      },
+      {
+        "radial_inward_absolute_um": -19.654110411349897,
+        "interface_area_weighted_mean_pressure_MPa": 3.018844322164354,
+        "maximum_contact_pressure_MPa": 20.84037208557129,
+        "nominal_interface_active_area_fraction": 0.9752192180261158,
+        "interface_area_mm2": 345.96528555542204,
+        "radial_inward_change_um": 0.028963207451248252,
+        "axial_shortening_um": 5.342007886201695
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 8.81416035623699,
+      "interface_area_weighted_mean_pressure_MPa": 3.1231897785680354,
+      "maximum_contact_pressure_MPa": 20.84037208557129,
+      "nominal_interface_active_area_fraction": 0.9917364304489574,
+      "interface_area_mm2": 1037.4802630904062
+    }
+  },
+  {
+    "set_id": 53,
+    "time_s": 2.599999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59247183386897,
+        "interface_area_weighted_mean_pressure_MPa": 3.5935142553052843,
+        "maximum_contact_pressure_MPa": 13.751786231994629,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6586320320793,
+        "radial_inward_change_um": 0.0044110913876238556,
+        "axial_shortening_um": 1.513903172964316
+      },
+      {
+        "radial_inward_absolute_um": -19.654680954730843,
+        "interface_area_weighted_mean_pressure_MPa": 2.7995161982488987,
+        "maximum_contact_pressure_MPa": 13.596392631530762,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.85332560843665,
+        "radial_inward_change_um": 0.006456515440525834,
+        "axial_shortening_um": 2.1833675862733357
+      },
+      {
+        "radial_inward_absolute_um": -19.653100677399472,
+        "interface_area_weighted_mean_pressure_MPa": 3.0679693029413486,
+        "maximum_contact_pressure_MPa": 21.091270446777344,
+        "nominal_interface_active_area_fraction": 0.9792967457603726,
+        "interface_area_mm2": 345.96953929896154,
+        "radial_inward_change_um": 0.029972941401673836,
+        "axial_shortening_um": 5.66433784742006
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 9.361608606657711,
+      "interface_area_weighted_mean_pressure_MPa": 3.1535744443724827,
+      "maximum_contact_pressure_MPa": 21.091270446777344,
+      "nominal_interface_active_area_fraction": 0.9930960741445483,
+      "interface_area_mm2": 1037.4814969394774
+    }
+  },
+  {
+    "set_id": 54,
+    "time_s": 2.6499999999999977,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.592226546048437,
+        "interface_area_weighted_mean_pressure_MPa": 3.613601822676943,
+        "maximum_contact_pressure_MPa": 13.798151969909668,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6569045359377,
+        "radial_inward_change_um": 0.004656379208157091,
+        "axial_shortening_um": 1.6059581859452725
+      },
+      {
+        "radial_inward_absolute_um": -19.65432774688654,
+        "interface_area_weighted_mean_pressure_MPa": 2.82192218376016,
+        "maximum_contact_pressure_MPa": 13.561450004577637,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.85203128687704,
+        "radial_inward_change_um": 0.006809723284828095,
+        "axial_shortening_um": 2.3227866373771113
+      },
+      {
+        "radial_inward_absolute_um": -19.652221483267013,
+        "interface_area_weighted_mean_pressure_MPa": 3.1199576271189873,
+        "maximum_contact_pressure_MPa": 21.361553192138672,
+        "nominal_interface_active_area_fraction": 0.984574591525205,
+        "interface_area_mm2": 345.9737920649211,
+        "radial_inward_change_um": 0.030852135534132685,
+        "axial_shortening_um": 5.991497088212189
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 9.920241911534573,
+      "interface_area_weighted_mean_pressure_MPa": 3.185072312194372,
+      "maximum_contact_pressure_MPa": 21.361553192138672,
+      "nominal_interface_active_area_fraction": 0.9948560232178123,
+      "interface_area_mm2": 1037.4827278877358
+    }
+  },
+  {
+    "set_id": 55,
+    "time_s": 2.6999999999999975,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59197652236793,
+        "interface_area_weighted_mean_pressure_MPa": 3.634036170356341,
+        "maximum_contact_pressure_MPa": 13.845086097717285,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.65517175392654,
+        "radial_inward_change_um": 0.004906402888664729,
+        "axial_shortening_um": 1.7013142129329801
+      },
+      {
+        "radial_inward_absolute_um": -19.653960657009428,
+        "interface_area_weighted_mean_pressure_MPa": 2.8447494227016135,
+        "maximum_contact_pressure_MPa": 13.527402877807617,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.85077469895685,
+        "radial_inward_change_um": 0.007176813161940743,
+        "axial_shortening_um": 2.468007774412978
+      },
+      {
+        "radial_inward_absolute_um": -19.65155454605485,
+        "interface_area_weighted_mean_pressure_MPa": 3.1685598566715094,
+        "maximum_contact_pressure_MPa": 21.620777130126953,
+        "nominal_interface_active_area_fraction": 0.986914307238431,
+        "interface_area_mm2": 345.9782883593758,
+        "radial_inward_change_um": 0.03151907274629551,
+        "axial_shortening_um": 6.324941663160718
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 10.494263650506676,
+      "interface_area_weighted_mean_pressure_MPa": 3.21569715675672,
+      "maximum_contact_pressure_MPa": 21.620777130126953,
+      "nominal_interface_active_area_fraction": 0.9956362078268461,
+      "interface_area_mm2": 1037.4842348122593
+    }
+  },
+  {
+    "set_id": 56,
+    "time_s": 2.7499999999999973,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59171811404527,
+        "interface_area_weighted_mean_pressure_MPa": 3.655107631701586,
+        "maximum_contact_pressure_MPa": 13.893364906311035,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6533871859512,
+        "radial_inward_change_um": 0.0051648112113227285,
+        "axial_shortening_um": 1.8008011167655915
+      },
+      {
+        "radial_inward_absolute_um": -19.653577903687523,
+        "interface_area_weighted_mean_pressure_MPa": 2.868305739409587,
+        "maximum_contact_pressure_MPa": 13.491033554077148,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.84943183061955,
+        "radial_inward_change_um": 0.007559566483845259,
+        "axial_shortening_um": 2.6199396177100844
+      },
+      {
+        "radial_inward_absolute_um": -19.65087444074922,
+        "interface_area_weighted_mean_pressure_MPa": 3.220165593303981,
+        "maximum_contact_pressure_MPa": 21.878162384033203,
+        "nominal_interface_active_area_fraction": 0.9898579755710922,
+        "interface_area_mm2": 345.98269752203737,
+        "radial_inward_change_um": 0.032199178051925514,
+        "axial_shortening_um": 6.667083832992377
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 11.087824567468054,
+      "interface_area_weighted_mean_pressure_MPa": 3.2477791433647996,
+      "maximum_contact_pressure_MPa": 21.878162384033203,
+      "nominal_interface_active_area_fraction": 0.996617817873781,
+      "interface_area_mm2": 1037.4855165386082
+    }
+  },
+  {
+    "set_id": 57,
+    "time_s": 2.799999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59144989459019,
+        "interface_area_weighted_mean_pressure_MPa": 3.6769258997210708,
+        "maximum_contact_pressure_MPa": 13.946907043457031,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.651541308505,
+        "radial_inward_change_um": 0.005433030666402772,
+        "axial_shortening_um": 1.9049768101374944
+      },
+      {
+        "radial_inward_absolute_um": -19.653170628258238,
+        "interface_area_weighted_mean_pressure_MPa": 2.892662587931056,
+        "maximum_contact_pressure_MPa": 13.452738761901855,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.84796454766035,
+        "radial_inward_change_um": 0.007966841913130907,
+        "axial_shortening_um": 2.779098742467671
+      },
+      {
+        "radial_inward_absolute_um": -19.650184595235594,
+        "interface_area_weighted_mean_pressure_MPa": 3.2747566171337095,
+        "maximum_contact_pressure_MPa": 22.131547927856445,
+        "nominal_interface_active_area_fraction": 0.9924042990741764,
+        "interface_area_mm2": 345.9869161474153,
+        "radial_inward_change_um": 0.03288902356555212,
+        "axial_shortening_um": 7.0179001741600135
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 11.701975726765179,
+      "interface_area_weighted_mean_pressure_MPa": 3.2813725978175334,
+      "maximum_contact_pressure_MPa": 22.131547927856445,
+      "nominal_interface_active_area_fraction": 0.9974669421367188,
+      "interface_area_mm2": 1037.4864220035806
+    }
+  },
+  {
+    "set_id": 58,
+    "time_s": 2.849999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59117382905357,
+        "interface_area_weighted_mean_pressure_MPa": 3.699290076667031,
+        "maximum_contact_pressure_MPa": 14.034296989440918,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6496746543615,
+        "radial_inward_change_um": 0.0057090962030237336,
+        "axial_shortening_um": 2.0135121653901003
+      },
+      {
+        "radial_inward_absolute_um": -19.652744079985474,
+        "interface_area_weighted_mean_pressure_MPa": 2.9175381981330246,
+        "maximum_contact_pressure_MPa": 13.421812057495117,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8463981758937,
+        "radial_inward_change_um": 0.008393390185894134,
+        "axial_shortening_um": 2.9450573207417796
+      },
+      {
+        "radial_inward_absolute_um": -19.64950364552042,
+        "interface_area_weighted_mean_pressure_MPa": 3.327820825461051,
+        "maximum_contact_pressure_MPa": 22.36865234375,
+        "nominal_interface_active_area_fraction": 0.9946634518280656,
+        "interface_area_mm2": 345.9908528338975,
+        "radial_inward_change_um": 0.03356997328072708,
+        "axial_shortening_um": 7.374653915406014
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 12.333223401537893,
+      "interface_area_weighted_mean_pressure_MPa": 3.314811945312075,
+      "maximum_contact_pressure_MPa": 22.36865234375,
+      "nominal_interface_active_area_fraction": 0.998220317955318,
+      "interface_area_mm2": 1037.4869256641527
+    }
+  },
+  {
+    "set_id": 59,
+    "time_s": 2.899999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.590884996508787,
+        "interface_area_weighted_mean_pressure_MPa": 3.7225729919221613,
+        "maximum_contact_pressure_MPa": 14.124126434326172,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.647757148495,
+        "radial_inward_change_um": 0.005997928747806469,
+        "axial_shortening_um": 2.1285576011302076
+      },
+      {
+        "radial_inward_absolute_um": -19.65228570408567,
+        "interface_area_weighted_mean_pressure_MPa": 2.943120216243683,
+        "maximum_contact_pressure_MPa": 13.393342018127441,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8446004573541,
+        "radial_inward_change_um": 0.008851766085697932,
+        "axial_shortening_um": 3.120298458899974
+      },
+      {
+        "radial_inward_absolute_um": -19.64883003535534,
+        "interface_area_weighted_mean_pressure_MPa": 3.3816442876195225,
+        "maximum_contact_pressure_MPa": 22.627254486083984,
+        "nominal_interface_active_area_fraction": 0.9964552194081986,
+        "interface_area_mm2": 345.993133650151,
+        "radial_inward_change_um": 0.034243583445807246,
+        "axial_shortening_um": 7.737271058922465
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 12.986127118952647,
+      "interface_area_weighted_mean_pressure_MPa": 3.3490462989717806,
+      "maximum_contact_pressure_MPa": 22.627254486083984,
+      "nominal_interface_active_area_fraction": 0.9988178439550277,
+      "interface_area_mm2": 1037.485491256
+    }
+  },
+  {
+    "set_id": 60,
+    "time_s": 2.9499999999999966,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.590581796736085,
+        "interface_area_weighted_mean_pressure_MPa": 3.7469155019179152,
+        "maximum_contact_pressure_MPa": 14.216753005981445,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6457483166031,
+        "radial_inward_change_um": 0.00630112852050857,
+        "axial_shortening_um": 2.2507277405061914
+      },
+      {
+        "radial_inward_absolute_um": -19.65179823529649,
+        "interface_area_weighted_mean_pressure_MPa": 2.9695809946449705,
+        "maximum_contact_pressure_MPa": 13.35665225982666,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.84243694249244,
+        "radial_inward_change_um": 0.00933923487487931,
+        "axial_shortening_um": 3.304489666132681
+      },
+      {
+        "radial_inward_absolute_um": -19.648163305811334,
+        "interface_area_weighted_mean_pressure_MPa": 3.439432495961505,
+        "maximum_contact_pressure_MPa": 22.9340763092041,
+        "nominal_interface_active_area_fraction": 0.9975315121554393,
+        "interface_area_mm2": 345.9938241185993,
+        "radial_inward_change_um": 0.03491031298981184,
+        "axial_shortening_um": 8.10410912154214
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 13.659326528181012,
+      "interface_area_weighted_mean_pressure_MPa": 3.3852490074577615,
+      "maximum_contact_pressure_MPa": 22.9340763092041,
+      "nominal_interface_active_area_fraction": 0.9991767745932846,
+      "interface_area_mm2": 1037.4820093776948
+    }
+  },
+  {
+    "set_id": 61,
+    "time_s": 3.0,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.59025847940527,
+        "interface_area_weighted_mean_pressure_MPa": 3.772759410984079,
+        "maximum_contact_pressure_MPa": 14.314913749694824,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6436104271349,
+        "radial_inward_change_um": 0.006624445851322491,
+        "axial_shortening_um": 2.3820545995029634
+      },
+      {
+        "radial_inward_absolute_um": -19.6512816773206,
+        "interface_area_weighted_mean_pressure_MPa": 2.9973477770406083,
+        "maximum_contact_pressure_MPa": 13.307439804077148,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.8398211944449,
+        "radial_inward_change_um": 0.009855792850768097,
+        "axial_shortening_um": 3.500445682917439
+      },
+      {
+        "radial_inward_absolute_um": -19.64751916940621,
+        "interface_area_weighted_mean_pressure_MPa": 3.5017554891269214,
+        "maximum_contact_pressure_MPa": 23.313692092895508,
+        "nominal_interface_active_area_fraction": 0.9979884779309274,
+        "interface_area_mm2": 345.9898757174373,
+        "radial_inward_change_um": 0.03555444939493668,
+        "axial_shortening_um": 8.47628111507104
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 14.358781397491443,
+      "interface_area_weighted_mean_pressure_MPa": 3.423899511151371,
+      "maximum_contact_pressure_MPa": 23.313692092895508,
+      "nominal_interface_active_area_fraction": 0.9993291718777166,
+      "interface_area_mm2": 1037.473307339017
+    }
+  },
+  {
+    "set_id": 62,
+    "time_s": 3.05,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.589922148366576,
+        "interface_area_weighted_mean_pressure_MPa": 3.7995931435332646,
+        "maximum_contact_pressure_MPa": 14.411125183105469,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6412035788966,
+        "radial_inward_change_um": 0.006960776890018394,
+        "axial_shortening_um": 2.517616819837255
+      },
+      {
+        "radial_inward_absolute_um": -19.650746297982902,
+        "interface_area_weighted_mean_pressure_MPa": 3.0267707555944137,
+        "maximum_contact_pressure_MPa": 13.25464916229248,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8366314515529,
+        "radial_inward_change_um": 0.010391172188466413,
+        "axial_shortening_um": 3.6992534890074644
+      },
+      {
+        "radial_inward_absolute_um": -19.646802335032806,
+        "interface_area_weighted_mean_pressure_MPa": 3.581600975403921,
+        "maximum_contact_pressure_MPa": 23.798065185546875,
+        "nominal_interface_active_area_fraction": 0.99864472702647,
+        "interface_area_mm2": 345.98493493093645,
+        "radial_inward_change_um": 0.03627128376833966,
+        "axial_shortening_um": 8.850018218775226
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 15.066888527619945,
+      "interface_area_weighted_mean_pressure_MPa": 3.4692754614119514,
+      "maximum_contact_pressure_MPa": 23.798065185546875,
+      "nominal_interface_active_area_fraction": 0.9995480280882003,
+      "interface_area_mm2": 1037.462769961386
+    }
+  },
+  {
+    "set_id": 63,
+    "time_s": 3.0999999999999996,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58956390148264,
+        "interface_area_weighted_mean_pressure_MPa": 3.8279458810983304,
+        "maximum_contact_pressure_MPa": 14.526659965515137,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6389671644288,
+        "radial_inward_change_um": 0.007319023773952438,
+        "axial_shortening_um": 2.6665555736876323
+      },
+      {
+        "radial_inward_absolute_um": -19.6501625332251,
+        "interface_area_weighted_mean_pressure_MPa": 3.0571244354173146,
+        "maximum_contact_pressure_MPa": 13.1983003616333,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.83346719566373,
+        "radial_inward_change_um": 0.010974936946269054,
+        "axial_shortening_um": 3.9187839701366207
+      },
+      {
+        "radial_inward_absolute_um": -19.64644806197865,
+        "interface_area_weighted_mean_pressure_MPa": 3.608530697488509,
+        "maximum_contact_pressure_MPa": 24.048627853393555,
+        "nominal_interface_active_area_fraction": 0.9986446118333618,
+        "interface_area_mm2": 345.97994209650415,
+        "radial_inward_change_um": 0.03662555682249646,
+        "axial_shortening_um": 9.230136014850398
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 15.81547555867465,
+      "interface_area_weighted_mean_pressure_MPa": 3.4978207462571285,
+      "maximum_contact_pressure_MPa": 24.048627853393555,
+      "nominal_interface_active_area_fraction": 0.9995479916668432,
+      "interface_area_mm2": 1037.4523764565965
+    }
+  },
+  {
+    "set_id": 64,
+    "time_s": 3.1499999999999995,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.589197014992383,
+        "interface_area_weighted_mean_pressure_MPa": 3.85678964172837,
+        "maximum_contact_pressure_MPa": 14.63662338256836,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.63657266444625,
+        "radial_inward_change_um": 0.00768591026421106,
+        "axial_shortening_um": 2.8193703336822735
+      },
+      {
+        "radial_inward_absolute_um": -19.64956913360026,
+        "interface_area_weighted_mean_pressure_MPa": 3.088735553701747,
+        "maximum_contact_pressure_MPa": 13.145678520202637,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.82989513526707,
+        "radial_inward_change_um": 0.011568336571109228,
+        "axial_shortening_um": 4.141785123462878
+      },
+      {
+        "radial_inward_absolute_um": -19.645867928628842,
+        "interface_area_weighted_mean_pressure_MPa": 3.6647098834079697,
+        "maximum_contact_pressure_MPa": 24.421533584594727,
+        "nominal_interface_active_area_fraction": 0.9990959721452088,
+        "interface_area_mm2": 345.97476368682885,
+        "radial_inward_change_um": 0.03720569017230346,
+        "axial_shortening_um": 9.612550456538669
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 16.57370591368382,
+      "interface_area_weighted_mean_pressure_MPa": 3.536703256460491,
+      "maximum_contact_pressure_MPa": 24.421533584594727,
+      "nominal_interface_active_area_fraction": 0.9996985170687891,
+      "interface_area_mm2": 1037.4412314865422
+    }
+  },
+  {
+    "set_id": 65,
+    "time_s": 3.1999999999999993,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.588821749490364,
+        "interface_area_weighted_mean_pressure_MPa": 3.8862085608939068,
+        "maximum_contact_pressure_MPa": 14.74691390991211,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.63411254331174,
+        "radial_inward_change_um": 0.008061175766229667,
+        "axial_shortening_um": 2.9758390975143802
+      },
+      {
+        "radial_inward_absolute_um": -19.64897186803152,
+        "interface_area_weighted_mean_pressure_MPa": 3.1214278804529325,
+        "maximum_contact_pressure_MPa": 13.097442626953125,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8259871099695,
+        "radial_inward_change_um": 0.01216560213984863,
+        "axial_shortening_um": 4.369159280831708
+      },
+      {
+        "radial_inward_absolute_um": -19.645253322378565,
+        "interface_area_weighted_mean_pressure_MPa": 3.7235839020618346,
+        "maximum_contact_pressure_MPa": 24.783016204833984,
+        "nominal_interface_active_area_fraction": 0.9993227998462878,
+        "interface_area_mm2": 345.9697097510839,
+        "radial_inward_change_um": 0.03782029642258067,
+        "axial_shortening_um": 9.999039195272251
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 17.34403757361834,
+      "interface_area_weighted_mean_pressure_MPa": 3.57703656984153,
+      "maximum_contact_pressure_MPa": 24.783016204833984,
+      "nominal_interface_active_area_fraction": 0.9997741623206706,
+      "interface_area_mm2": 1037.4298094043652
+    }
+  },
+  {
+    "set_id": 66,
+    "time_s": 3.249999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.588435877757355,
+        "interface_area_weighted_mean_pressure_MPa": 3.9162546990726015,
+        "maximum_contact_pressure_MPa": 14.859374046325684,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.6316773036258,
+        "radial_inward_change_um": 0.008447047499238636,
+        "axial_shortening_um": 3.137460654306392
+      },
+      {
+        "radial_inward_absolute_um": -19.64835977955155,
+        "interface_area_weighted_mean_pressure_MPa": 3.1550861464448436,
+        "maximum_contact_pressure_MPa": 13.056512832641602,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.82195213460056,
+        "radial_inward_change_um": 0.01277769061981715,
+        "axial_shortening_um": 4.603176527599649
+      },
+      {
+        "radial_inward_absolute_um": -19.64458396358046,
+        "interface_area_weighted_mean_pressure_MPa": 3.783917801971989,
+        "maximum_contact_pressure_MPa": 25.147216796875,
+        "nominal_interface_active_area_fraction": 0.999550392778648,
+        "interface_area_mm2": 345.96492289899857,
+        "radial_inward_change_um": 0.038489655220686814,
+        "axial_shortening_um": 10.390531202442943
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 18.131168384348985,
+      "interface_area_weighted_mean_pressure_MPa": 3.6183877306449372,
+      "maximum_contact_pressure_MPa": 25.147216796875,
+      "nominal_interface_active_area_fraction": 0.999850062130353,
+      "interface_area_mm2": 1037.4185523372248
+    }
+  },
+  {
+    "set_id": 67,
+    "time_s": 3.299999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.588042519654564,
+        "interface_area_weighted_mean_pressure_MPa": 3.946702528068179,
+        "maximum_contact_pressure_MPa": 14.972497940063477,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.62922609485736,
+        "radial_inward_change_um": 0.008840405602029477,
+        "axial_shortening_um": 3.3031989484531956
+      },
+      {
+        "radial_inward_absolute_um": -19.647735862433024,
+        "interface_area_weighted_mean_pressure_MPa": 3.189382950336473,
+        "maximum_contact_pressure_MPa": 13.017162322998047,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.81756331091964,
+        "radial_inward_change_um": 0.013401607738344978,
+        "axial_shortening_um": 4.842881952847378
+      },
+      {
+        "radial_inward_absolute_um": -19.64389980373538,
+        "interface_area_weighted_mean_pressure_MPa": 3.8434343502586765,
+        "maximum_contact_pressure_MPa": 25.500722885131836,
+        "nominal_interface_active_area_fraction": 0.9997766010470289,
+        "interface_area_mm2": 345.9599248967106,
+        "radial_inward_change_um": 0.03917381506576589,
+        "axial_shortening_um": 10.786358667754497
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 18.93243956905507,
+      "interface_area_weighted_mean_pressure_MPa": 3.6598130584370345,
+      "maximum_contact_pressure_MPa": 25.500722885131836,
+      "nominal_interface_active_area_fraction": 0.999925499725492,
+      "interface_area_mm2": 1037.4067143024877
+    }
+  },
+  {
+    "set_id": 68,
+    "time_s": 3.3499999999999988,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58764350321481,
+        "interface_area_weighted_mean_pressure_MPa": 3.977401911944717,
+        "maximum_contact_pressure_MPa": 15.085206031799316,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.62676101223195,
+        "radial_inward_change_um": 0.00923942204178374,
+        "axial_shortening_um": 3.471977588098113
+      },
+      {
+        "radial_inward_absolute_um": -19.64710280641696,
+        "interface_area_weighted_mean_pressure_MPa": 3.2240360113043254,
+        "maximum_contact_pressure_MPa": 12.977326393127441,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8127615416558,
+        "radial_inward_change_um": 0.014034663754408427,
+        "axial_shortening_um": 5.086457700706551
+      },
+      {
+        "radial_inward_absolute_um": -19.643186028138043,
+        "interface_area_weighted_mean_pressure_MPa": 3.904087610741031,
+        "maximum_contact_pressure_MPa": 25.864498138427734,
+        "nominal_interface_active_area_fraction": 0.9997765790780095,
+        "interface_area_mm2": 345.954621061804,
+        "radial_inward_change_um": 0.03988759066310266,
+        "axial_shortening_um": 11.184221969305002
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 19.742657258109666,
+      "interface_area_weighted_mean_pressure_MPa": 3.7018200941732347,
+      "maximum_contact_pressure_MPa": 25.864498138427734,
+      "nominal_interface_active_area_fraction": 0.9999254926385692,
+      "interface_area_mm2": 1037.3941436156917
+    }
+  },
+  {
+    "set_id": 69,
+    "time_s": 3.3999999999999986,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.587239513612467,
+        "interface_area_weighted_mean_pressure_MPa": 4.0082703992948545,
+        "maximum_contact_pressure_MPa": 15.197259902954102,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6242944758329,
+        "radial_inward_change_um": 0.009643411644127298,
+        "axial_shortening_um": 3.643315121311728
+      },
+      {
+        "radial_inward_absolute_um": -19.64646272917265,
+        "interface_area_weighted_mean_pressure_MPa": 3.258950413140029,
+        "maximum_contact_pressure_MPa": 12.903746604919434,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8075717337799,
+        "radial_inward_change_um": 0.014674740998717795,
+        "axial_shortening_um": 5.333303650939849
+      },
+      {
+        "radial_inward_absolute_um": -19.64246334402701,
+        "interface_area_weighted_mean_pressure_MPa": 3.9647527596455836,
+        "maximum_contact_pressure_MPa": 26.23319435119629,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.94903525697566,
+        "radial_inward_change_um": 0.040610274774135036,
+        "axial_shortening_um": 11.583998023344657
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 20.560616795596232,
+      "interface_area_weighted_mean_pressure_MPa": 3.7439746040575383,
+      "maximum_contact_pressure_MPa": 26.23319435119629,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1037.3809014665885
+    }
+  },
+  {
+    "set_id": 70,
+    "time_s": 3.4499999999999984,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.586830499571413,
+        "interface_area_weighted_mean_pressure_MPa": 4.039245971647604,
+        "maximum_contact_pressure_MPa": 15.308737754821777,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6218199160056,
+        "radial_inward_change_um": 0.010052425685181277,
+        "axial_shortening_um": 3.8174657250671444
+      },
+      {
+        "radial_inward_absolute_um": -19.6458101437362,
+        "interface_area_weighted_mean_pressure_MPa": 3.294004211554898,
+        "maximum_contact_pressure_MPa": 12.831554412841797,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8019536813646,
+        "radial_inward_change_um": 0.015327326435169653,
+        "axial_shortening_um": 5.583722298856337
+      },
+      {
+        "radial_inward_absolute_um": -19.64170991202012,
+        "interface_area_weighted_mean_pressure_MPa": 4.025654264299373,
+        "maximum_contact_pressure_MPa": 26.609779357910156,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.94319039359397,
+        "radial_inward_change_um": 0.041363706781027076,
+        "axial_shortening_um": 11.985884142653108
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 21.387072166576587,
+      "interface_area_weighted_mean_pressure_MPa": 3.7862901476078616,
+      "maximum_contact_pressure_MPa": 26.609779357910156,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1037.3669639909642
+    }
+  },
+  {
+    "set_id": 71,
+    "time_s": 3.4999999999999982,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.586414690063425,
+        "interface_area_weighted_mean_pressure_MPa": 4.070488746758958,
+        "maximum_contact_pressure_MPa": 15.419611930847168,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.61932574589144,
+        "radial_inward_change_um": 0.010468235193169306,
+        "axial_shortening_um": 3.9946577818560898
+      },
+      {
+        "radial_inward_absolute_um": -19.64515015831938,
+        "interface_area_weighted_mean_pressure_MPa": 3.329396516882605,
+        "maximum_contact_pressure_MPa": 12.757556915283203,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.7959031098922,
+        "radial_inward_change_um": 0.015987311851986874,
+        "axial_shortening_um": 5.83778578698896
+      },
+      {
+        "radial_inward_absolute_um": -19.640932448546803,
+        "interface_area_weighted_mean_pressure_MPa": 4.087178126002659,
+        "maximum_contact_pressure_MPa": 26.99071502685547,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.93709500886433,
+        "radial_inward_change_um": 0.04214117025434305,
+        "axial_shortening_um": 12.390035007343817
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 22.222478576188866,
+      "interface_area_weighted_mean_pressure_MPa": 3.8290151646576134,
+      "maximum_contact_pressure_MPa": 26.99071502685547,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.352323864648
+    }
+  },
+  {
+    "set_id": 72,
+    "time_s": 3.549999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58598936451293,
+        "interface_area_weighted_mean_pressure_MPa": 4.102144286364455,
+        "maximum_contact_pressure_MPa": 15.53006362915039,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.61679220318007,
+        "radial_inward_change_um": 0.01089356074366421,
+        "axial_shortening_um": 4.176197318478602
+      },
+      {
+        "radial_inward_absolute_um": -19.644477700150883,
+        "interface_area_weighted_mean_pressure_MPa": 3.3652888379581904,
+        "maximum_contact_pressure_MPa": 12.682234764099121,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7892552897166,
+        "radial_inward_change_um": 0.016659770020485354,
+        "axial_shortening_um": 6.096575065898723
+      },
+      {
+        "radial_inward_absolute_um": -19.64013243906069,
+        "interface_area_weighted_mean_pressure_MPa": 4.14909695677529,
+        "maximum_contact_pressure_MPa": 27.373477935791016,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.9306076795807,
+        "radial_inward_change_um": 0.04294117974045619,
+        "axial_shortening_um": 12.795684455360044
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 23.06845683973737,
+      "interface_area_weighted_mean_pressure_MPa": 3.8721761947486146,
+      "maximum_contact_pressure_MPa": 27.373477935791016,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.3366551724775
+    }
+  },
+  {
+    "set_id": 73,
+    "time_s": 3.599999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.585557002209544,
+        "interface_area_weighted_mean_pressure_MPa": 4.134047590558699,
+        "maximum_contact_pressure_MPa": 15.640583992004395,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.61419796206144,
+        "radial_inward_change_um": 0.011325923047049713,
+        "axial_shortening_um": 4.360691317039927
+      },
+      {
+        "radial_inward_absolute_um": -19.643799524354105,
+        "interface_area_weighted_mean_pressure_MPa": 3.4014637809153503,
+        "maximum_contact_pressure_MPa": 12.611623764038086,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.78193443264894,
+        "radial_inward_change_um": 0.017337945817264,
+        "axial_shortening_um": 6.358899070768851
+      },
+      {
+        "radial_inward_absolute_um": -19.63930865613641,
+        "interface_area_weighted_mean_pressure_MPa": 4.211251166338404,
+        "maximum_contact_pressure_MPa": 27.754352569580078,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.9236530668763,
+        "radial_inward_change_um": 0.04376496266473495,
+        "axial_shortening_um": 13.20312447257417
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 23.92271486038295,
+      "interface_area_weighted_mean_pressure_MPa": 3.915592580787397,
+      "maximum_contact_pressure_MPa": 27.754352569580078,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.3197854615867
+    }
+  },
+  {
+    "set_id": 74,
+    "time_s": 3.6499999999999977,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58511595184081,
+        "interface_area_weighted_mean_pressure_MPa": 4.166339219005429,
+        "maximum_contact_pressure_MPa": 15.751355171203613,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6114764775101,
+        "radial_inward_change_um": 0.011766973415785031,
+        "axial_shortening_um": 4.548487362294566
+      },
+      {
+        "radial_inward_absolute_um": -19.643103901654875,
+        "interface_area_weighted_mean_pressure_MPa": 3.4380961399931276,
+        "maximum_contact_pressure_MPa": 12.540928840637207,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7738107175594,
+        "radial_inward_change_um": 0.018033568516493403,
+        "axial_shortening_um": 6.625081932877671
+      },
+      {
+        "radial_inward_absolute_um": -19.63846044647874,
+        "interface_area_weighted_mean_pressure_MPa": 4.2749313901364445,
+        "maximum_contact_pressure_MPa": 28.13793182373047,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.91625225653036,
+        "radial_inward_change_um": 0.044613172322407024,
+        "axial_shortening_um": 13.61205194283095
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 24.785621238003188,
+      "interface_area_weighted_mean_pressure_MPa": 3.9597998670923893,
+      "maximum_contact_pressure_MPa": 28.13793182373047,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1037.3015394515999
+    }
+  },
+  {
+    "set_id": 75,
+    "time_s": 3.6999999999999975,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.584663038000627,
+        "interface_area_weighted_mean_pressure_MPa": 4.19917990220561,
+        "maximum_contact_pressure_MPa": 15.8628568649292,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6086397836076,
+        "radial_inward_change_um": 0.012219887255966455,
+        "axial_shortening_um": 4.740947774454711
+      },
+      {
+        "radial_inward_absolute_um": -19.642388353612535,
+        "interface_area_weighted_mean_pressure_MPa": 3.4754252075220693,
+        "maximum_contact_pressure_MPa": 12.467331886291504,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7649637294212,
+        "radial_inward_change_um": 0.01874911655883338,
+        "axial_shortening_um": 6.896294812051403
+      },
+      {
+        "radial_inward_absolute_um": -19.637644896407153,
+        "interface_area_weighted_mean_pressure_MPa": 4.336655602838923,
+        "maximum_contact_pressure_MPa": 28.512088775634766,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.90877314628614,
+        "radial_inward_change_um": 0.04542872239399287,
+        "axial_shortening_um": 14.022295561716446
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 25.65953814822256,
+      "interface_area_weighted_mean_pressure_MPa": 4.003770272799239,
+      "maximum_contact_pressure_MPa": 28.512088775634766,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1037.2823766593149
+    }
+  },
+  {
+    "set_id": 76,
+    "time_s": 3.7499999999999973,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.584199240648488,
+        "interface_area_weighted_mean_pressure_MPa": 4.232532777873095,
+        "maximum_contact_pressure_MPa": 15.975112915039062,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.60568204587116,
+        "radial_inward_change_um": 0.012683684608106205,
+        "axial_shortening_um": 4.937467591123752
+      },
+      {
+        "radial_inward_absolute_um": -19.64165444145451,
+        "interface_area_weighted_mean_pressure_MPa": 3.5133069146281506,
+        "maximum_contact_pressure_MPa": 12.383010864257812,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.755296041356,
+        "radial_inward_change_um": 0.019483028716859252,
+        "axial_shortening_um": 7.1721691744530895
+      },
+      {
+        "radial_inward_absolute_um": -19.63680862350202,
+        "interface_area_weighted_mean_pressure_MPa": 4.399742865366475,
+        "maximum_contact_pressure_MPa": 28.888216018676758,
+        "nominal_interface_active_area_fraction": 0.9999999999999996,
+        "interface_area_mm2": 345.9010764247885,
+        "radial_inward_change_um": 0.046264995299125644,
+        "axial_shortening_um": 14.434351295840719
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 26.543988061417558,
+      "interface_area_weighted_mean_pressure_MPa": 4.048550339506935,
+      "maximum_contact_pressure_MPa": 28.888216018676758,
+      "nominal_interface_active_area_fraction": 0.9999999999999996,
+      "interface_area_mm2": 1037.2620545120158
+    }
+  },
+  {
+    "set_id": 77,
+    "time_s": 3.799999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58372224002273,
+        "interface_area_weighted_mean_pressure_MPa": 4.266575354455017,
+        "maximum_contact_pressure_MPa": 16.088661193847656,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.60253366945045,
+        "radial_inward_change_um": 0.01316068523386349,
+        "axial_shortening_um": 5.138698539060688
+      },
+      {
+        "radial_inward_absolute_um": -19.64089892240642,
+        "interface_area_weighted_mean_pressure_MPa": 3.55192750800034,
+        "maximum_contact_pressure_MPa": 12.322721481323242,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.7445143867651,
+        "radial_inward_change_um": 0.020238547764947157,
+        "axial_shortening_um": 7.453287975315166
+      },
+      {
+        "radial_inward_absolute_um": -19.6359541686161,
+        "interface_area_weighted_mean_pressure_MPa": 4.4643680881416,
+        "maximum_contact_pressure_MPa": 29.27001953125,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.89323734438585,
+        "radial_inward_change_um": 0.04711945018504693,
+        "axial_shortening_um": 14.8470789926151
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 27.439065506990953,
+      "interface_area_weighted_mean_pressure_MPa": 4.09431979692722,
+      "maximum_contact_pressure_MPa": 29.27001953125,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.2402854006014
+    }
+  },
+  {
+    "set_id": 78,
+    "time_s": 3.849999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.583224853840473,
+        "interface_area_weighted_mean_pressure_MPa": 4.301868333872641,
+        "maximum_contact_pressure_MPa": 16.207122802734375,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.59914068927435,
+        "radial_inward_change_um": 0.01365807141612052,
+        "axial_shortening_um": 5.347303974769462
+      },
+      {
+        "radial_inward_absolute_um": -19.640114535043526,
+        "interface_area_weighted_mean_pressure_MPa": 3.5918713397213815,
+        "maximum_contact_pressure_MPa": 12.310628890991211,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.7313577880184,
+        "radial_inward_change_um": 0.021022935127842146,
+        "axial_shortening_um": 7.742891350617238
+      },
+      {
+        "radial_inward_absolute_um": -19.635088701471602,
+        "interface_area_weighted_mean_pressure_MPa": 4.529024451081427,
+        "maximum_contact_pressure_MPa": 29.645551681518555,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.88601151247724,
+        "radial_inward_change_um": 0.047984917329543464,
+        "axial_shortening_um": 15.25668431939165
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 28.346879644778348,
+      "interface_area_weighted_mean_pressure_MPa": 4.140958726443653,
+      "maximum_contact_pressure_MPa": 29.645551681518555,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1037.21650998977
+    }
+  },
+  {
+    "set_id": 79,
+    "time_s": 3.899999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.582712679455543,
+        "interface_area_weighted_mean_pressure_MPa": 4.33799956938374,
+        "maximum_contact_pressure_MPa": 16.3294734954834,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.59558408113685,
+        "radial_inward_change_um": 0.01417024580105064,
+        "axial_shortening_um": 5.561253088519432
+      },
+      {
+        "radial_inward_absolute_um": -19.639305900496915,
+        "interface_area_weighted_mean_pressure_MPa": 3.6326429811122694,
+        "maximum_contact_pressure_MPa": 12.30874252319336,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.7171667873572,
+        "radial_inward_change_um": 0.021831569674453988,
+        "axial_shortening_um": 8.037630466366588
+      },
+      {
+        "radial_inward_absolute_um": -19.634225570014053,
+        "interface_area_weighted_mean_pressure_MPa": 4.591435006752409,
+        "maximum_contact_pressure_MPa": 30.001955032348633,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.8789576928205,
+        "radial_inward_change_um": 0.048848048787093035,
+        "axial_shortening_um": 15.665219156035633
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 29.26410271092165,
+      "interface_area_weighted_mean_pressure_MPa": 4.187404558776522,
+      "maximum_contact_pressure_MPa": 30.001955032348633,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1037.1917085613145
+    }
+  },
+  {
+    "set_id": 80,
+    "time_s": 3.9499999999999966,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58218712813146,
+        "interface_area_weighted_mean_pressure_MPa": 4.374779622714575,
+        "maximum_contact_pressure_MPa": 16.45392417907715,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.59186321577147,
+        "radial_inward_change_um": 0.014695797125135357,
+        "axial_shortening_um": 5.779838323141339
+      },
+      {
+        "radial_inward_absolute_um": -19.63847717824756,
+        "interface_area_weighted_mean_pressure_MPa": 3.674062683571785,
+        "maximum_contact_pressure_MPa": 12.314188003540039,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7023476336117,
+        "radial_inward_change_um": 0.022660291923809694,
+        "axial_shortening_um": 8.336226634775349
+      },
+      {
+        "radial_inward_absolute_um": -19.633364994319557,
+        "interface_area_weighted_mean_pressure_MPa": 4.652155568275051,
+        "maximum_contact_pressure_MPa": 30.346481323242188,
+        "nominal_interface_active_area_fraction": 1.0000000000000004,
+        "interface_area_mm2": 345.872004542059,
+        "radial_inward_change_um": 0.04970862448158897,
+        "axial_shortening_um": 16.073485899220593
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 30.18955085713728,
+      "interface_area_weighted_mean_pressure_MPa": 4.233719381439426,
+      "maximum_contact_pressure_MPa": 30.346481323242188,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.1662153914422
+    }
+  },
+  {
+    "set_id": 81,
+    "time_s": 4.0,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.581646362219654,
+        "interface_area_weighted_mean_pressure_MPa": 4.412325235180138,
+        "maximum_contact_pressure_MPa": 16.58060646057129,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.5880185904007,
+        "radial_inward_change_um": 0.015236563036939543,
+        "axial_shortening_um": 6.0035661884789615
+      },
+      {
+        "radial_inward_absolute_um": -19.63762816547665,
+        "interface_area_weighted_mean_pressure_MPa": 3.7160772849167154,
+        "maximum_contact_pressure_MPa": 12.319977760314941,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.6869965446448,
+        "radial_inward_change_um": 0.0235093046947199,
+        "axial_shortening_um": 8.638745076637047
+      },
+      {
+        "radial_inward_absolute_um": -19.632487884324263,
+        "interface_area_weighted_mean_pressure_MPa": 4.714220528830505,
+        "maximum_contact_pressure_MPa": 30.696731567382812,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.864960345627,
+        "radial_inward_change_um": 0.05058573447688275,
+        "axial_shortening_um": 16.481725343805564
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 31.12403660892157,
+      "interface_area_weighted_mean_pressure_MPa": 4.280936163086126,
+      "maximum_contact_pressure_MPa": 30.696731567382812,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.1399754806725
+    }
+  },
+  {
+    "set_id": 82,
+    "time_s": 4.05,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5811157967561,
+        "interface_area_weighted_mean_pressure_MPa": 4.449746323073371,
+        "maximum_contact_pressure_MPa": 16.705520629882812,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.58400199818436,
+        "radial_inward_change_um": 0.015767128500492333,
+        "axial_shortening_um": 6.220114208999149
+      },
+      {
+        "radial_inward_absolute_um": -19.636801554930024,
+        "interface_area_weighted_mean_pressure_MPa": 3.7585368590298796,
+        "maximum_contact_pressure_MPa": 12.340337753295898,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.67219507942247,
+        "radial_inward_change_um": 0.024335915241344708,
+        "axial_shortening_um": 8.932494072674775
+      },
+      {
+        "radial_inward_absolute_um": -19.63178666663988,
+        "interface_area_weighted_mean_pressure_MPa": 4.752540667460551,
+        "maximum_contact_pressure_MPa": 30.888906478881836,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8596807215421,
+        "radial_inward_change_um": 0.05128695216126644,
+        "axial_shortening_um": 16.891497130279387
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 32.04410541195331,
+      "interface_area_weighted_mean_pressure_MPa": 4.320341749973644,
+      "maximum_contact_pressure_MPa": 30.888906478881836,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1037.115877799149
+    }
+  },
+  {
+    "set_id": 83,
+    "time_s": 4.1,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.58052555469506,
+        "interface_area_weighted_mean_pressure_MPa": 4.489556245746005,
+        "maximum_contact_pressure_MPa": 16.840778350830078,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.57988473734497,
+        "radial_inward_change_um": 0.016357370561532747,
+        "axial_shortening_um": 6.463068435169253
+      },
+      {
+        "radial_inward_absolute_um": -19.635883071122766,
+        "interface_area_weighted_mean_pressure_MPa": 3.8017216778259075,
+        "maximum_contact_pressure_MPa": 12.334763526916504,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.65523731050007,
+        "radial_inward_change_um": 0.025254399048602494,
+        "axial_shortening_um": 9.251197147655448
+      },
+      {
+        "radial_inward_absolute_um": -19.630716523078224,
+        "interface_area_weighted_mean_pressure_MPa": 4.836293307009883,
+        "maximum_contact_pressure_MPa": 31.359975814819336,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.8509876021011,
+        "radial_inward_change_um": 0.0523570957229218,
+        "axial_shortening_um": 17.297563806592095
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 33.011829389416796,
+      "interface_area_weighted_mean_pressure_MPa": 4.375935723176093,
+      "maximum_contact_pressure_MPa": 31.359975814819336,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.0861096499461
+    }
+  },
+  {
+    "set_id": 84,
+    "time_s": 4.1499999999999995,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5799281969018,
+        "interface_area_weighted_mean_pressure_MPa": 4.529640735822785,
+        "maximum_contact_pressure_MPa": 16.977333068847656,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.57566901962633,
+        "radial_inward_change_um": 0.016954728354793502,
+        "axial_shortening_um": 6.706232145222626
+      },
+      {
+        "radial_inward_absolute_um": -19.634961020622924,
+        "interface_area_weighted_mean_pressure_MPa": 3.8452200272027546,
+        "maximum_contact_pressure_MPa": 12.33586311340332,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6386000617068,
+        "radial_inward_change_um": 0.026176449548444225,
+        "axial_shortening_um": 9.566600554339614
+      },
+      {
+        "radial_inward_absolute_um": -19.629762626220163,
+        "interface_area_weighted_mean_pressure_MPa": 4.901786409954815,
+        "maximum_contact_pressure_MPa": 31.72211265563965,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.84353950852835,
+        "radial_inward_change_um": 0.053310992580982486,
+        "axial_shortening_um": 17.70357461372368
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 33.97640731328592,
+      "interface_area_weighted_mean_pressure_MPa": 4.425636853365432,
+      "maximum_contact_pressure_MPa": 31.72211265563965,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1037.0578085898615
+    }
+  },
+  {
+    "set_id": 85,
+    "time_s": 4.199999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57932633587956,
+        "interface_area_weighted_mean_pressure_MPa": 4.570031055515789,
+        "maximum_contact_pressure_MPa": 17.116737365722656,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.57130650960727,
+        "radial_inward_change_um": 0.017556589377033305,
+        "axial_shortening_um": 6.949397709734111
+      },
+      {
+        "radial_inward_absolute_um": -19.634036547851043,
+        "interface_area_weighted_mean_pressure_MPa": 3.889100048919946,
+        "maximum_contact_pressure_MPa": 12.343679428100586,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.6220555466923,
+        "radial_inward_change_um": 0.027100922320325793,
+        "axial_shortening_um": 9.880434280168377
+      },
+      {
+        "radial_inward_absolute_um": -19.62885892558344,
+        "interface_area_weighted_mean_pressure_MPa": 4.961216458695296,
+        "maximum_contact_pressure_MPa": 32.061458587646484,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.836675890082,
+        "radial_inward_change_um": 0.054214693217705445,
+        "axial_shortening_um": 18.110324641183492
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 34.94015663108598,
+      "interface_area_weighted_mean_pressure_MPa": 4.473545408011349,
+      "maximum_contact_pressure_MPa": 32.061458587646484,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.0300379463815
+    }
+  },
+  {
+    "set_id": 86,
+    "time_s": 4.249999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57871620657709,
+        "interface_area_weighted_mean_pressure_MPa": 4.610680722829974,
+        "maximum_contact_pressure_MPa": 17.25627899169922,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.5667689580323,
+        "radial_inward_change_um": 0.01816671867950248,
+        "axial_shortening_um": 7.194992746396844
+      },
+      {
+        "radial_inward_absolute_um": -19.63309651286782,
+        "interface_area_weighted_mean_pressure_MPa": 3.9333439455508383,
+        "maximum_contact_pressure_MPa": 12.351188659667969,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.6053092489244,
+        "radial_inward_change_um": 0.028040957303549163,
+        "axial_shortening_um": 10.19635385974595
+      },
+      {
+        "radial_inward_absolute_um": -19.627915387443647,
+        "interface_area_weighted_mean_pressure_MPa": 5.0235109173090775,
+        "maximum_contact_pressure_MPa": 32.39962387084961,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8297233874137,
+        "radial_inward_change_um": 0.05515823135749898,
+        "axial_shortening_um": 18.517388462302044
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 35.90873506844484,
+      "interface_area_weighted_mean_pressure_MPa": 4.522617004643431,
+      "maximum_contact_pressure_MPa": 32.39962387084961,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1037.0018015943704
+    }
+  },
+  {
+    "set_id": 87,
+    "time_s": 4.299999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57809822586461,
+        "interface_area_weighted_mean_pressure_MPa": 4.651518766387974,
+        "maximum_contact_pressure_MPa": 17.3961124420166,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.5620371294091,
+        "radial_inward_change_um": 0.018784699391982684,
+        "axial_shortening_um": 7.4429918682305996
+      },
+      {
+        "radial_inward_absolute_um": -19.632138641806,
+        "interface_area_weighted_mean_pressure_MPa": 3.9780031749381184,
+        "maximum_contact_pressure_MPa": 12.359557151794434,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.5884840581825,
+        "radial_inward_change_um": 0.028998828365367046,
+        "axial_shortening_um": 10.514237881634354
+      },
+      {
+        "radial_inward_absolute_um": -19.626959440581263,
+        "interface_area_weighted_mean_pressure_MPa": 5.074305149070119,
+        "maximum_contact_pressure_MPa": 32.59237289428711,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8228574655234,
+        "radial_inward_change_um": 0.056114178219882405,
+        "axial_shortening_um": 18.926087288103258
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 36.88331703796821,
+      "interface_area_weighted_mean_pressure_MPa": 4.5680546784337865,
+      "maximum_contact_pressure_MPa": 32.59237289428711,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.9733786531149
+    }
+  },
+  {
+    "set_id": 88,
+    "time_s": 4.349999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57746820824375,
+        "interface_area_weighted_mean_pressure_MPa": 4.692481772999723,
+        "maximum_contact_pressure_MPa": 17.537250518798828,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.557129234266,
+        "radial_inward_change_um": 0.01941471701284314,
+        "axial_shortening_um": 7.695602137542632
+      },
+      {
+        "radial_inward_absolute_um": -19.631157230736765,
+        "interface_area_weighted_mean_pressure_MPa": 4.023011548808306,
+        "maximum_contact_pressure_MPa": 12.371450424194336,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.5715837231189,
+        "radial_inward_change_um": 0.029980239434603817,
+        "axial_shortening_um": 10.835779669343662
+      },
+      {
+        "radial_inward_absolute_um": -19.62587605387542,
+        "interface_area_weighted_mean_pressure_MPa": 5.146146525892899,
+        "maximum_contact_pressure_MPa": 32.913124084472656,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8160512301665,
+        "radial_inward_change_um": 0.05719756492572614,
+        "axial_shortening_um": 19.335069492882248
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 37.86645129976854,
+      "interface_area_weighted_mean_pressure_MPa": 4.620669527282069,
+      "maximum_contact_pressure_MPa": 32.913124084472656,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1036.9447641875513
+    }
+  },
+  {
+    "set_id": 89,
+    "time_s": 4.399999999999999,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57682620362995,
+        "interface_area_weighted_mean_pressure_MPa": 4.733731248720112,
+        "maximum_contact_pressure_MPa": 17.6796932220459,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.55201141522275,
+        "radial_inward_change_um": 0.020056721626644958,
+        "axial_shortening_um": 7.951754434578656
+      },
+      {
+        "radial_inward_absolute_um": -19.630154166570705,
+        "interface_area_weighted_mean_pressure_MPa": 4.068504556821219,
+        "maximum_contact_pressure_MPa": 12.456673622131348,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.55458207446014,
+        "radial_inward_change_um": 0.030983303600663703,
+        "axial_shortening_um": 11.159740278621655
+      },
+      {
+        "radial_inward_absolute_um": -19.624812416342056,
+        "interface_area_weighted_mean_pressure_MPa": 5.211241600611772,
+        "maximum_contact_pressure_MPa": 33.18849182128906,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.8092717295989,
+        "radial_inward_change_um": 0.05826120245908939,
+        "axial_shortening_um": 19.744964628106295
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 38.8564593413066,
+      "interface_area_weighted_mean_pressure_MPa": 4.671291636554272,
+      "maximum_contact_pressure_MPa": 33.18849182128906,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1036.9158652192818
+    }
+  },
+  {
+    "set_id": 90,
+    "time_s": 4.449999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.576175327740494,
+        "interface_area_weighted_mean_pressure_MPa": 4.775137946746478,
+        "maximum_contact_pressure_MPa": 17.822811126708984,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.54674436344055,
+        "radial_inward_change_um": 0.020707597516100407,
+        "axial_shortening_um": 8.210414771441732
+      },
+      {
+        "radial_inward_absolute_um": -19.629133070829727,
+        "interface_area_weighted_mean_pressure_MPa": 4.1143018050895925,
+        "maximum_contact_pressure_MPa": 12.549863815307617,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.5375411175975,
+        "radial_inward_change_um": 0.03200439934164123,
+        "axial_shortening_um": 11.485750082300045
+      },
+      {
+        "radial_inward_absolute_um": -19.623747276226748,
+        "interface_area_weighted_mean_pressure_MPa": 5.27361803689898,
+        "maximum_contact_pressure_MPa": 33.44808578491211,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.8025940629588,
+        "radial_inward_change_um": 0.05932634257439773,
+        "axial_shortening_um": 20.15595285685571
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 39.85211771059748,
+      "interface_area_weighted_mean_pressure_MPa": 4.721161000649039,
+      "maximum_contact_pressure_MPa": 33.44808578491211,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1036.8868795439969
+    }
+  },
+  {
+    "set_id": 91,
+    "time_s": 4.499999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57551578828518,
+        "interface_area_weighted_mean_pressure_MPa": 4.816702319926487,
+        "maximum_contact_pressure_MPa": 17.965553283691406,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.5413845229243,
+        "radial_inward_change_um": 0.02136713697141346,
+        "axial_shortening_um": 8.471344922218828
+      },
+      {
+        "radial_inward_absolute_um": -19.628095451889997,
+        "interface_area_weighted_mean_pressure_MPa": 4.160408098419034,
+        "maximum_contact_pressure_MPa": 12.643567085266113,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.52041482445776,
+        "radial_inward_change_um": 0.0330420182813711,
+        "axial_shortening_um": 11.81358176498702
+      },
+      {
+        "radial_inward_absolute_um": -19.62266281282579,
+        "interface_area_weighted_mean_pressure_MPa": 5.336920758567874,
+        "maximum_contact_pressure_MPa": 33.70912551879883,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.7959084881428,
+        "radial_inward_change_um": 0.060410805975354975,
+        "axial_shortening_um": 20.56816344906786
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 40.85309013627371,
+      "interface_area_weighted_mean_pressure_MPa": 4.771494917111574,
+      "maximum_contact_pressure_MPa": 33.70912551879883,
+      "nominal_interface_active_area_fraction": 1.0000000000000002,
+      "interface_area_mm2": 1036.8577078355247
+    }
+  },
+  {
+    "set_id": 92,
+    "time_s": 4.549999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.574837297260753,
+        "interface_area_weighted_mean_pressure_MPa": 4.858676963705824,
+        "maximum_contact_pressure_MPa": 18.118295669555664,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.535934517907,
+        "radial_inward_change_um": 0.022045627995840533,
+        "axial_shortening_um": 8.734581412475798
+      },
+      {
+        "radial_inward_absolute_um": -19.627038802268892,
+        "interface_area_weighted_mean_pressure_MPa": 4.20680611150999,
+        "maximum_contact_pressure_MPa": 12.737875938415527,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.503238033661,
+        "radial_inward_change_um": 0.03409866790247662,
+        "axial_shortening_um": 12.14396417265916
+      },
+      {
+        "radial_inward_absolute_um": -19.62155676686416,
+        "interface_area_weighted_mean_pressure_MPa": 5.399321093944145,
+        "maximum_contact_pressure_MPa": 33.953304290771484,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7892601483396,
+        "radial_inward_change_um": 0.06151685193698597,
+        "axial_shortening_um": 20.98190686620919
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 41.860452451344145,
+      "interface_area_weighted_mean_pressure_MPa": 4.8217619301210455,
+      "maximum_contact_pressure_MPa": 33.953304290771484,
+      "nominal_interface_active_area_fraction": 0.9999999999999998,
+      "interface_area_mm2": 1036.8284326999076
+    }
+  },
+  {
+    "set_id": 93,
+    "time_s": 4.599999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57416843315587,
+        "interface_area_weighted_mean_pressure_MPa": 4.900311847817403,
+        "maximum_contact_pressure_MPa": 18.24730682373047,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.5303695081866,
+        "radial_inward_change_um": 0.02271449210072518,
+        "axial_shortening_um": 9.0009914992795
+      },
+      {
+        "radial_inward_absolute_um": -19.625961482633645,
+        "interface_area_weighted_mean_pressure_MPa": 4.253551945417369,
+        "maximum_contact_pressure_MPa": 12.834176063537598,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.48590258190916,
+        "radial_inward_change_um": 0.03517598753772333,
+        "axial_shortening_um": 12.47710442498951
+      },
+      {
+        "radial_inward_absolute_um": -19.620418403590055,
+        "interface_area_weighted_mean_pressure_MPa": 5.45908029775985,
+        "maximum_contact_pressure_MPa": 34.14068603515625,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.78256348794764,
+        "radial_inward_change_um": 0.06265521521109108,
+        "axial_shortening_um": 21.397209027686092
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 42.8753049519551,
+      "interface_area_weighted_mean_pressure_MPa": 4.871150895297312,
+      "maximum_contact_pressure_MPa": 34.14068603515625,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.7988355780435
+    }
+  },
+  {
+    "set_id": 94,
+    "time_s": 4.649999999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.57346277832365,
+        "interface_area_weighted_mean_pressure_MPa": 4.942697068324654,
+        "maximum_contact_pressure_MPa": 18.406816482543945,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.52482717211944,
+        "radial_inward_change_um": 0.023420146932945585,
+        "axial_shortening_um": 9.269951135188581
+      },
+      {
+        "radial_inward_absolute_um": -19.62486325832748,
+        "interface_area_weighted_mean_pressure_MPa": 4.3005754546355135,
+        "maximum_contact_pressure_MPa": 12.928410530090332,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.46850396918535,
+        "radial_inward_change_um": 0.03627421184388879,
+        "axial_shortening_um": 12.813518831918541
+      },
+      {
+        "radial_inward_absolute_um": -19.619218347292193,
+        "interface_area_weighted_mean_pressure_MPa": 5.527797217087151,
+        "maximum_contact_pressure_MPa": 34.387847900390625,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.7758846983914,
+        "radial_inward_change_um": 0.06385527150895243,
+        "axial_shortening_um": 21.813301094160234
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 43.89677106126736,
+      "interface_area_weighted_mean_pressure_MPa": 4.9238700513051095,
+      "maximum_contact_pressure_MPa": 34.387847900390625,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.7692158396962
+    }
+  },
+  {
+    "set_id": 95,
+    "time_s": 4.6999999999999975,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.5727624054366,
+        "interface_area_weighted_mean_pressure_MPa": 4.984729374363346,
+        "maximum_contact_pressure_MPa": 18.545459747314453,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.51923727882917,
+        "radial_inward_change_um": 0.024120519819994968,
+        "axial_shortening_um": 9.54130387736451
+      },
+      {
+        "radial_inward_absolute_um": -19.62374473063385,
+        "interface_area_weighted_mean_pressure_MPa": 4.347818198940089,
+        "maximum_contact_pressure_MPa": 13.024380683898926,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.45106625810627,
+        "radial_inward_change_um": 0.03739273953751976,
+        "axial_shortening_um": 13.152091208832442
+      },
+      {
+        "radial_inward_absolute_um": -19.618018945326178,
+        "interface_area_weighted_mean_pressure_MPa": 5.591814542004,
+        "maximum_contact_pressure_MPa": 34.595947265625,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.76930708634507,
+        "radial_inward_change_um": 0.06505467347496818,
+        "axial_shortening_um": 22.230786781427437
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 44.924181867624384,
+      "interface_area_weighted_mean_pressure_MPa": 4.9749774300944445,
+      "maximum_contact_pressure_MPa": 34.595947265625,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.7396106232804
+    }
+  },
+  {
+    "set_id": 96,
+    "time_s": 4.749999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.572049837051452,
+        "interface_area_weighted_mean_pressure_MPa": 5.027023652508464,
+        "maximum_contact_pressure_MPa": 18.687734603881836,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.513596401988,
+        "radial_inward_change_um": 0.024833088205141962,
+        "axial_shortening_um": 9.814403932630427
+      },
+      {
+        "radial_inward_absolute_um": -19.622607919794458,
+        "interface_area_weighted_mean_pressure_MPa": 4.39532375919777,
+        "maximum_contact_pressure_MPa": 13.121065139770508,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.4335034176738,
+        "radial_inward_change_um": 0.03852955037691075,
+        "axial_shortening_um": 13.493126982723652
+      },
+      {
+        "radial_inward_absolute_um": -19.616793760960334,
+        "interface_area_weighted_mean_pressure_MPa": 5.656878042555721,
+        "maximum_contact_pressure_MPa": 34.803871154785156,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.7626965410439,
+        "radial_inward_change_um": 0.06627985784081147,
+        "axial_shortening_um": 22.649516211804865
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 45.957047127158944,
+      "interface_area_weighted_mean_pressure_MPa": 5.026608729329924,
+      "maximum_contact_pressure_MPa": 34.803871154785156,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.7097963607057
+    }
+  },
+  {
+    "set_id": 97,
+    "time_s": 4.799999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.571322290786643,
+        "interface_area_weighted_mean_pressure_MPa": 5.0695114738777685,
+        "maximum_contact_pressure_MPa": 18.835311889648438,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.50792522929845,
+        "radial_inward_change_um": 0.025560634469950827,
+        "axial_shortening_um": 10.089245796659213
+      },
+      {
+        "radial_inward_absolute_um": -19.621451914636793,
+        "interface_area_weighted_mean_pressure_MPa": 4.44299002461505,
+        "maximum_contact_pressure_MPa": 13.217158317565918,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.4158983821122,
+        "radial_inward_change_um": 0.0396855555345752,
+        "axial_shortening_um": 13.83610792696968
+      },
+      {
+        "radial_inward_absolute_um": -19.615545006318634,
+        "interface_area_weighted_mean_pressure_MPa": 5.721082495239597,
+        "maximum_contact_pressure_MPa": 34.99480438232422,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.75610132376346,
+        "radial_inward_change_um": 0.06752861248251207,
+        "axial_shortening_um": 23.069156531932162
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 46.99451025556105,
+      "interface_area_weighted_mean_pressure_MPa": 5.078071673236716,
+      "maximum_contact_pressure_MPa": 34.99480438232422,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.679924935174
+    }
+  },
+  {
+    "set_id": 98,
+    "time_s": 4.849999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.570586450103363,
+        "interface_area_weighted_mean_pressure_MPa": 5.1120770022907145,
+        "maximum_contact_pressure_MPa": 18.97898292541504,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.5022017460605,
+        "radial_inward_change_um": 0.02629647515323086,
+        "axial_shortening_um": 10.366010001901335
+      },
+      {
+        "radial_inward_absolute_um": -19.620276929254246,
+        "interface_area_weighted_mean_pressure_MPa": 4.490898064329191,
+        "maximum_contact_pressure_MPa": 13.314589500427246,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.3982491455681,
+        "radial_inward_change_um": 0.04086054091712299,
+        "axial_shortening_um": 14.180973752597566
+      },
+      {
+        "radial_inward_absolute_um": -19.614278573988198,
+        "interface_area_weighted_mean_pressure_MPa": 5.785309003354482,
+        "maximum_contact_pressure_MPa": 35.18265914916992,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.74955381090376,
+        "radial_inward_change_um": 0.06879504481294774,
+        "axial_shortening_um": 23.490062601599558
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 48.03704635609846,
+      "interface_area_weighted_mean_pressure_MPa": 5.129648551336559,
+      "maximum_contact_pressure_MPa": 35.18265914916992,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.6500047025324
+    }
+  },
+  {
+    "set_id": 99,
+    "time_s": 4.872499999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.570289482513058,
+        "interface_area_weighted_mean_pressure_MPa": 5.131013961758617,
+        "maximum_contact_pressure_MPa": 19.045188903808594,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.4994425394165,
+        "radial_inward_change_um": 0.026593442743536144,
+        "axial_shortening_um": 10.477850359824195
+      },
+      {
+        "radial_inward_absolute_um": -19.6198072318168,
+        "interface_area_weighted_mean_pressure_MPa": 4.512337228202032,
+        "maximum_contact_pressure_MPa": 13.359495162963867,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.3903481719643,
+        "radial_inward_change_um": 0.041330238354568394,
+        "axial_shortening_um": 14.328216780885546
+      },
+      {
+        "radial_inward_absolute_um": -19.6135724458898,
+        "interface_area_weighted_mean_pressure_MPa": 5.840285834399551,
+        "maximum_contact_pressure_MPa": 35.325531005859375,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7464583033503,
+        "radial_inward_change_um": 0.06950117291134461,
+        "axial_shortening_um": 23.685219387389893
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 48.491286528099636,
+      "interface_area_weighted_mean_pressure_MPa": 5.161442441913316,
+      "maximum_contact_pressure_MPa": 35.325531005859375,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.6362490147312
+    }
+  },
+  {
+    "set_id": 100,
+    "time_s": 4.894999999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.56997862010417,
+        "interface_area_weighted_mean_pressure_MPa": 5.1497106335034095,
+        "maximum_contact_pressure_MPa": 19.0983943939209,
+        "nominal_interface_active_area_fraction": 0.9999999999999997,
+        "interface_area_mm2": 345.4968241889112,
+        "radial_inward_change_um": 0.026904305152424257,
+        "axial_shortening_um": 10.59985363545706
+      },
+      {
+        "radial_inward_absolute_um": -19.61927682200278,
+        "interface_area_weighted_mean_pressure_MPa": 4.5343113675560005,
+        "maximum_contact_pressure_MPa": 13.402172088623047,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.3831218152835,
+        "radial_inward_change_um": 0.041860648168587034,
+        "axial_shortening_um": 14.481559581578509
+      },
+      {
+        "radial_inward_absolute_um": -19.613278513667712,
+        "interface_area_weighted_mean_pressure_MPa": 5.828191830059395,
+        "maximum_contact_pressure_MPa": 35.25048065185547,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.7451136380963,
+        "radial_inward_change_um": 0.06979510513343357,
+        "axial_shortening_um": 23.875013309233132
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 48.9564265262687,
+      "interface_area_weighted_mean_pressure_MPa": 5.1709652217114295,
+      "maximum_contact_pressure_MPa": 35.25048065185547,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.625059642291
+    }
+  },
+  {
+    "set_id": 101,
+    "time_s": 4.928749999999997,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.569416617034605,
+        "interface_area_weighted_mean_pressure_MPa": 5.1795913257857515,
+        "maximum_contact_pressure_MPa": 19.20440101623535,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.4929584136883,
+        "radial_inward_change_um": 0.02746630822198881,
+        "axial_shortening_um": 10.803292251255424
+      },
+      {
+        "radial_inward_absolute_um": -19.6183970806972,
+        "interface_area_weighted_mean_pressure_MPa": 4.566919290520882,
+        "maximum_contact_pressure_MPa": 13.468568801879883,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.37030125192473,
+        "radial_inward_change_um": 0.042740389474168694,
+        "axial_shortening_um": 14.727799627076394
+      },
+      {
+        "radial_inward_absolute_um": -19.612247547901415,
+        "interface_area_weighted_mean_pressure_MPa": 5.88814157368467,
+        "maximum_contact_pressure_MPa": 35.4887809753418,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.739242832602,
+        "radial_inward_change_um": 0.07082607089973081,
+        "axial_shortening_um": 24.156265948134163
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 49.687357826465984,
+      "interface_area_weighted_mean_pressure_MPa": 5.21178775667313,
+      "maximum_contact_pressure_MPa": 35.4887809753418,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.602502498215
+    }
+  },
+  {
+    "set_id": 102,
+    "time_s": 4.962499999999998,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.568880066055858,
+        "interface_area_weighted_mean_pressure_MPa": 5.208500493142709,
+        "maximum_contact_pressure_MPa": 19.30026626586914,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.48912247984373,
+        "radial_inward_change_um": 0.028002859200736196,
+        "axial_shortening_um": 10.998994136840432
+      },
+      {
+        "radial_inward_absolute_um": -19.6175448194783,
+        "interface_area_weighted_mean_pressure_MPa": 4.599486495411262,
+        "maximum_contact_pressure_MPa": 13.534701347351074,
+        "nominal_interface_active_area_fraction": 1.0,
+        "interface_area_mm2": 345.3582672282665,
+        "radial_inward_change_um": 0.043592650693067725,
+        "axial_shortening_um": 14.966716477057687
+      },
+      {
+        "radial_inward_absolute_um": -19.6113433433729,
+        "interface_area_weighted_mean_pressure_MPa": 5.932421942216858,
+        "maximum_contact_pressure_MPa": 35.63629913330078,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.73476603723225,
+        "radial_inward_change_um": 0.07173027542824428,
+        "axial_shortening_um": 24.439910037013124
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 50.405620650911246,
+      "interface_area_weighted_mean_pressure_MPa": 5.247047166582174,
+      "maximum_contact_pressure_MPa": 35.63629913330078,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.5821557453426
+    }
+  },
+  {
+    "set_id": 103,
+    "time_s": 5.0,
+    "rings": [
+      {
+        "radial_inward_absolute_um": -19.568297033120732,
+        "interface_area_weighted_mean_pressure_MPa": 5.240699276270315,
+        "maximum_contact_pressure_MPa": 19.40667152404785,
+        "nominal_interface_active_area_fraction": 1.0000000000000002,
+        "interface_area_mm2": 345.4847273249579,
+        "radial_inward_change_um": 0.028585892135861712,
+        "axial_shortening_um": 11.211978891795818
+      },
+      {
+        "radial_inward_absolute_um": -19.616610636788604,
+        "interface_area_weighted_mean_pressure_MPa": 4.63587678569054,
+        "maximum_contact_pressure_MPa": 13.60871410369873,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.34496479181365,
+        "radial_inward_change_um": 0.04452683338276486,
+        "axial_shortening_um": 15.230477171671845
+      },
+      {
+        "radial_inward_absolute_um": -19.610344617495024,
+        "interface_area_weighted_mean_pressure_MPa": 5.9808515424208,
+        "maximum_contact_pressure_MPa": 35.78104019165039,
+        "nominal_interface_active_area_fraction": 0.9999999999999999,
+        "interface_area_mm2": 345.72994120982617,
+        "radial_inward_change_um": 0.07272900130612214,
+        "axial_shortening_um": 24.75800059022032
+      }
+    ],
+    "overall": {
+      "total_axial_shortening_um": 51.20045665368798,
+      "interface_area_weighted_mean_pressure_MPa": 5.286061256648671,
+      "maximum_contact_pressure_MPa": 35.78104019165039,
+      "nominal_interface_active_area_fraction": 1.0,
+      "interface_area_mm2": 1036.5596333265976
+    }
+  }
+]

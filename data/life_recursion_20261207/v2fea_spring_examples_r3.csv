@@ -1,0 +1,6 @@
+example_required_remaining_force_N,max_release_travel_mm,remaining_compression_mm,status
+50.0,0.1582,0.0418,"conditional example, NOT validated F_seal"
+100.0,0.1157,0.0843,"conditional example, NOT validated F_seal"
+150.0,0.0723,0.1277,"conditional example, NOT validated F_seal"
+200.0,0.0281,0.1719,"conditional example, NOT validated F_seal"
+230.0,0.001,0.199,"conditional example, NOT validated F_seal"

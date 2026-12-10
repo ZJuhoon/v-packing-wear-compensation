@@ -1,0 +1,88 @@
+{
+  "v4_pre020_LS2": {
+    "R1_lip": {
+      "real": 3,
+      "n_total": 20,
+      "n_closed": 20,
+      "A_closed_mm2": 345.5752,
+      "F_N_N": 383.908,
+      "p_avg_MPa": 1.1109,
+      "p_max_MPa": 1.8852,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "R2_lip": {
+      "real": 4,
+      "n_total": 20,
+      "n_closed": 20,
+      "A_closed_mm2": 345.5752,
+      "F_N_N": 423.008,
+      "p_avg_MPa": 1.2241,
+      "p_max_MPa": 1.8684,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "R3_lip": {
+      "real": 5,
+      "n_total": 20,
+      "n_closed": 20,
+      "A_closed_mm2": 345.5752,
+      "F_N_N": 467.313,
+      "p_avg_MPa": 1.3523,
+      "p_max_MPa": 2.3434,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "R1-R2_inter": {
+      "real": 6,
+      "n_total": 40,
+      "n_closed": 30,
+      "A_closed_mm2": 406.0967,
+      "F_N_N": 92.547,
+      "p_avg_MPa": 0.2279,
+      "p_max_MPa": 0.3347,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "R2-R3_inter": {
+      "real": 7,
+      "n_total": 40,
+      "n_closed": 33,
+      "A_closed_mm2": 447.6493,
+      "F_N_N": 149.815,
+      "p_avg_MPa": 0.3347,
+      "p_max_MPa": 0.5292,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "follower-R3": {
+      "real": 8,
+      "n_total": 40,
+      "n_closed": 6,
+      "A_closed_mm2": 73.9114,
+      "F_N_N": 135.148,
+      "p_avg_MPa": 1.8285,
+      "p_max_MPa": 3.8471,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    },
+    "OD-housing": {
+      "real": 9,
+      "n_total": 60,
+      "n_closed": 60,
+      "A_closed_mm2": 1507.9645,
+      "F_N_N": 1323.573,
+      "p_avg_MPa": 0.8777,
+      "p_max_MPa": 1.4483,
+      "max_gap_mm": 0.0,
+      "n_fpen": 0,
+      "fpen_max": 0.0
+    }
+  }
+}

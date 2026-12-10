@@ -1,0 +1,739 @@
+{
+  "baseline_reference": {
+    "compression_mm": 0.20800789002978,
+    "lower_N": 10908.99731664,
+    "upper_N": -10909.019127114,
+    "weak_force_N": 0.00031251724780651,
+    "solid_energy_J": 0.047994364212026,
+    "weak_energy_J": 2.2175475749422e-08,
+    "contact_AENE_J": 0.0,
+    "ls": 6.0,
+    "ss": 6.0,
+    "load_parameter": 6.0,
+    "bodies": [
+      {
+        "material": 1.0,
+        "VM_MPa": 254.63457460471,
+        "Umax_mm": 0.20739628499611,
+        "peak_node": 509243.0,
+        "x_mm": 29.77786403,
+        "y_mm": 27.97377587,
+        "z_mm": 31.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18518878153069818
+      },
+      {
+        "material": 2.0,
+        "VM_MPa": 258.58216971452,
+        "Umax_mm": 0.15643002481327,
+        "peak_node": 526633.0,
+        "x_mm": 21.69157081,
+        "y_mm": 22.75109399,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18805975979237816
+      },
+      {
+        "material": 3.0,
+        "VM_MPa": 262.64295207434,
+        "Umax_mm": 0.10463602898966,
+        "peak_node": 543064.0,
+        "x_mm": 29.60738106,
+        "y_mm": 24.55782602,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.19101305605406543
+      },
+      {
+        "material": 4.0,
+        "VM_MPa": 258.25861172454,
+        "Umax_mm": 0.052810867251637,
+        "peak_node": 560866.0,
+        "x_mm": 21.01433746,
+        "y_mm": 29.51902205,
+        "z_mm": 27.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18782444489057454
+      },
+      {
+        "material": 5.0,
+        "VM_MPa": 354.97349123237,
+        "Umax_mm": 0.20800789002979,
+        "peak_node": 577692.0,
+        "x_mm": 26.54129764,
+        "y_mm": 31.04581143,
+        "z_mm": 31.07824503,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.9999253274151267
+      },
+      {
+        "material": 6.0,
+        "VM_MPa": 339.51185500633,
+        "Umax_mm": 0.0026935895229751,
+        "peak_node": 1070222.0,
+        "x_mm": 20.2,
+        "y_mm": 26.5,
+        "z_mm": 28.1,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.9563714225530422
+      }
+    ],
+    "contacts": [
+      {
+        "real": 7.0,
+        "Fx_N": -0.00033152592368424,
+        "Fy_N": -0.0020539517674933,
+        "Fz_N": 60.388010494411,
+        "penetration_mm": 1.2252847033286e-05
+      },
+      {
+        "real": 9.0,
+        "Fx_N": 0.00031025343923829,
+        "Fy_N": 0.0020670697672358,
+        "Fz_N": -60.386827215552,
+        "penetration_mm": 2.7639812808881e-05
+      },
+      {
+        "real": 11.0,
+        "Fx_N": -0.00033565972989891,
+        "Fy_N": -0.0020573276942741,
+        "Fz_N": 60.387822136283,
+        "penetration_mm": 2.2140830206278e-05
+      },
+      {
+        "real": 13.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 15.0,
+        "Fx_N": -0.00033698070183164,
+        "Fy_N": -0.002058227579937,
+        "Fz_N": 60.387958139181,
+        "penetration_mm": 1.2398604809505e-05
+      },
+      {
+        "real": 17.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 19.0,
+        "Fx_N": -0.00034438891452737,
+        "Fy_N": -0.0020739046267408,
+        "Fz_N": 60.387348517776,
+        "penetration_mm": 2.4685589276411e-05
+      },
+      {
+        "real": 21.0,
+        "Fx_N": 0.27370366103605,
+        "Fy_N": 0.46281685156646,
+        "Fz_N": 10849.36990997,
+        "penetration_mm": 0.00035951937131055
+      },
+      {
+        "real": 23.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 25.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      }
+    ],
+    "single_assembly_force_N": 10909.019127114,
+    "equal_four_assemblies_force_N": 43636.076508456,
+    "reference_strength_utilization": 0.9999253274151267,
+    "controlling_material": 5.0,
+    "stop_contact_transmitted_Fz_N": 10849.36990997,
+    "upper_washer_to_discs_transmitted_Fz_N": -60.386827215552,
+    "lower_washer_to_discs_transmitted_Fz_N": 60.387348517776,
+    "force_balance_fraction": 1.999306605441032e-06,
+    "weak_force_fraction": 2.8647602883907218e-08,
+    "weak_energy_fraction": 4.6204332765940607e-07,
+    "contact_artificial_energy_fraction": 0.0,
+    "max_penetration_mm": 0.00035951937131055,
+    "original_discs_and_limit_washers_preserved": true,
+    "original_contact_pairs": 10,
+    "audits_passed": true,
+    "trial": 8
+  },
+  "intermediate_mesh_0p4mm_reference": {
+    "compression_mm": 0.20707799300435,
+    "lower_N": 9623.1421180832,
+    "upper_N": -9623.1421009008,
+    "weak_force_N": 0.00022663641559006,
+    "solid_energy_J": 0.038750695836547,
+    "weak_energy_J": 1.5419528183626e-08,
+    "contact_AENE_J": 0.0,
+    "ls": 3.0,
+    "ss": 6.0,
+    "load_parameter": 3.0,
+    "bodies": [
+      {
+        "material": 1.0,
+        "VM_MPa": 256.29532014488,
+        "Umax_mm": 0.20658811160026,
+        "peak_node": 460394.0,
+        "x_mm": 29.20626766,
+        "y_mm": 29.20320409,
+        "z_mm": 31.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18639659646900364
+      },
+      {
+        "material": 2.0,
+        "VM_MPa": 262.72424846046,
+        "Umax_mm": 0.15495328523655,
+        "peak_node": 486696.0,
+        "x_mm": 22.5,
+        "y_mm": 22.16987298,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.19107218069851636
+      },
+      {
+        "material": 3.0,
+        "VM_MPa": 256.73985051017,
+        "Umax_mm": 0.10319901325731,
+        "peak_node": 513172.0,
+        "x_mm": 26.62349735,
+        "y_mm": 31.22908621,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18671989128012365
+      },
+      {
+        "material": 4.0,
+        "VM_MPa": 253.29970013134,
+        "Umax_mm": 0.051675839825594,
+        "peak_node": 539658.0,
+        "x_mm": 23.22697556,
+        "y_mm": 31.17508121,
+        "z_mm": 27.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18421796373188362
+      },
+      {
+        "material": 5.0,
+        "VM_MPa": 355.00859019958,
+        "Umax_mm": 0.20707799300434,
+        "peak_node": 566974.0,
+        "x_mm": 28.85382499,
+        "y_mm": 23.63852609,
+        "z_mm": 31.25857258,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 1.0000241977452957
+      },
+      {
+        "material": 6.0,
+        "VM_MPa": 281.41476569774,
+        "Umax_mm": 0.0022192234079345,
+        "peak_node": 701346.0,
+        "x_mm": 29.8,
+        "y_mm": 26.5,
+        "z_mm": 27.8,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.7927176498527887
+      }
+    ],
+    "contacts": [
+      {
+        "real": 25.0,
+        "Fx_N": 0.00055405595594493,
+        "Fy_N": -0.0010065447888792,
+        "Fz_N": 60.171004779637,
+        "penetration_mm": 3.1173464994557e-05
+      },
+      {
+        "real": 27.0,
+        "Fx_N": -0.00055446046826546,
+        "Fy_N": 0.0010062226901937,
+        "Fz_N": -60.171020254493,
+        "penetration_mm": 1.9708100632935e-05
+      },
+      {
+        "real": 29.0,
+        "Fx_N": -0.00055478499780293,
+        "Fy_N": 0.0010059018395623,
+        "Fz_N": -60.171036489308,
+        "penetration_mm": 3.1528872549795e-05
+      },
+      {
+        "real": 31.0,
+        "Fx_N": -0.00055770674566702,
+        "Fy_N": 0.001002966706551,
+        "Fz_N": -60.171085827053,
+        "penetration_mm": 1.9049511597776e-05
+      },
+      {
+        "real": 33.0,
+        "Fx_N": -0.00056060326460283,
+        "Fy_N": 0.0010000410366047,
+        "Fz_N": -60.171135433018,
+        "penetration_mm": 3.7034889525482e-05
+      },
+      {
+        "real": 35.0,
+        "Fx_N": -0.05369752637273,
+        "Fy_N": -0.13568402950079,
+        "Fz_N": -9562.972731555,
+        "penetration_mm": 0.00029315953042897
+      },
+      {
+        "real": 73.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 75.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 77.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 79.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      }
+    ],
+    "single_assembly_force_N": 9623.1421180832,
+    "equal_four_assemblies_force_N": 38492.5684723328,
+    "reference_strength_utilization": 1.0000241977452957,
+    "controlling_material": 5.0,
+    "stop_contact_transmitted_Fz_N": 9562.972731555,
+    "stop_contact_signed_Fz_N": -9562.972731555,
+    "contact_roles": {
+      "stop_real": 35,
+      "upper_to_discs_reals": [
+        33,
+        75,
+        77,
+        79
+      ],
+      "lower_to_discs_reals": [
+        25,
+        73
+      ]
+    },
+    "upper_washer_to_discs_transmitted_Fz_N": -60.171135433018,
+    "lower_washer_to_discs_transmitted_Fz_N": 60.171004779637,
+    "force_balance_fraction": 1.7855290143010692e-09,
+    "weak_force_fraction": 2.355118658844071e-08,
+    "weak_energy_fraction": 3.979161625552891e-07,
+    "contact_artificial_energy_fraction": 0.0,
+    "max_penetration_mm": 0.00029315953042897,
+    "original_discs_and_limit_washers_preserved": true,
+    "original_contact_pairs": 10,
+    "audits_passed": true,
+    "trial": 4
+  },
+  "fine_mesh_reference": {
+    "compression_mm": 0.20676155081958,
+    "lower_N": 9203.6073982119,
+    "upper_N": -9203.6070583233,
+    "weak_force_N": 0.00017021541169659,
+    "solid_energy_J": 0.035919924387705,
+    "weak_energy_J": 1.1568307594554e-08,
+    "contact_AENE_J": 0.0,
+    "ls": 3.0,
+    "ss": 6.0,
+    "load_parameter": 3.0,
+    "bodies": [
+      {
+        "material": 1.0,
+        "VM_MPa": 256.93021560136,
+        "Umax_mm": 0.2062955244011,
+        "peak_node": 211.0,
+        "x_mm": 29.99105065,
+        "y_mm": 26.79902077,
+        "z_mm": 31.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.1868583386191709
+      },
+      {
+        "material": 2.0,
+        "VM_MPa": 262.08662852947,
+        "Umax_mm": 0.15472031282967,
+        "peak_node": 58924.0,
+        "x_mm": 29.99105065,
+        "y_mm": 26.79902077,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.1906084571123418
+      },
+      {
+        "material": 3.0,
+        "VM_MPa": 257.59707113696,
+        "Umax_mm": 0.10302635877541,
+        "peak_node": 117935.0,
+        "x_mm": 23.03487484,
+        "y_mm": 21.90236114,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18734332446324362
+      },
+      {
+        "material": 4.0,
+        "VM_MPa": 252.59097973008,
+        "Umax_mm": 0.051544803942749,
+        "peak_node": 176851.0,
+        "x_mm": 25.37365047,
+        "y_mm": 21.51398101,
+        "z_mm": 27.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18370253071278544
+      },
+      {
+        "material": 5.0,
+        "VM_MPa": 355.00688510696,
+        "Umax_mm": 0.20676155081959,
+        "peak_node": 236794.0,
+        "x_mm": 29.13080121,
+        "y_mm": 28.94468431,
+        "z_mm": 31.31120546,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 1.000019394667493
+      },
+      {
+        "material": 6.0,
+        "VM_MPa": 268.85621031483,
+        "Umax_mm": 0.0020611177160589,
+        "peak_node": 345871.0,
+        "x_mm": 28.98586232,
+        "y_mm": 29.1744909,
+        "z_mm": 27.84044338,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.7573414375065634
+      }
+    ],
+    "contacts": [
+      {
+        "real": 7.0,
+        "Fx_N": -0.00027707222034223,
+        "Fy_N": -1.4472671182375e-05,
+        "Fz_N": 60.079177811742,
+        "penetration_mm": 3.9041299970677e-05
+      },
+      {
+        "real": 9.0,
+        "Fx_N": 0.00028096463938709,
+        "Fy_N": 3.5330309060555e-06,
+        "Fz_N": -60.079180523753,
+        "penetration_mm": 2.2222244192941e-05
+      },
+      {
+        "real": 11.0,
+        "Fx_N": 0.00028072608984075,
+        "Fy_N": 3.2848902264959e-06,
+        "Fz_N": -60.079192377627,
+        "penetration_mm": 3.9110195378574e-05
+      },
+      {
+        "real": 13.0,
+        "Fx_N": 0.00027854142535944,
+        "Fy_N": 1.0907642717939e-06,
+        "Fz_N": -60.079229857773,
+        "penetration_mm": 2.2448706005207e-05
+      },
+      {
+        "real": 15.0,
+        "Fx_N": 0.00027478724223329,
+        "Fy_N": -1.9803737814073e-06,
+        "Fz_N": -60.079267125577,
+        "penetration_mm": 3.8283706279193e-05
+      },
+      {
+        "real": 17.0,
+        "Fx_N": -0.057010852400509,
+        "Fy_N": -0.049418520011841,
+        "Fz_N": -9143.5310403211,
+        "penetration_mm": 0.00024890144345591
+      },
+      {
+        "real": 19.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 21.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 23.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 25.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      }
+    ],
+    "single_assembly_force_N": 9203.6073982119,
+    "equal_four_assemblies_force_N": 36814.4295928476,
+    "reference_strength_utilization": 1.000019394667493,
+    "controlling_material": 5.0,
+    "stop_contact_transmitted_Fz_N": 9143.5310403211,
+    "stop_contact_signed_Fz_N": -9143.5310403211,
+    "contact_roles": {
+      "stop_real": 17,
+      "upper_to_discs_reals": [
+        15,
+        21,
+        23,
+        25
+      ],
+      "lower_to_discs_reals": [
+        7,
+        19
+      ]
+    },
+    "upper_washer_to_discs_transmitted_Fz_N": -60.079267125577,
+    "lower_washer_to_discs_transmitted_Fz_N": 60.079177811742,
+    "force_balance_fraction": 3.6929932517962214e-08,
+    "weak_force_fraction": 1.8494423363784497e-08,
+    "weak_energy_fraction": 3.220582390344259e-07,
+    "contact_artificial_energy_fraction": 0.0,
+    "max_penetration_mm": 0.00024890144345591,
+    "original_discs_and_limit_washers_preserved": true,
+    "original_contact_pairs": 10,
+    "audits_passed": true,
+    "trial": 4
+  },
+  "doubled_contact_stiffness_reference": {
+    "compression_mm": 0.2079558632758,
+    "lower_N": 11079.525931341,
+    "upper_N": -11079.526365264,
+    "weak_force_N": 0.00031233372577788,
+    "solid_energy_J": 0.049106291735263,
+    "weak_energy_J": 2.2151331760171e-08,
+    "contact_AENE_J": 0.0,
+    "ls": 4.0,
+    "ss": 6.0,
+    "load_parameter": 4.0,
+    "bodies": [
+      {
+        "material": 1.0,
+        "VM_MPa": 255.20456604528,
+        "Umax_mm": 0.20735553615605,
+        "peak_node": 509243.0,
+        "x_mm": 29.77786403,
+        "y_mm": 27.97377587,
+        "z_mm": 31.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18560332076020364
+      },
+      {
+        "material": 2.0,
+        "VM_MPa": 258.75595748989,
+        "Umax_mm": 0.15629333676047,
+        "peak_node": 526633.0,
+        "x_mm": 21.69157081,
+        "y_mm": 22.75109399,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.1881861509017382
+      },
+      {
+        "material": 3.0,
+        "VM_MPa": 262.41710495284,
+        "Umax_mm": 0.10456636984037,
+        "peak_node": 543064.0,
+        "x_mm": 29.60738106,
+        "y_mm": 24.55782602,
+        "z_mm": 29.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.19084880360206546
+      },
+      {
+        "material": 4.0,
+        "VM_MPa": 258.31194500947,
+        "Umax_mm": 0.052779157953398,
+        "peak_node": 560858.0,
+        "x_mm": 24.37828148,
+        "y_mm": 31.46119603,
+        "z_mm": 27.5,
+        "reference_yield_MPa": 1375,
+        "strength_ratio": 0.18786323273415997
+      },
+      {
+        "material": 5.0,
+        "VM_MPa": 354.99976646291,
+        "Umax_mm": 0.2079558632758,
+        "peak_node": 577692.0,
+        "x_mm": 26.54129764,
+        "y_mm": 31.04581143,
+        "z_mm": 31.07824503,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.9999993421490422
+      },
+      {
+        "material": 6.0,
+        "VM_MPa": 350.87257389721,
+        "Umax_mm": 0.0025786834919596,
+        "peak_node": 1070222.0,
+        "x_mm": 20.2,
+        "y_mm": 26.5,
+        "z_mm": 28.1,
+        "reference_yield_MPa": 355,
+        "strength_ratio": 0.9883734475977746
+      }
+    ],
+    "contacts": [
+      {
+        "real": 7.0,
+        "Fx_N": -0.00031899283203529,
+        "Fy_N": -0.0043115018747812,
+        "Fz_N": 60.383931405842,
+        "penetration_mm": 6.0412554958589e-06
+      },
+      {
+        "real": 9.0,
+        "Fx_N": 0.00031541375210509,
+        "Fy_N": 0.0043082241818411,
+        "Fz_N": -60.383988233283,
+        "penetration_mm": 1.4641885925926e-05
+      },
+      {
+        "real": 11.0,
+        "Fx_N": -0.00032250041113002,
+        "Fy_N": -0.0043150106585017,
+        "Fz_N": 60.383871547878,
+        "penetration_mm": 1.0449598519813e-05
+      },
+      {
+        "real": 13.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 15.0,
+        "Fx_N": -0.00032289959199261,
+        "Fy_N": -0.0043154035593034,
+        "Fz_N": 60.383854113519,
+        "penetration_mm": 6.169105226661e-06
+      },
+      {
+        "real": 17.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 19.0,
+        "Fx_N": -0.00032337564334739,
+        "Fy_N": -0.0043159684137208,
+        "Fz_N": 60.383834913373,
+        "penetration_mm": 1.2595165799212e-05
+      },
+      {
+        "real": 21.0,
+        "Fx_N": 0.45786409199718,
+        "Fy_N": 0.67901036631429,
+        "Fz_N": 11019.1491708,
+        "penetration_mm": 0.0001956294397587
+      },
+      {
+        "real": 23.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      },
+      {
+        "real": 25.0,
+        "Fx_N": 0.0,
+        "Fy_N": 0.0,
+        "Fz_N": 0.0,
+        "penetration_mm": 0.0
+      }
+    ],
+    "single_assembly_force_N": 11079.526365264,
+    "equal_four_assemblies_force_N": 44318.105461056,
+    "reference_strength_utilization": 0.9999993421490422,
+    "controlling_material": 5.0,
+    "stop_contact_transmitted_Fz_N": 11019.1491708,
+    "stop_contact_signed_Fz_N": 11019.1491708,
+    "contact_roles": {
+      "stop_real": 21,
+      "upper_to_discs_reals": [
+        9,
+        13,
+        17,
+        25
+      ],
+      "lower_to_discs_reals": [
+        19,
+        23
+      ]
+    },
+    "upper_washer_to_discs_transmitted_Fz_N": -60.383988233283,
+    "lower_washer_to_discs_transmitted_Fz_N": 60.383834913373,
+    "force_balance_fraction": 3.9164399780332614e-08,
+    "weak_force_fraction": 2.8190169460410665e-08,
+    "weak_energy_fraction": 4.510894831886528e-07,
+    "contact_artificial_energy_fraction": 0.0,
+    "max_penetration_mm": 0.0001956294397587,
+    "original_discs_and_limit_washers_preserved": true,
+    "original_contact_pairs": 10,
+    "audits_passed": true,
+    "trial": 5
+  },
+  "solver_comparison": {
+    "same_compression_mm": 0.20707799300435,
+    "force_difference_fraction": -1.0468544342501218e-07,
+    "body_stress_difference_fractions": {
+      "1": 4.286437222944528e-07,
+      "2": 1.979653203587617e-07,
+      "3": 3.7401244767920616e-08,
+      "4": -1.016538897502528e-08,
+      "5": 2.64044793807372e-07,
+      "6": -9.700847761751064e-07
+    },
+    "original_contact_law_friction_and_supports_preserved": true,
+    "engineering_audits_passed": true,
+    "reference_yield_force_difference_fraction": -1.0468544342501218e-07,
+    "solver_comparison_passed": true
+  },
+  "fine_mesh_case": "V19_065_original_spring_mesh030_full",
+  "mesh_first_yield_force_difference_fraction": -0.15633043713924344,
+  "fine_vs_intermediate_first_yield_force_difference_fraction": -0.04359643812003333,
+  "contact_stiffness_first_yield_force_difference_fraction": 0.01562993300893667,
+  "requires_engineering_review": true,
+  "all_component_and_sealing_tasks_complete": false,
+  "interpretation": "Single original stack including stepped limit washers and stop load bypass. First reference-yield crossing; not pure spring force or whole-assembly allowable capacity."
+}

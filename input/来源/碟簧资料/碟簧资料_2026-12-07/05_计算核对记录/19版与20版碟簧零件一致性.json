@@ -1,0 +1,98 @@
+[
+  {
+    "part": "G24_CTX_R00_095_R00_WASHER_MOVING_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_096_R00_WASHER_TOP_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_097_R00_DISC_0_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_098_R00_DISC_0_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_099_R00_DISC_0_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_100_R00_DISC_0_3",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_110_R00_WASHER_MOVING_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_111_R00_WASHER_TOP_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_112_R00_DISC_1_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_113_R00_DISC_1_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_114_R00_DISC_1_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_115_R00_DISC_1_3",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_125_R00_WASHER_MOVING_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_126_R00_WASHER_TOP_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_127_R00_DISC_2_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_128_R00_DISC_2_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_129_R00_DISC_2_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_130_R00_DISC_2_3",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_140_R00_WASHER_MOVING_3",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_141_R00_WASHER_TOP_3",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_142_R00_DISC_3_0",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_143_R00_DISC_3_1",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_144_R00_DISC_3_2",
+    "identical_native_file": true
+  },
+  {
+    "part": "G24_CTX_R00_145_R00_DISC_3_3",
+    "identical_native_file": true
+  }
+]
