@@ -1,4 +1,4 @@
-﻿item,value,evidence
+item,value,evidence
 排列口径(修正后),"4 个周向支承组, 每组 4 片轴向排列; 共 16 片","disc_spring_29.csv: sector 0~3, plate_order 0~3"
 串并联判定,"在片间朝向与受力接触确认前, 不认定每组 4 片为力学串联, 亦不给出总刚度","叠合/对合方向未能由 COM 判定, 待 GUI 剖面确认"
 单片轴向包络,1.000 mm/片(装配状态高度); 不得当作自由锥高 h0,disc_spring_29.csv stack_per_sector_z=1.0; h0 未取得

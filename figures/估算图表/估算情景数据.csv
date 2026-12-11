@@ -1,4 +1,4 @@
-﻿wear_scenario_stage,cumulative_equivalent_radial_wear_um,cycles_cumulative_project_coefficient,cycles_cumulative_analogue_low_to_high,spring_force_increment_N_scenario,spring_total_force_N_scenario,spring_compression_mm_scenario,status
+wear_scenario_stage,cumulative_equivalent_radial_wear_um,cycles_cumulative_project_coefficient,cycles_cumulative_analogue_low_to_high,spring_force_increment_N_scenario,spring_total_force_N_scenario,spring_compression_mm_scenario,status
 1,15.0,46681,1241-4668,27.87,203.91,0.175,reported loading range
 2,30.0,93363,2483-9336,28.71,232.62,0.2,reported loading range
 3,45.0,140044,3724-14004,28.71,261.33,0.225,linear extension outside reported curve

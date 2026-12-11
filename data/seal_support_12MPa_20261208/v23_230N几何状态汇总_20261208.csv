@@ -1,4 +1,4 @@
-﻿pair,name,elem_n,closed,open,gap_positive,cpres_max_MPa,cpres_mean_MPa,gap_max_mm,open_z_lo,open_z_hi
+pair,name,elem_n,closed,open,gap_positive,cpres_max_MPa,cpres_mean_MPa,gap_max_mm,open_z_lo,open_z_hi
 3,R1-轴内唇,29,29,0,0,16.692,6.803,0.0,,
 4,R2-轴内唇,29,29,0,0,10.131,4.774,0.0,,
 5,R3-轴内唇,29,28,1,0,12.383,3.893,-0.0,-8.466,-8.294

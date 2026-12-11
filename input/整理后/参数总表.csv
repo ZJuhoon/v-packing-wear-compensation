@@ -1,4 +1,4 @@
-﻿"group","parameter","value","unit","status","source_or_note"
+"group","parameter","value","unit","status","source_or_note"
 "geometry","geometry_basis","seal_core.sldasm","","user_confirmed","all_fea_geometry_uses_the_simplified_assembly"
 "geometry","main_shaft_diameter","22","mm","user_confirmed","manufacturer_specification"
 "operating","packing_pressure","20","MPa","user_confirmed","apply_to_high_pressure_packing_face"

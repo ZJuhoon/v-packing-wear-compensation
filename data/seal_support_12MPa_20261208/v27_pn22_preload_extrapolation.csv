@@ -1,4 +1,4 @@
-﻿state,ring,slope_MPa_per_N,intercept_MPa,pn_at_176N,pn_at_290N,F_for_22MPa_extrap_N
+state,ring,slope_MPa_per_N,intercept_MPa,pn_at_176N,pn_at_290N,F_for_22MPa_extrap_N
 满压态 20MPa,R1,0.0016,6.722,7.003,7.186,9521.2
 满压态 20MPa,R2,0.00228,4.608,5.009,5.269,7625.4
 满压态 20MPa,R3,0.00261,3.198,3.656,3.953,7216.0

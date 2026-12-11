@@ -1,4 +1,4 @@
-﻿case,preload_N,loadstep,pair,real,F_N_N,A_closed_mm2,p_avg_MPa,p_max_MPa,closed,total,max_gap_mm,fpen_max_MPa
+case,preload_N,loadstep,pair,real,F_N_N,A_closed_mm2,p_avg_MPa,p_max_MPa,closed,total,max_gap_mm,fpen_max_MPa
 pre015,176.036,LS1_preload,R1_lip,3,383.842,345.5752,1.1107,1.8846,20,20,0.0,0.0
 pre015,176.036,LS1_preload,R2_lip,4,421.806,345.5752,1.2206,1.8722,20,20,0.0,0.0
 pre015,176.036,LS1_preload,R3_lip,5,457.161,345.5752,1.3229,2.3,20,20,0.0,0.0

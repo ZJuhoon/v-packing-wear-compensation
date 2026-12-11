@@ -1,4 +1,4 @@
-﻿FEA_state,hcrit_case,wear_coef_ks,ring,FN_N,dV_mm3_per_cycle,dh_mm_per_cycle,N_first_leak_cycles
+FEA_state,hcrit_case,wear_coef_ks,ring,FN_N,dV_mm3_per_cycle,dh_mm_per_cycle,N_first_leak_cycles
 eq21 steady,tight 1.5um w26,PCI 1.21e-7,R1,226.25,1.375e-05,3.979e-08,653446
 eq21 steady,tight 1.5um w26,PCI 1.21e-7,R2,95.08,5.779e-06,1.672e-08,1554925
 eq21 steady,tight 1.5um w26,PCI 1.21e-7,R3,100.78,6.125e-06,1.772e-08,1466980

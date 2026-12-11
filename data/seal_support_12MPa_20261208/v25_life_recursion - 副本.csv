@@ -1,4 +1,4 @@
-﻿FEA_state,hcrit_case,wear_coef_ks,ring,FN_N,dV_mm3_per_cycle,dh_mm_per_cycle,N_first_leak_cycles
+FEA_state,hcrit_case,wear_coef_ks,ring,FN_N,dV_mm3_per_cycle,dh_mm_per_cycle,N_first_leak_cycles
 eq21 (pre-leak steady),lower wear21,PCI 1.21e-7,R1,227.21,1.381e-05,3.996e-08,525554
 eq21 (pre-leak steady),lower wear21,PCI 1.21e-7,R2,95.16,5.784e-06,1.674e-08,1254845
 eq21 (pre-leak steady),lower wear21,PCI 1.21e-7,R3,100.86,6.130e-06,1.774e-08,1183929

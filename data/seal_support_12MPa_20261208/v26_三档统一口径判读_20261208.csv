@@ -1,4 +1,4 @@
-﻿case,pair,name,nelem,elem_max,node_max,area_avg,band_mm,band_n,band_min
+case,pair,name,nelem,elem_max,node_max,area_avg,band_mm,band_n,band_min
 176.036 N,3,R1内唇,29,16.686,17.485,6.782,0.0,0,
 176.036 N,4,R2内唇,29,10.127,16.358,4.741,0.0,0,
 176.036 N,5,R3内唇,29,12.147,19.826,4.001,0.0,0,

@@ -1,4 +1,4 @@
-﻿case,preload_N,state,ring,closed,total,wavg_pn_MPa,min_pn_closed_MPa,peak_pn_MPa,band_longest_mm,band_total_mm,gmin_um,gmax_um,over2.0um
+case,preload_N,state,ring,closed,total,wavg_pn_MPa,min_pn_closed_MPa,peak_pn_MPa,band_longest_mm,band_total_mm,gmin_um,gmax_um,over2.0um
 eq0,176.036,装配态 p=0,R1,29,29,7.793,3.173,15.394,5.002,5.002,-0.66,1.01,0
 eq0,176.036,装配态 p=0,R2,29,29,5.032,3.347,10.291,5.0,5.0,-0.78,-0.23,0
 eq0,176.036,装配态 p=0,R3,28,29,3.669,0.777,5.415,4.834,4.834,-0.71,0.07,0

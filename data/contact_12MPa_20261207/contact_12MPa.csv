@@ -1,4 +1,4 @@
-﻿case,preload_mm,loadstep,ring,F_N_N,A_closed_mm2,p_avg_MPa,p_max_MPa,closed_over_total,contact_status,max_open_gap_mm,min_penetration_mm,follower_UY_mm,follower_top_FY_N,shaft_end_reaction_FY_N,note
+case,preload_mm,loadstep,ring,F_N_N,A_closed_mm2,p_avg_MPa,p_max_MPa,closed_over_total,contact_status,max_open_gap_mm,min_penetration_mm,follower_UY_mm,follower_top_FY_N,shaft_end_reaction_FY_N,note
 pre015,0.15,LS1_preload,R1,477.327,328.2964,1.454,2.4226,19/20,"部分闭合, 1 单元脱开",0.0,-5e-05,,176.03634,,LS1 preload only; follower displacement not extracted. FSUM based on final geometry; housing/lower-support axial reaction not listed separately
 pre015,0.15,LS1_preload,R2,545.292,345.5752,1.5779,2.5256,20/20,全周闭合,0.0,0.0,,176.03634,,LS1 preload only; follower displacement not extracted. FSUM based on final geometry; housing/lower-support axial reaction not listed separately
 pre015,0.15,LS1_preload,R3,557.328,345.5752,1.6128,2.8487,20/20,全周闭合,0.0,0.0,,176.03634,,LS1 preload only; follower displacement not extracted. FSUM based on final geometry; housing/lower-support axial reaction not listed separately

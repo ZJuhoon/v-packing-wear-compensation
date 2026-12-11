@@ -1,4 +1,4 @@
-﻿wear_um,g_geom_um,react_N,R1_closed,R2_closed,R3_closed,R1_pn_MPa,R2_pn_MPa,R3_pn_MPa,R1_peak_MPa,R2_peak_MPa,R3_peak_MPa,pass_g1.5,pass_g2.0,pass_g5.0,verdict_g2.0,maxFPRS_MPa
+wear_um,g_geom_um,react_N,R1_closed,R2_closed,R3_closed,R1_pn_MPa,R2_pn_MPa,R3_pn_MPa,R1_peak_MPa,R2_peak_MPa,R3_peak_MPa,pass_g1.5,pass_g2.0,pass_g5.0,verdict_g2.0,maxFPRS_MPa
 0,-20,176.0352,29,29,28,7.003,5.009,3.656,17.324,10.253,5.349,N,N,N,未贯通,0.000
 20,0,176.0366,14,28,29,0.792,0.493,0.47,16.086,0.884,1.46,N,N,N,未贯通,0.000
 21,1,176.0366,2,26,29,0.657,0.275,0.292,16.122,0.943,0.891,N,N,N,未贯通,0.000
