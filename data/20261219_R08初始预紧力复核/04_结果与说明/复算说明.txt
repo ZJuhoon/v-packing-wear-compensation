@@ -1,0 +1,16 @@
+﻿ANSYS 2025 R2 · Windows PowerShell
+将 02 目录下的 refine.inp 单独复制到一个新的、空的英文工作目录，再在该目录运行下方命令。请保留归档目录不变。
+& "$env:AWP_ROOT252/ansys/bin/winx64/ANSYS252.exe" -b -np 2 -smp -j refine -i refine.inp -o refine.out
+
+检查 refine.out 末尾 RUN COMPLETED 和错误数为 0，检查 refine.csv 的 3 行数值。
+第 2 行为总收紧 1.400000 mm，负号表示向下。第 3 行为 1.631527 mm。
+读取同名结果时可在新 MAPDL 会话中使用
+/POST1
+FILE,refine,rst
+SET,3,LAST
+ESEL,S,MAT,,1
+PLNSOL,S,EQV
+ALLSEL
+FINISH
+
+原始反力、接触压强、不带图形界面的批处理输出与图像均在 02 内。图像 000/001 对应第 2 步，002/003 对应第 3 步。前者为应力，后者为等效塑性应变。

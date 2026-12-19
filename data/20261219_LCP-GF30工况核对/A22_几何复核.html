@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>A22 R08 几何复核</title><style>body{font:17px/1.7 "Microsoft Yahei",sans-serif;max-width:960px;margin:3% auto;padding:16px;color:#19384c}svg{width:100%;background:#f4f7f9}h2{font-size:20px}aside{padding:14px;background:#fff0df}text{fill:#19384c;font-size:16px}</style>
+<h1>A22 R08　射出机构几何复核</h1>
+<p>100T · Φ22 · 500 mm/s · LCP-GF30　｜　STEP 轴向半剖示意，单位 mm</p>
+<aside>以下采用 G24 原始参考轴。正式螺杆轮廓、轴的初始位置或压盖运动关系改变时，应重新计算。</aside>
+<h2>01　轴肩与压盖锥孔</h2>
+<svg viewBox="0 0 930 360">
+<path d="M52 254H514L687.2 154H864V303H52Z" fill="#c2dbe8" stroke="#175a81" stroke-width="2"/>
+<path d="M286 60V239L421.62 160.7L447 144H565.24L584 54H286" fill="#c7e5d8" stroke="#007459" stroke-width="2"/>
+<path d="M260 254L433.2 154H610" stroke-dasharray="7 5" stroke="#c25227" stroke-width="3" fill="none"/>
+<path d="M260 252V324M514 252V324M260 316H514" stroke="#a24522" fill="none"/>
+<text x="330" y="342">约 12.70</text><text x="307" y="112">压盖 A22-04 / 23</text><text x="655" y="235">参考轴</text><text x="560" y="292">锥段起点 Z = 24.00</text>
+<text x="40" y="199">锥孔起点 Z = 12.60</text><text x="60" y="223">半径 11.751</text><text x="50" y="36">← 朝喷嘴（−Z）</text><text x="608" y="90" style="fill:#ae471d">橙色虚线为相碰位置</text>
+</svg>
+<p>在 Z = 12.60 处，轴锥面达到半径 11.751 的位置为 Z ≈ 24 + (11.751 − 11) × 8.66 / 5 = 25.30。两位置差约 12.70。仅考察这对锥面，未计压盖位移和公差。装配可能已经接近射出终点，不能据此认定总行程不足。</p>
+<h2>02　三道填料的开口</h2>
+<svg viewBox="0 0 930 227">
+<defs><g id="ring"><circle r="61" fill="none" stroke="#287d76" stroke-width="22"/><path d="M49 0H74" stroke="#fff" stroke-width="6"/><path d="M46 0H92" stroke="#c24e20" stroke-width="2"/></g></defs>
+<use href="#ring" x="155" y="97"/><use href="#ring" x="455" y="97"/><use href="#ring" x="755" y="97"/>
+<text x="144" y="103">R1</text><text x="444" y="103">R2</text><text x="744" y="103">R3</text>
+<text x="132" y="203">三个切口均在 +X 方向，名义宽度 0.12。图中切口已放大，未表示受压变形。</text></svg>
+<p>图据 R08_seal_core.step 的装配坐标绘制。只做几何筛查，未加载介质压力。开口同向使旁路值得优先检查，实际泄漏需看受压后间隙是否贯通。</p>

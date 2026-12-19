@@ -278,3 +278,58 @@ Contents: `首漏复算.md`, `summary.csv`, `leak_check.csv`, `gap_only.csv`, `r
 sub-study notes and their figures (`Comp/`, `Extended/`, `ForceTest/`, `Restore/`, `Reset957/`,
 `R326/`, `Direct3/`); and `GF30/` — three selection PDFs, 21 sheets and `FabDigit.xlsx`
 (30 % glass-filled variant check).
+
+---
+
+## Update 2026-12-19 (evening) — R08 initial-preload check and LCP-GF30 condition check
+
+> **Correction first.** The latest check **withdraws the earlier 9,550 N leak-tight recommendation**
+> and the 6.99 mm seat-height adjustment. The 20 MPa inlet boundary in the trial work above came
+> from the **LSR 4370, 40 °C silicone** case; for the current **LCP-GF30 plastic machine** the
+> pressure at the tail-seal inlet has **not** been established (the 245 MPa maximum injection
+> pressure is not a seal-cavity pressure). Those results are therefore isolated from the plastic
+> machine. Two new folders record the current state:
+
+### A. `data/20261219_R08初始预紧力复核/` — what is the cold assembly preload?
+
+Report: `04_结果与说明/A22_R08_初始预紧力.html` (self-contained). Main model: `02_.../refine.inp`.
+
+- **Geometry**: four disc springs in series per group, four groups in parallel; free stack height
+  8.80 mm. If the installed seat height is **7.40 mm**, each group is compressed 1.40 mm →
+  **≈ 7,595 N total** by the 180006 force–stroke curve (≈ 1,899 N per group). This is a nominal
+  cold spring force — not a measured value and not a leak-tight criterion.
+- **FE check**: axisymmetric `PLANE182` + `TARGE169/CONTA172` + `COMBIN39` spring, filler
+  E = 700 MPa, ν = 0.42, BISO 10.683 / 235.12 MPa, 13Cr shaft 215 GPa, µ = 0.18, no injection
+  pressure. If the **total tightening** is only 1.40 mm, part of it is consumed by packing
+  compression and the refined model reaches **6,539 N**; the seat-near-target case (1.63153 mm)
+  gives **7,598 N**.
+- Mesh: `joint` 993 elements → `refine` 3,385 elements; total reaction changes only ~0.05 %
+  (6,535.6 → 6,538.9 N at step 2; 7,594.9 → 7,598.2 N at step 3), local contact pressure is more
+  sensitive (R1 minimum 2.21 → 0.50 MPa; R3 peak 20.39 → 23.71 MPa). Peak equivalent plastic
+  strain ≈ 2.48 %.
+- Still open: bolt stretch, gland compliance, assembly tolerance, open-slit load path, thermal
+  strain, wear and PTFE creep. No leak-tightness or life is claimed.
+
+### B. `data/20261219_LCP-GF30工况核对/` — which boundary is valid for this machine?
+
+Report: `A22_LCP-GF30_工况核对.html` (plus `A22_几何复核.html`,
+`01_结构问题定位/A22_R08_结构问题详解.html` and its supporting scripts).
+
+- **Confirmed data only**: 100 T / Φ22 / 500 mm/s, maximum injection pressure 245 MPa, screw
+  0–300 rpm (equipment limits); production LCP-GF30 at 6–8 s per shot, 24 h → ≈ 3.37 million
+  shots per year. These are **not** the tail-seal pressure history.
+- **Isolated**: the 20 MPa boundary, the 40 °C viscosity data, the leak criterion and the wear
+  coefficient of the LSR 4370 work cannot be transferred directly.
+- **Next measurements needed**: the flow path from barrel feed / screw to R1 (melt, solid
+  particles, gas or lubricant), simultaneous pressures at the R1 front and at the discharge,
+  temperature near the packing, and shaft position/speed across plasticising, injection, holding
+  and retraction.
+- **Geometry findings from the STEP check**: shaft shoulder vs gland cone ≈ 12.70 mm apart; the
+  three ring cuts all face +X with nominal width 0.12 mm (bypass path worth checking); follower
+  vs ring axial gap 0.05 mm; spring flattening 1.40 mm vs guide-sleeve end faces 1.70 mm — a
+  0.30 mm margin, not usable compensation travel. A reference shaft in the old STEP conflicts
+  radially with the barrel (reference geometry, not proof of the real shaft).
+- The withdrawn FPP (9,550 N) and opening-slit data are **not** included here.
+
+Both folders were sanitised: machine-model tags and the vendor name were replaced by generic
+words (see the pattern used for the rest of this repository).

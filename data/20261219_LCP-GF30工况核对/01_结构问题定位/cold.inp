@@ -1,0 +1,25 @@
+/post1
+file,refine,rst
+set,3,last
+/show,png
+/gfile,1300
+/graphics,power
+/edge,1,1,0
+/triad,lbot
+/view,1,0.65,0.55,1
+/vup,1,y
+esel,s,type,,1
+esel,r,mat,,1,2
+/expand,18,axis,full,,10
+/pnum,mat,1
+/number,1
+/title,A22 R08 | Axisymmetric mesh | Shaft and packing | 180 deg expansion
+eplot
+/expand,0
+/view,1,0,0,1
+esel,s,type,,1
+/title,A22 R08 | Cold assembly | Section | Initial mesh
+eplot
+/show,close
+finish
+/exit,nosave
