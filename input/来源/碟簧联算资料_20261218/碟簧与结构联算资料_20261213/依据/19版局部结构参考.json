@@ -1,0 +1,389 @@
+{
+  "stage": "approved_scope_reference_comparison_complete",
+  "updated_at": "2026-12-07T11:36:39.345181+08:00",
+  "baseline": "19.zip",
+  "approved_scope_reference_limit_established": true,
+  "whole_mechanism_limit_established": false,
+  "certified_whole_machine_allowable_load": false,
+  "total_axial_first_yield_reference_N": 10968.60633040344,
+  "controlling_part": "R57S6_R56_R55_R54_R53_G24_CTX_R00_011_A22-23",
+  "control_peak_xyz_mm": [
+    -16.49827138,
+    -0.2388361754,
+    20.64999938
+  ],
+  "control_stress_MPa": 930.03251166588,
+  "reference_temperature_C": 20,
+  "CAD_changed": false,
+  "mesh_size_mm": 0.3,
+  "material_revision_user_approved": true,
+  "changed_washer_parts": [
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_062_A22-29_1_m",
+      "solver_material_id": 9,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 313.17512589812,
+      "Umax_mm": 0.24632882272124,
+      "peak_xyz_mm": [
+        30.6742038,
+        -36.5,
+        24.7556379
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_061_A22-29_1_p",
+      "solver_material_id": 10,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 208.32260462442,
+      "Umax_mm": 0.25255160209842,
+      "peak_xyz_mm": [
+        31.39794142,
+        36.5,
+        25.11601641
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_057_A22-29_0_m",
+      "solver_material_id": 14,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 188.23210081607,
+      "Umax_mm": 0.24506684467736,
+      "peak_xyz_mm": [
+        -34.16254082,
+        -36.5,
+        23.40424894
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_056_A22-29_0_p",
+      "solver_material_id": 15,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 200.03874560591,
+      "Umax_mm": 0.25154889859886,
+      "peak_xyz_mm": [
+        -32.60205858,
+        36.5,
+        25.11601641
+      ]
+    }
+  ],
+  "all_local_parts": [
+    {
+      "name": "R57S6_SERVICE_FOLLOWER_M",
+      "solver_material_id": 1,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "VM_MPa": 196.07970223799,
+      "Umax_mm": 0.035083793088334,
+      "peak_xyz_mm": [
+        -2.96062477,
+        -15.52013856,
+        4.5
+      ]
+    },
+    {
+      "name": "R57S6_SERVICE_FOLLOWER_P",
+      "solver_material_id": 2,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "VM_MPa": 196.41922808488,
+      "Umax_mm": 0.036403847505546,
+      "peak_xyz_mm": [
+        -2.96062477,
+        15.52013856,
+        4.5
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_140_R00_WASHER_MOVING_3",
+      "solver_material_id": 3,
+      "material": "V19_M02_C45_20C",
+      "reference_yield_MPa": 355.0,
+      "gland": false,
+      "VM_MPa": 87.215308960794,
+      "Umax_mm": 0.19291075950421,
+      "peak_xyz_mm": [
+        30.94646493,
+        -25.70027827,
+        26.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_125_R00_WASHER_MOVING_2",
+      "solver_material_id": 4,
+      "material": "V19_M02_C45_20C",
+      "reference_yield_MPa": 355.0,
+      "gland": false,
+      "VM_MPa": 85.971823348299,
+      "Umax_mm": 0.1887288227617,
+      "peak_xyz_mm": [
+        -30.98660127,
+        -26.0992442,
+        26.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_110_R00_WASHER_MOVING_1",
+      "solver_material_id": 5,
+      "material": "V19_M02_C45_20C",
+      "reference_yield_MPa": 355.0,
+      "gland": false,
+      "VM_MPa": 84.424051328275,
+      "Umax_mm": 0.20289004530466,
+      "peak_xyz_mm": [
+        -30.98660127,
+        26.0992442,
+        26.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_095_R00_WASHER_MOVING_0",
+      "solver_material_id": 6,
+      "material": "V19_M02_C45_20C",
+      "reference_yield_MPa": 355.0,
+      "gland": false,
+      "VM_MPa": 84.894423343889,
+      "Umax_mm": 0.20525738085262,
+      "peak_xyz_mm": [
+        30.94646493,
+        25.70027827,
+        26.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_064_A22-28_1_m",
+      "solver_material_id": 7,
+      "material": "V19_M04_Nut10_20C",
+      "reference_yield_MPa": null,
+      "gland": false,
+      "VM_MPa": 496.85517141694,
+      "Umax_mm": 0.26776640066241,
+      "peak_xyz_mm": [
+        30.58578644,
+        -36.5,
+        24.41421356
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_063_A22-28_1_p",
+      "solver_material_id": 8,
+      "material": "V19_M04_Nut10_20C",
+      "reference_yield_MPa": null,
+      "gland": false,
+      "VM_MPa": 480.16367069584,
+      "Umax_mm": 0.27178717727334,
+      "peak_xyz_mm": [
+        31.23463314,
+        36.5,
+        24.84775907
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_062_A22-29_1_m",
+      "solver_material_id": 9,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 313.17512589812,
+      "Umax_mm": 0.24632882272124,
+      "peak_xyz_mm": [
+        30.6742038,
+        -36.5,
+        24.7556379
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_061_A22-29_1_p",
+      "solver_material_id": 10,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 208.32260462442,
+      "Umax_mm": 0.25255160209842,
+      "peak_xyz_mm": [
+        31.39794142,
+        36.5,
+        25.11601641
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_060_A22-27_1",
+      "solver_material_id": 11,
+      "material": "V19_M03_Bolt10_9_20C",
+      "reference_yield_MPa": 940.0,
+      "gland": false,
+      "VM_MPa": 303.39182089914,
+      "Umax_mm": 0.28103439058656,
+      "peak_xyz_mm": [
+        32.0,
+        36.32038835,
+        25.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_059_A22-28_0_m",
+      "solver_material_id": 12,
+      "material": "V19_M04_Nut10_20C",
+      "reference_yield_MPa": null,
+      "gland": false,
+      "VM_MPa": 492.16325229634,
+      "Umax_mm": 0.26669088600553,
+      "peak_xyz_mm": [
+        -30.58578644,
+        -36.5,
+        24.41421356
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_058_A22-28_0_p",
+      "solver_material_id": 13,
+      "material": "V19_M04_Nut10_20C",
+      "reference_yield_MPa": null,
+      "gland": false,
+      "VM_MPa": 506.55220625735,
+      "Umax_mm": 0.27140947116031,
+      "peak_xyz_mm": [
+        -32.76536686,
+        36.5,
+        24.84775907
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_057_A22-29_0_m",
+      "solver_material_id": 14,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 188.23210081607,
+      "Umax_mm": 0.24506684467736,
+      "peak_xyz_mm": [
+        -34.16254082,
+        -36.5,
+        23.40424894
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_056_A22-29_0_p",
+      "solver_material_id": 15,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": false,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "VM_MPa": 200.03874560591,
+      "Umax_mm": 0.25154889859886,
+      "peak_xyz_mm": [
+        -32.60205858,
+        36.5,
+        25.11601641
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_055_A22-27_0",
+      "solver_material_id": 16,
+      "material": "V19_M03_Bolt10_9_20C",
+      "reference_yield_MPa": 940.0,
+      "gland": false,
+      "VM_MPa": 289.99854799453,
+      "Umax_mm": 0.27998142124831,
+      "peak_xyz_mm": [
+        -32.0,
+        36.21052632,
+        25.0
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_011_A22-23",
+      "solver_material_id": 17,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": true,
+      "VM_MPa": 930.03251166588,
+      "Umax_mm": 0.23548420759169,
+      "peak_xyz_mm": [
+        -16.49827138,
+        -0.2388361754,
+        20.64999938
+      ]
+    },
+    {
+      "name": "R57S6_R56_R55_R54_R53_G24_CTX_R00_003_A22-04",
+      "solver_material_id": 18,
+      "material": "V19_M01_42CrMo_QT_20C",
+      "reference_yield_MPa": 930.0,
+      "gland": true,
+      "VM_MPa": 906.07763523005,
+      "Umax_mm": 0.24301716823396,
+      "peak_xyz_mm": [
+        16.49999991,
+        0.0,
+        20.64999938
+      ]
+    }
+  ],
+  "actual_seat_forces_N": [
+    2742.1498281956,
+    2742.1497920752,
+    2742.1499454379,
+    2742.1497888565
+  ],
+  "M6_axial_reference": {
+    "maximum_each_N": 2742.1499454379,
+    "As_mm2": 20.1,
+    "nominal_axial_stress_MPa": 136.425370419796,
+    "bolt_proof_stress_reference_MPa": 830,
+    "each_nominal_proof_load_N": 16683.0,
+    "nut_grade10_supplier_nominal_proof_load_N": 20904.0,
+    "lower_nut_count": 8,
+    "native_nut_height_mm": 5.2,
+    "one_nut_per_branch_credited": true
+  },
+  "M4_rod_reference": {
+    "maximum_axial_force_N": 1964.6093556285,
+    "maximum_combined_nominal_thread_root_MPa": 273.74251420183293,
+    "reference_yield_MPa": 940,
+    "nut_supplier_reference_each_proof_N": 9131.199999999999,
+    "true_helical_thread_notch_or_stripping_FE_solved": false
+  },
+  "spring_and_original_limit_washers": {
+    "higher_force_proof_reference_N_each": 8670.4406803504,
+    "higher_force_proof_strength_utilization": 0.9427035988845353,
+    "higher_force_proof_all_audits_passed": true,
+    "near_target_actual_force_N_each": 2729.0886629322,
+    "near_target_strength_utilization": 0.2923158942061972,
+    "stack_materials_or_geometry_changed": false,
+    "comparison": "Existing original-stack higher solved load point exceeds every new branch demand; no linear force/stress interpolation is substituted for a solve",
+    "load_includes_original_stop_bypass_not_pure_disc_output": true
+  },
+  "definition": "20C approved local-reference load-path comparison plus approved nominal fastener checks; first reference yielding, not fracture or a safety-factored working load",
+  "limitations": [
+    "Current0.3mm mesh reference; sharp-corner stress and actual radii remain relevant",
+    "Material parameters are approved design references; actual heat treatment and certificates remain required",
+    "Actual helical threads, thread stripping, fatigue, and250..350C service are not certified",
+    "Original0..0.20mm spring elastic compensation output remains about230N total; larger stop-bypass force is a separate structural-load result"
+  ]
+}

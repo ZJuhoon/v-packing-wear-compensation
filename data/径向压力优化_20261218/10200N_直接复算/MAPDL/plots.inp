@@ -1,0 +1,32 @@
+/FILNAME,trial
+RESUME,trial,db
+/POST1
+FILE,trial,rst
+SET,5,LAST
+/SHOW,PNG
+/GFILE,1400
+/GRAPHICS,FULL
+/EDGE,1,1
+/VIEW,1,0,0,1
+/FOCUS,1,13.5,-10,0
+/DIST,1,12
+/TITLE,Three V rings - packing mesh - N mm MPa
+ESEL,S,TYPE,,1
+ESEL,R,MAT,,1
+EPLOT
+/TITLE,Three V rings - total displacement mm - 10200N 20MPa
+PLNSOL,U,SUM
+ALLSEL,ALL
+ESEL,S,TYPE,,3
+ESEL,R,REAL,,3,5
+ETABLE,CPR,CONT,PRES
+/TITLE,Inner lips - element contact pressure MPa - 10200N 20MPa
+PLETAB,CPR,NOAV
+ALLSEL,ALL
+ESEL,S,TYPE,,1
+ESEL,R,MAT,,1
+/TITLE,Three V rings - von Mises stress MPa - 10200N 20MPa
+PLNSOL,S,EQV
+/SHOW,CLOSE
+FINISH
+/EXIT,NOSAVE

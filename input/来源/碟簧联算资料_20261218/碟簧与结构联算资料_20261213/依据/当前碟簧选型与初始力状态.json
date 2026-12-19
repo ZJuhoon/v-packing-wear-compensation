@@ -1,0 +1,43 @@
+{
+  "selection_status": "confirmed by user on 2026-12-13",
+  "manufacturer": "Mubea",
+  "part": "180006",
+  "material": "51CrV4",
+  "dimensions_mm": {
+    "De": 28,
+    "Di": 10.2,
+    "t": 1.5,
+    "H0": 2.2,
+    "h0": 0.7
+  },
+  "groups": 4,
+  "series_discs_per_group": 4,
+  "parallel_discs_per_layer": 1,
+  "total_discs": 16,
+  "75pct_reference": {
+    "fraction_cone_height": 0.75,
+    "single_deflection_mm": 0.5249999999999999,
+    "catalog_single_force_N": 2723.0,
+    "theory_single_force_N": 2722.610748182092,
+    "relative_catalog_difference": -0.00014294962097249897,
+    "group_deflection_mm": 2.0999999999999996,
+    "four_group_catalog_force_N": 10892.0,
+    "classification": "catalog reference, not a chosen initial preload"
+  },
+  "initial_preload_confirmed": false,
+  "calculation_receipt": "C:\\Users\\user\\Documents\\Codex\\2026-12-07\\v20-fea\\outputs\\mubea180006_20261213\\calculation_receipt.json",
+  "CAD_updated": false,
+  "PPT_update_requested": false,
+  "initial_simulation_candidate_N": 3000.0,
+  "initial_simulation_candidate_per_group_N": 750.0,
+  "initial_simulation_group_theoretical_deflection_mm": 0.5150575656847216,
+  "installation_force_confirmed": false,
+  "initial_simulation_candidate_result": "C:\\Users\\user\\Documents\\Codex\\2026-12-07\\v20-fea\\preload_original_20261213\\initial_force_search_review\\review.json",
+  "previous_low_load_simulation_candidate_N": 500.0,
+  "candidate_mesh_convergence_completed": false,
+  "leakage_quantification_completed": false,
+  "candidate_role": "3000 N仅为历史试算点，优先推荐已撤回；初始预紧力F0未定。",
+  "preferred_initial_preload_N": null,
+  "preferential_recommendation_withdrawn": true,
+  "handoff_package": "outputs/seal_handoff_20261213"
+}

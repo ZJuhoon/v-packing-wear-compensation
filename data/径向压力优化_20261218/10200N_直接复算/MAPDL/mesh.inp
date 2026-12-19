@@ -1,0 +1,25 @@
+/FILNAME,trial
+RESUME,trial,db
+/POST1
+FILE,trial,rst
+SET,5,LAST
+/SHOW,PNG
+/GFILE,1800
+/GRAPHICS,FULL
+/TYPE,1,1
+/EDGE,1,0
+/VIEW,1,0,0,1
+/FOCUS,1,13.5,-10,0
+/DIST,1,10
+/TITLE,Three V rings - finite element mesh
+ESEL,S,TYPE,,1
+ESEL,R,MAT,,1
+EPLOT
+ALLSEL,ALL
+ESEL,S,TYPE,,1
+/DIST,1,18
+/TITLE,Axisymmetric assembly - solid mesh - shaft, packing, gland and supports
+EPLOT
+/SHOW,CLOSE
+FINISH
+/EXIT,NOSAVE

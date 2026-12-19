@@ -1,0 +1,361 @@
+{
+  "baseline": "20.zip",
+  "phase": "additional020",
+  "round": 1,
+  "force_N": 21633.836436253172,
+  "utilization": 0.9922275599202688,
+  "controlling_part": "A22R03_R56_R55_R54_R53_G24_CTX_R00_003_A22-04",
+  "parts": [
+    {
+      "reference_yield_MPa": 930.0,
+      "name": "A22R03_SERVICE_FOLLOWER_M",
+      "gland": false,
+      "body_id": 175,
+      "original_body_id": 9424,
+      "solver_material_id": 4,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 1.3144968807097878e-06,
+      "VM_MPa": 358.67247145489,
+      "Umax_mm": 0.024227762364445,
+      "peak_xyz_mm": [
+        1.98026509,
+        -15.67541228,
+        4.5
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "name": "A22R03_SERVICE_FOLLOWER_P",
+      "gland": false,
+      "body_id": 128,
+      "original_body_id": 9471,
+      "solver_material_id": 3,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 1.3144968807097518e-06,
+      "VM_MPa": 358.86934416471,
+      "Umax_mm": 0.027521116224956,
+      "peak_xyz_mm": [
+        -2.96062477,
+        15.52013856,
+        4.5
+      ]
+    },
+    {
+      "reference_yield_MPa": 355.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_140_R00_WASHER_MOVING_3",
+      "gland": false,
+      "body_id": 81,
+      "original_body_id": 9518,
+      "solver_material_id": 2,
+      "material": "V20_M02_C45_20C",
+      "CAD_volume_m3": 1.4123029774212923e-07,
+      "VM_MPa": 275.31398150529,
+      "Umax_mm": 0.286968120713,
+      "peak_xyz_mm": [
+        31.0,
+        -26.5,
+        26.0
+      ]
+    },
+    {
+      "reference_yield_MPa": 355.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_125_R00_WASHER_MOVING_2",
+      "gland": false,
+      "body_id": 59,
+      "original_body_id": 9540,
+      "solver_material_id": 1,
+      "material": "V20_M02_C45_20C",
+      "CAD_volume_m3": 1.4123029774212923e-07,
+      "VM_MPa": 264.97537519664,
+      "Umax_mm": 0.2803479879555,
+      "peak_xyz_mm": [
+        -31.0,
+        -26.5,
+        26.0
+      ]
+    },
+    {
+      "reference_yield_MPa": 355.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_110_R00_WASHER_MOVING_1",
+      "gland": false,
+      "body_id": 197,
+      "original_body_id": 9562,
+      "solver_material_id": 5,
+      "material": "V20_M02_C45_20C",
+      "CAD_volume_m3": 1.4123029774212923e-07,
+      "VM_MPa": 258.68465478984,
+      "Umax_mm": 0.28887839993144,
+      "peak_xyz_mm": [
+        -31.0,
+        26.5,
+        26.0
+      ]
+    },
+    {
+      "reference_yield_MPa": 355.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_095_R00_WASHER_MOVING_0",
+      "gland": false,
+      "body_id": 1557,
+      "original_body_id": 9584,
+      "solver_material_id": 14,
+      "material": "V20_M02_C45_20C",
+      "CAD_volume_m3": 1.4123029774212923e-07,
+      "VM_MPa": 286.92947783226,
+      "Umax_mm": 0.28176274839262,
+      "peak_xyz_mm": [
+        31.0,
+        26.5,
+        26.0
+      ]
+    },
+    {
+      "reference_yield_MPa": null,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_064_A22-28_1_m",
+      "gland": false,
+      "body_id": 1602,
+      "original_body_id": 9606,
+      "solver_material_id": 15,
+      "material": "V20_M04_Nut10_20C",
+      "CAD_volume_m3": 1.194754966842834e-07,
+      "VM_MPa": 804.13131063933,
+      "Umax_mm": 0.38471748069266,
+      "peak_xyz_mm": [
+        31.38196601,
+        -36.5,
+        24.90211303
+      ]
+    },
+    {
+      "reference_yield_MPa": null,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_063_A22-28_1_p",
+      "gland": false,
+      "body_id": 257,
+      "original_body_id": 9651,
+      "solver_material_id": 7,
+      "material": "V20_M04_Nut10_20C",
+      "CAD_volume_m3": 1.194754966842832e-07,
+      "VM_MPa": 695.58784065317,
+      "Umax_mm": 0.38234466301971,
+      "peak_xyz_mm": [
+        33.1755705,
+        36.5,
+        24.61803399
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_062_A22-29_1_m",
+      "gland": false,
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "body_id": 1617,
+      "original_body_id": 9696,
+      "solver_material_id": 16,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 9.5001761844555e-08,
+      "VM_MPa": 350.13418621155,
+      "Umax_mm": 0.35533250743643,
+      "peak_xyz_mm": [
+        33.85075777,
+        -36.5,
+        24.1894098
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_061_A22-29_1_p",
+      "gland": false,
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "body_id": 1535,
+      "original_body_id": 9711,
+      "solver_material_id": 13,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 9.500176184455545e-08,
+      "VM_MPa": 340.98374707117,
+      "Umax_mm": 0.351247637631,
+      "peak_xyz_mm": [
+        33.85075777,
+        36.5,
+        24.1894098
+      ]
+    },
+    {
+      "reference_yield_MPa": 940.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_060_A22-27_1",
+      "gland": false,
+      "body_id": 1475,
+      "original_body_id": 9726,
+      "solver_material_id": 11,
+      "material": "V20_M03_Bolt10_9_20C",
+      "CAD_volume_m3": 1.0807078728348262e-06,
+      "VM_MPa": 586.00347095309,
+      "Umax_mm": 0.39845921613247,
+      "peak_xyz_mm": [
+        31.76543482,
+        -36.23148148,
+        24.98619716
+      ]
+    },
+    {
+      "reference_yield_MPa": null,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_059_A22-28_0_m",
+      "gland": false,
+      "body_id": 1520,
+      "original_body_id": 9735,
+      "solver_material_id": 12,
+      "material": "V20_M04_Nut10_20C",
+      "CAD_volume_m3": 1.1947549668428335e-07,
+      "VM_MPa": 689.54671807006,
+      "Umax_mm": 0.38185703213644,
+      "peak_xyz_mm": [
+        -32.61803399,
+        -36.5,
+        24.90211303
+      ]
+    },
+    {
+      "reference_yield_MPa": null,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_058_A22-28_0_p",
+      "gland": false,
+      "body_id": 1635,
+      "original_body_id": 9780,
+      "solver_material_id": 18,
+      "material": "V20_M04_Nut10_20C",
+      "CAD_volume_m3": 1.1947549668428317e-07,
+      "VM_MPa": 703.75551923635,
+      "Umax_mm": 0.38528848757444,
+      "peak_xyz_mm": [
+        -30.8244295,
+        36.5,
+        24.61803399
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_057_A22-29_0_m",
+      "gland": false,
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "body_id": 212,
+      "original_body_id": 9825,
+      "solver_material_id": 6,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 9.5001761844555e-08,
+      "VM_MPa": 346.32404507027,
+      "Umax_mm": 0.35047285136915,
+      "peak_xyz_mm": [
+        -31.68690736,
+        -36.5,
+        25.17760717
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "approved_revision": "Four connection washers only; user approval 同意 on 2026-12-07",
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_056_A22-29_0_p",
+      "gland": false,
+      "hardness_requirement": "Retain300HV class; actual heat treatment and material certificate required",
+      "body_id": 1632,
+      "original_body_id": 9840,
+      "solver_material_id": 17,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 9.500176184455545e-08,
+      "VM_MPa": 321.88928607004,
+      "Umax_mm": 0.35631913641285,
+      "peak_xyz_mm": [
+        -33.85075777,
+        36.5,
+        24.1894098
+      ]
+    },
+    {
+      "reference_yield_MPa": 940.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_055_A22-27_0",
+      "gland": false,
+      "body_id": 1466,
+      "original_body_id": 9855,
+      "solver_material_id": 10,
+      "material": "V20_M03_Bolt10_9_20C",
+      "CAD_volume_m3": 1.0807078728348262e-06,
+      "VM_MPa": 572.03728565782,
+      "Umax_mm": 0.39912060051077,
+      "peak_xyz_mm": [
+        -32.23456518,
+        -36.23148148,
+        24.98619716
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_011_A22-23",
+      "gland": true,
+      "body_id": 797,
+      "original_body_id": 9864,
+      "solver_material_id": 8,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 2.0062039500408687e-05,
+      "VM_MPa": 916.26769202141,
+      "Umax_mm": 0.34064887623322,
+      "peak_xyz_mm": [
+        1.452528163,
+        -13.92444476,
+        8.71185988
+      ]
+    },
+    {
+      "reference_yield_MPa": 930.0,
+      "name": "A22R03_R56_R55_R54_R53_G24_CTX_R00_003_A22-04",
+      "gland": true,
+      "body_id": 864,
+      "original_body_id": 10446,
+      "solver_material_id": 9,
+      "material": "V20_M01_42CrMo_QT_20C",
+      "CAD_volume_m3": 2.006204123598894e-05,
+      "VM_MPa": 922.77163072585,
+      "Umax_mm": 0.3417404163132,
+      "peak_xyz_mm": [
+        1.452528163,
+        13.92444476,
+        8.71185988
+      ]
+    }
+  ],
+  "nodes": 521725,
+  "elements": 349837,
+  "reaction_N": 21633.29642014,
+  "balance_fraction": 2.496164352372432e-05,
+  "weak_force_fraction": 1.0291014879193505e-06,
+  "weak_energy_fraction": 1.404610107412704e-06,
+  "max_penetration_mm": 0.0014109649152185,
+  "numerical_checks_passed": true,
+  "M4_nominal_thread_root_MPa": 585.6571469661651,
+  "M4_axial_N": 3901.3224365328,
+  "M6_branch_N": 5408.459407361,
+  "first_yield_reference_only": true,
+  "certified_whole_machine_allowable_force": false,
+  "case": "C:\\Users\\user\\Documents\\Codex\\2026-12-07\\v20-fea\\solver_check020",
+  "previous_mesh_reference_N": 21633.836436253172,
+  "coarse_reference_N": 20466.256885924995,
+  "mesh_force_change_fraction": null,
+  "mesh_reference_review_passed": true,
+  "local_refinement_mm": 0.2,
+  "local_refinement_radius_mm": 1.5,
+  "previous_mesh_nodes": 501868,
+  "reused_spring_geometry_parts_identical": 24,
+  "spring_stop_strength_covered_by_reused_point": true,
+  "same_force_peak_utilization_change_fraction": 0.007426813368647034,
+  "mesh_comparison_definition": "At the same total applied force, compare peak material-strength utilization. The force targets themselves are equal and do not prove zero force-limit error.",
+  "first_yield_utilization_acceptance_band": [
+    0.99,
+    1.01
+  ],
+  "reference_force_is_solved_near_yield_point": true,
+  "exact_first_yield_threshold_solved": false,
+  "validated_at": "2026-12-07T23:02:09.777299+08:00",
+  "control_peak_xyz_mm": [
+    1.452528163,
+    13.92444476,
+    8.71185988
+  ]
+}

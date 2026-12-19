@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-13",
+  "initial_preload_selected_N": null,
+  "preferred_initial_preload_N": null,
+  "examples_not_recommendations_N": [
+    2400,
+    3000
+  ],
+  "spring": {
+    "manufacturer": "Mubea",
+    "part": "180006",
+    "material": "51CrV4",
+    "De_mm": 28.0,
+    "Di_mm": 10.2,
+    "thickness_mm": 1.5,
+    "free_height_mm": 2.2,
+    "cone_height_mm": 0.7,
+    "E_MPa": 206000.0,
+    "nu": 0.3,
+    "reference_temperature_C": 20,
+    "groups": 4,
+    "series_discs_per_group": 4,
+    "parallel_discs_per_layer": 1,
+    "total_discs": 16
+  },
+  "formula_K1": 0.777229879798865,
+  "formula_A_N": 7522.900273207739,
+  "structure_reference_V19_N": 10968.60633040344,
+  "V20_solved_reference_point_N": 21633.836436253172,
+  "V20_control_stress_MPa": 922.77163072585,
+  "whole_assembly_allowable_N": null,
+  "actual_gland_travel_mm": null,
+  "old_CAD_axial_box_gap_mm": 1.5,
+  "sources": [
+    {
+      "relative_path": "results/V20_capacity_reference.json",
+      "bytes": 11249,
+      "sha256": "8828ae2e2fe01d2aa448e0c09c914af09a784600ccd8ef02a88384f6cef30907",
+      "packaged_as": "依据/20版结构参考点.json"
+    },
+    {
+      "relative_path": "reference/approved_scope_reference_result.json",
+      "bytes": 12787,
+      "sha256": "56ea9db3519bdc08f3acc611801a093ae4d7f9bc22bfcb9cfb5c1a3fce0a9c0a",
+      "packaged_as": "依据/19版局部结构参考.json"
+    },
+    {
+      "relative_path": "reference/capacity_verification_audit.json",
+      "bytes": 21364,
+      "sha256": "9c71a85093b78bfa351f9f436b683e698279e75ff39a5e38b59f298806c88271"
+    },
+    {
+      "relative_path": "model21_review_20261213/native_geometry.json",
+      "bytes": 450726,
+      "sha256": "cce248452b316a849121fa100710912cc1a158c55d1858706f6f758c5b934c1a",
+      "packaged_as": "依据/21版CAD几何核对.json"
+    },
+    {
+      "relative_path": "reference/active_disc_spring_selection.json",
+      "bytes": 1803,
+      "sha256": "9613623c0b0670146b5d978c89c46032e28012deb3590814c4849fe41c9a8646",
+      "packaged_as": "依据/当前碟簧选型与初始力状态.json"
+    },
+    {
+      "relative_path": "preload_original_20261213/initial_force_search_review/review.json",
+      "bytes": 18233,
+      "sha256": "8cba84f97a6a2581b64769f5e1145d94ada5aa40e605f8c5aa335a728ffb996b",
+      "packaged_as": "依据/密封历史试算复核.json"
+    },
+    {
+      "relative_path": "ppt_zzr_recalc_20261210/source_assets/先读我_重算结论.txt",
+      "bytes": 4954,
+      "sha256": "e23a477cf8d6d7985e74365bef1d8adfc341d1a29fa097999cf3b5a725bee847"
+    }
+  ],
+  "public_sources": [
+    "https://mubea-discsprings.com/disc-spring-catalog/",
+    "https://tellerfedern-mubea.de/wp-content/uploads/2023/05/Mubea-Disc-Springs-Manual_2023_EN.pdf",
+    "https://www.easternia.com/mubea-180006"
+  ]
+}

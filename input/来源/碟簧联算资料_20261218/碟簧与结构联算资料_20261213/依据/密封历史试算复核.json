@@ -1,0 +1,568 @@
+{
+  "scope": "原100T课题，Φ22三道V型密封，20 MPa入口；未套用200T资料",
+  "spring": {
+    "manufacturer": "Mubea",
+    "part": "180006",
+    "material": "51CrV4",
+    "De_mm": 28.0,
+    "Di_mm": 10.2,
+    "thickness_mm": 1.5,
+    "free_height_mm": 2.2,
+    "cone_height_mm": 0.7,
+    "E_MPa": 206000.0,
+    "nu": 0.3,
+    "reference_temperature_C": 20,
+    "groups": 4,
+    "series_discs_per_group": 4,
+    "parallel_discs_per_layer": 1,
+    "total_discs": 16
+  },
+  "manufacturer_general_dynamic_preload_fraction": [
+    0.15,
+    0.2
+  ],
+  "corresponding_group_stroke_mm": [
+    0.42,
+    0.56
+  ],
+  "corresponding_four_group_force_N": [
+    2467.088335441222,
+    3248.9299867907725
+  ],
+  "manufacturer_range_is_not_a_leakage_threshold_or_a_universal_hard_minimum": true,
+  "force_3000": {
+    "per_group_N": 750,
+    "group_stroke_mm": 0.5150575656847216,
+    "single_stroke_mm": 0.1287643914211804,
+    "fraction_cone_height": 0.1839491306016863
+  },
+  "conditional_design_trial_N": 3000,
+  "design_trial_full_cycle_qualified_on_one_mesh": true,
+  "minimum_sealing_force_determined": false,
+  "installation_preload_approved": false,
+  "shared_assembly_hypothesis": {
+    "radial_interference_um": 20,
+    "nominal_follower_seating_mm": 0.05,
+    "old_script_seating_mm": 0.15,
+    "actual_assembly_history_confirmed": false
+  },
+  "source_ten_pressure_cases": {
+    "fixed_axial_preload_N": 176.03634282989,
+    "varied_quantity": "radial interference",
+    "cannot_be_used_as_a_force_vs_leakage_sweep": true
+  },
+  "trials": [
+    {
+      "case": "force500_ramp",
+      "target_total_N": 500.0,
+      "solver_stage": "completed_pending_validation",
+      "elapsed_s": 189.57,
+      "full_cycle_complete": true,
+      "physical_failure_inferred": false,
+      "contact": [
+        {
+          "phase": "initial",
+          "ring": 1,
+          "mean_contact_MPa": 7.913838966009526,
+          "min_quadratic_gap_um": -0.6377544532217233,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 2,
+          "mean_contact_MPa": 5.062681374699202,
+          "min_quadratic_gap_um": -0.5666048223869069,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 3,
+          "mean_contact_MPa": 4.51934826829702,
+          "min_quadratic_gap_um": -0.7052428324190174,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 1,
+          "mean_contact_MPa": 6.636557586027302,
+          "min_quadratic_gap_um": -0.37367193476178784,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 2,
+          "mean_contact_MPa": 5.032622754039605,
+          "min_quadratic_gap_um": -0.5601690090752953,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 3,
+          "mean_contact_MPa": 4.493827923619001,
+          "min_quadratic_gap_um": -0.6918188822329085,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 1,
+          "mean_contact_MPa": 5.7543203386361235,
+          "min_quadratic_gap_um": -0.46166913971206275,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 2,
+          "mean_contact_MPa": 4.785354479544463,
+          "min_quadratic_gap_um": -0.4442794545056472,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 3,
+          "mean_contact_MPa": 4.482294476287601,
+          "min_quadratic_gap_um": -0.6481320756659414,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 1,
+          "mean_contact_MPa": 7.063757580726084,
+          "min_quadratic_gap_um": -0.3825121612178024,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 2,
+          "mean_contact_MPa": 5.3258130992402615,
+          "min_quadratic_gap_um": -0.5453280450726794,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 3,
+          "mean_contact_MPa": 4.91485171398854,
+          "min_quadratic_gap_um": -0.8287852974273591,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 1,
+          "mean_contact_MPa": 5.239223786696182,
+          "min_quadratic_gap_um": -0.5031480192627669,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 2,
+          "mean_contact_MPa": 4.553329307313282,
+          "min_quadratic_gap_um": -0.4135436414838267,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 3,
+          "mean_contact_MPa": 4.337811718695241,
+          "min_quadratic_gap_um": -0.5675064004222463,
+          "closed_path": true
+        }
+      ],
+      "force_balances": [
+        {
+          "phase": "hold",
+          "applied_N": 500.0016,
+          "follower_N": 500.0368,
+          "follower_residual_fraction": 7.039977472078419e-05,
+          "global_residual_fraction": 0.00037799879040391343
+        },
+        {
+          "phase": "feed",
+          "applied_N": 500.0016,
+          "follower_N": 500.08029999999997,
+          "follower_residual_fraction": 0.00015739949632155047,
+          "global_residual_fraction": 0.00045292455064125823
+        },
+        {
+          "phase": "inject",
+          "applied_N": 500.0018,
+          "follower_N": 500.139,
+          "follower_residual_fraction": 0.0002743990121635704,
+          "global_residual_fraction": 0.0004613983389661194
+        },
+        {
+          "phase": "return",
+          "applied_N": 500.0015,
+          "follower_N": 499.13980000000004,
+          "follower_residual_fraction": 0.00172339482981548,
+          "global_residual_fraction": 0.0004417986746038063
+        }
+      ],
+      "all_sampled_phase_endpoints_closed": true,
+      "max_follower_residual_fraction": 0.00172339482981548,
+      "max_global_residual_fraction": 0.0004613983389661194,
+      "leakage_result_type": "Closed contact blocks the ideal smooth axisymmetric flow path at sampled endpoints. No separate CFD mass-flow solution or roughness model was run."
+    },
+    {
+      "case": "force500_mesh15_ramp",
+      "target_total_N": 500.0,
+      "solver_stage": "completed_pending_validation",
+      "elapsed_s": 346.0,
+      "full_cycle_complete": true,
+      "physical_failure_inferred": false,
+      "contact": [
+        {
+          "phase": "initial",
+          "ring": 1,
+          "mean_contact_MPa": 7.833631534076098,
+          "min_quadratic_gap_um": -0.36774555974616874,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 2,
+          "mean_contact_MPa": 5.053768721888783,
+          "min_quadratic_gap_um": -0.6311867035488916,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 3,
+          "mean_contact_MPa": 4.48749615947592,
+          "min_quadratic_gap_um": -0.7844259263816156,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 1,
+          "mean_contact_MPa": 6.582316673087406,
+          "min_quadratic_gap_um": -0.369492813137029,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 2,
+          "mean_contact_MPa": 5.021507696195704,
+          "min_quadratic_gap_um": -0.6234723415374788,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 3,
+          "mean_contact_MPa": 4.461886928559718,
+          "min_quadratic_gap_um": -0.775877755401666,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 1,
+          "mean_contact_MPa": 5.654778986271267,
+          "min_quadratic_gap_um": -0.46256173556403885,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 2,
+          "mean_contact_MPa": 4.777892054077402,
+          "min_quadratic_gap_um": -0.49460511262111595,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 3,
+          "mean_contact_MPa": 4.470642825118939,
+          "min_quadratic_gap_um": -0.7527131477012006,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 1,
+          "mean_contact_MPa": 6.8579738563548265,
+          "min_quadratic_gap_um": -0.3938799028898807,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 2,
+          "mean_contact_MPa": 5.282266926728483,
+          "min_quadratic_gap_um": -0.6096023393418193,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 3,
+          "mean_contact_MPa": 4.885898725078461,
+          "min_quadratic_gap_um": -0.8952940322775049,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 1,
+          "mean_contact_MPa": 5.185631806525708,
+          "min_quadratic_gap_um": -0.49837312118439037,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 2,
+          "mean_contact_MPa": 4.554003592217043,
+          "min_quadratic_gap_um": -0.45664415213764187,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 3,
+          "mean_contact_MPa": 4.311650003797979,
+          "min_quadratic_gap_um": -0.6399770160889773,
+          "closed_path": true
+        }
+      ],
+      "force_balances": [
+        {
+          "phase": "hold",
+          "applied_N": 500.0016,
+          "follower_N": 500.039,
+          "follower_residual_fraction": 7.479976064074794e-05,
+          "global_residual_fraction": 0.0014145954732946633
+        },
+        {
+          "phase": "feed",
+          "applied_N": 500.0015,
+          "follower_N": 500.7714,
+          "follower_residual_fraction": 0.0015397953806138719,
+          "global_residual_fraction": 0.0004321147036557262
+        },
+        {
+          "phase": "inject",
+          "applied_N": 500.0017,
+          "follower_N": 500.0837,
+          "follower_residual_fraction": 0.0001639994424018831,
+          "global_residual_fraction": 0.0004383985094449556
+        },
+        {
+          "phase": "return",
+          "applied_N": 500.0015,
+          "follower_N": 499.69370000000004,
+          "follower_residual_fraction": 0.0006155981532055125,
+          "global_residual_fraction": 0.0004227987316037435
+        }
+      ],
+      "all_sampled_phase_endpoints_closed": true,
+      "max_follower_residual_fraction": 0.0015397953806138719,
+      "max_global_residual_fraction": 0.0014145954732946633,
+      "leakage_result_type": "Closed contact blocks the ideal smooth axisymmetric flow path at sampled endpoints. No separate CFD mass-flow solution or roughness model was run."
+    },
+    {
+      "case": "force250_initial_search_v3",
+      "target_total_N": 250.0,
+      "solver_stage": "incomplete",
+      "elapsed_s": 282.78,
+      "full_cycle_complete": false,
+      "physical_failure_inferred": false
+    },
+    {
+      "case": "force3000_initial_robust_v1",
+      "target_total_N": 3000.0,
+      "solver_stage": "incomplete",
+      "elapsed_s": 168.32,
+      "full_cycle_complete": false,
+      "physical_failure_inferred": false
+    },
+    {
+      "case": "force3000_initial_stabilized_v1",
+      "target_total_N": 3000.0,
+      "solver_stage": "incomplete",
+      "elapsed_s": 180.48,
+      "full_cycle_complete": false,
+      "physical_failure_inferred": false
+    },
+    {
+      "case": "force3000_initial_mesh15_v1",
+      "target_total_N": 3000.0,
+      "solver_stage": "completed_pending_validation",
+      "elapsed_s": 481.23,
+      "full_cycle_complete": true,
+      "physical_failure_inferred": false,
+      "contact": [
+        {
+          "phase": "initial",
+          "ring": 1,
+          "mean_contact_MPa": 8.58836255928796,
+          "min_quadratic_gap_um": -0.3478928524852832,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 2,
+          "mean_contact_MPa": 6.364818463345723,
+          "min_quadratic_gap_um": -0.47331307163389624,
+          "closed_path": true
+        },
+        {
+          "phase": "initial",
+          "ring": 3,
+          "mean_contact_MPa": 8.36421923472478,
+          "min_quadratic_gap_um": -0.826526850669751,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 1,
+          "mean_contact_MPa": 7.374891544148581,
+          "min_quadratic_gap_um": -0.3740640010952362,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 2,
+          "mean_contact_MPa": 6.339935642679663,
+          "min_quadratic_gap_um": -0.4537831369955114,
+          "closed_path": true
+        },
+        {
+          "phase": "hold",
+          "ring": 3,
+          "mean_contact_MPa": 8.359233080855878,
+          "min_quadratic_gap_um": -0.825498857071949,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 1,
+          "mean_contact_MPa": 7.509466934022526,
+          "min_quadratic_gap_um": -0.4567462471490513,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 2,
+          "mean_contact_MPa": 7.0322197457819415,
+          "min_quadratic_gap_um": -0.47029412095866974,
+          "closed_path": true
+        },
+        {
+          "phase": "feed",
+          "ring": 3,
+          "mean_contact_MPa": 9.12290718591042,
+          "min_quadratic_gap_um": -0.9820692928492747,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 1,
+          "mean_contact_MPa": 9.462688212555964,
+          "min_quadratic_gap_um": -0.3721427276256435,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 2,
+          "mean_contact_MPa": 8.123614618620943,
+          "min_quadratic_gap_um": -0.6016864759779139,
+          "closed_path": true
+        },
+        {
+          "phase": "inject",
+          "ring": 3,
+          "mean_contact_MPa": 10.126951805821399,
+          "min_quadratic_gap_um": -1.1783895283592472,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 1,
+          "mean_contact_MPa": 7.124698472476987,
+          "min_quadratic_gap_um": -0.49466446466560077,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 2,
+          "mean_contact_MPa": 7.126254361004461,
+          "min_quadratic_gap_um": -0.45521131662873415,
+          "closed_path": true
+        },
+        {
+          "phase": "return",
+          "ring": 3,
+          "mean_contact_MPa": 9.178216670840678,
+          "min_quadratic_gap_um": -0.9081533685879606,
+          "closed_path": true
+        }
+      ],
+      "force_balances": [
+        {
+          "phase": "hold",
+          "applied_N": 3000.052,
+          "follower_N": 3000.0519999999997,
+          "follower_residual_fraction": 1.515798229118909e-16,
+          "global_residual_fraction": 0.00025086231838641535
+        },
+        {
+          "phase": "feed",
+          "applied_N": 3000.053,
+          "follower_N": 3000.027,
+          "follower_residual_fraction": 8.666513558207114e-06,
+          "global_residual_fraction": 8.726845825722698e-05
+        },
+        {
+          "phase": "inject",
+          "applied_N": 3000.054,
+          "follower_N": 3000.367,
+          "follower_residual_fraction": 0.00010433145536717068,
+          "global_residual_fraction": 9.049837102926569e-05
+        },
+        {
+          "phase": "return",
+          "applied_N": 3000.051,
+          "follower_N": 2999.779,
+          "follower_residual_fraction": 9.066512535951373e-05,
+          "global_residual_fraction": 8.656519505837274e-05
+        }
+      ],
+      "all_sampled_phase_endpoints_closed": true,
+      "max_follower_residual_fraction": 0.00010433145536717068,
+      "max_global_residual_fraction": 0.00025086231838641535,
+      "leakage_result_type": "Closed contact blocks the ideal smooth axisymmetric flow path at sampled endpoints. No separate CFD mass-flow solution or roughness model was run."
+    }
+  ],
+  "sources": [
+    "https://tellerfedern-mubea.de/wp-content/uploads/2023/05/Mubea-Disc-Springs-Manual_2023_EN.pdf#page=27",
+    "https://www.spirol.com/resources/white-papers/how-deflection-range-affects-the-performance-of-disc-springs/",
+    "https://www.easternia.com/mubea-180006"
+  ],
+  "packing_stress_and_plastic_strain": [
+    {
+      "load_step": 3.0,
+      "time": 2.0,
+      "max_element_VM_MPa": 12.794153152,
+      "max_element_plastic_equivalent_strain": 0.0150329818425
+    },
+    {
+      "load_step": 4.0,
+      "time": 3.0,
+      "max_element_VM_MPa": 12.1962619431,
+      "max_element_plastic_equivalent_strain": 0.0150329818425
+    },
+    {
+      "load_step": 5.0,
+      "time": 4.0,
+      "max_element_VM_MPa": 12.3520021537,
+      "max_element_plastic_equivalent_strain": 0.0150329818425
+    },
+    {
+      "load_step": 6.0,
+      "time": 5.0,
+      "max_element_VM_MPa": 12.2080948701,
+      "max_element_plastic_equivalent_strain": 0.0150329818425
+    },
+    {
+      "load_step": 7.0,
+      "time": 6.0,
+      "max_element_VM_MPa": 12.5420785339,
+      "max_element_plastic_equivalent_strain": 0.0150329818425
+    }
+  ],
+  "maximum_packing_plastic_equivalent_strain": 0.0150329818425,
+  "maximum_packing_element_VM_MPa": 12.794153152,
+  "not_a_no_damage_certificate": true,
+  "mesh_convergence_at_3000_completed": false
+}

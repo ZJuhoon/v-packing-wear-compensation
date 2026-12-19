@@ -163,3 +163,73 @@ axisymmetric result).
 ![Contact pressure on the section](figures/gallery/section_contact_demo.png)
 
 *Method: ANSYS MAPDL, axisymmetric contact + FPP; post-processing in Python.*
+
+---
+
+## Update 2026-12-18 — radial-pressure optimisation, 3D solid check, cycle-time wear
+
+Three new studies were added on 2026-12-18, each in its own folder under `data/`.
+
+### A. Radial-pressure optimisation — `data/径向压力优化_20261218/`
+
+*Can a higher preload raise the radial contact pressure enough to extend the adjustment interval?*
+
+- **Within the given disc-spring theoretical curve, no scheme reaches 25–40 MPa full-band average
+  on all three lips.** The 25–40 MPa targets would need 24.85–41.84 kN total force — beyond the
+  curve and outside the linear-elastic material range.
+- Scored by the **R3 continuous axial contact band** (≥ 0.50 mm window, the minimum element
+  pressure inside the window, then the best window): about **26 MPa** is the local-pressure
+  candidate. At **10.2 kN** total force the band-guaranteed pressure is 26.26 MPa, the estimated
+  initial R3 wear is 14.78 µm/day, the first adjustment is due after ≈ **24.5 h**, and after
+  re-tightening to the curve end (+0.83 kN, ≈ 0.19 mm) the next trigger is at ≈ 31.8 h cumulative.
+- **These intervals are not guaranteed**: a 0.75 mm band window or a local-wear estimate from the
+  window pressure shortens them to ≈ 18.5 h; spring hysteresis is ignored.
+- Mesh check group at the same force levels reads 24.66 / 29.59 / 34.55 / 39.52 MPa against the
+  target 25–40 MPa (deviation 0.34–0.48 MPa).
+- Contents: `分析说明.md` (full table of every load step: force, gland stroke, R1–R3 pressure,
+  ≥22 MPa band width, force-balance residual), `四档压力对比.png`, `R3接触带.png`, the 10 200 N
+  direct-recalculation set (`10200N_直接复算/`: MAPDL deck `trial.inp`, `charts.py`, contact
+  CSVs, result atlas PDF, 3D view PDF) and the 26 MPa selection check (`26MPa_预紧力核对/`:
+  `replay.py`, `筛选复算.csv`, selection PDF).
+
+### B. 3D solid contact check at 10,200 N / 20 MPa — `data/三维实体复算_10200N_20261218/`
+
+*Does the 2D axisymmetric 26.3 MPa represent the whole R3 ring?*
+
+| Variant | What it is | Sector range (MPa) | Sector mean (MPa) | Sectors reaching 26.3 MPa | Full-band mean (MPa) |
+|---|---|---:|---:|---:|---:|
+| `split32` | 20 µm interference, 32 sectors, split | 9.45–29.18 | **23.97** | 8/32 | 20.53 |
+| `nominal32` | nominal Ø22 bore | 7.65–22.06 | 18.59 | 0/32 | 17.04 |
+| `solid32` | no split, contrast | — | — | — | 23.51 (same band) |
+| `full36` | finer mesh, different seating path | — | — | — | 25.32 |
+
+- **The local 2D value is an upper-bound view, not a ring average.** The weakest continuous
+  ≥ 0.5 mm band is 9.57 MPa (split32) and 8.28 MPa (nominal32); the pressure varies strongly
+  around the circumference.
+- Element peak 44.64 MPa (split32) / 24.41 MPa (nominal32); contact penetration ≤ ~1.5 µm;
+  axial reaction matches the applied load within ≈ 0.04 N.
+- Model: solid 185 + CONTA174 / TARGE170, rebuilt from the seal-core STEP (143 BREPs, 27272
+  nodes / 32704 elements), E = 700 MPa, ν = 0.42, µ = 0.18, 20 MPa inlet face pressure.
+- **Static only** — no fluid coupling, creep or dynamic friction/wear, so it cannot judge
+  through-leakage or life.
+- Contents: `复核说明.md`, `三维实体结果.pdf`, `三维压力对照.csv`, `原带位置逐扇区.csv`, and per
+  variant: stress / displacement / contact plots, `内唇单元数据.csv`, unfolded (展开) maps.
+
+### C. Cycle-time wear recalculation — `data/工作循环6至8秒_磨损复算_20261218/`
+
+- Takt 6 / 7 / 8 s per shot → 14 400 / 12 343 / 10 800 shots per day; slip **0.581534 m per shot**
+  (200 rpm feed 1 s + 100 mm injection + 100 mm retracting at 200 rpm).
+- Per-shot wear ≈ 0.0703656 × radial contact pressure (MPa) nm; at fixed 20 MPa that is
+  15.2 / 17.4 / 20.3 µm per day for 8 / 7 / 6 s takt.
+- The table covers 4.3–85 MPa; 35 MPa and above are linear extrapolations. `k_s = 1.21×10⁻⁷
+  mm³/(N·m)` is still an assumed coefficient — **the coefficient and the counter-surface of this
+  machine are not calibrated**.
+
+### New inputs — `input/来源/碟簧联算资料_20261218/`
+
+Disc-spring / structure coupled-calculation package of 2026-12-13: `01_碟簧与补紧换算.xlsx`,
+`02_结构与行程联算说明.docx`, `03_碟簧理论曲线.csv` (force–travel curve used above),
+`04_典型力值查数.csv`, `05_联算数据接口.csv`, `06_碟簧力与压缩量.png` and the JSON basis files.
+
+> All three studies are **engineering estimates with stated assumptions** — no bench validation.
+> The solver databases, CAD models and ZIP packages are not committed.
