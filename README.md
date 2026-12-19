@@ -233,3 +233,48 @@ Disc-spring / structure coupled-calculation package of 2026-12-13: `01_碟簧与
 
 > All three studies are **engineering estimates with stated assumptions** — no bench validation.
 > The solver databases, CAD models and ZIP packages are not committed.
+
+---
+
+## Update 2026-12-19 — 3D first-leak estimate at 10,200 N (`data/20261219_三维首漏复算_Leak10/`)
+
+*How many cycles until the **3D** seal leaks?* The alarm is the first time the cumulative outlet
+mass over the most recent **1 000 complete cycles** reaches **10 mg**.
+
+**Main case: ≈ 31 400 cycles, at an equivalent single-side radial wear of ≈ 29 µm on all three
+rings.** At fixed thousand-cycle weighing the first over-limit batch is 31 001–32 000.
+
+| Wear (µm) | Cumulative cycles | Fixed-state rate (mg / 1000 cycles) |
+|---:|---:|---:|
+| 0 | 0 | 0.410 |
+| 14 | 13 792 | 0.0160 |
+| 20 | 20 528 | 0.00251 |
+| 28 | 30 201 | 6.610 |
+| 30 | 32 790 | 19.145 |
+| 40 | 47 301 | 204.29 |
+
+- **Model** — the 360° seal sub-assembly is rebuilt from the STEP section: three cuts of 0.12 mm
+  in the same direction, 20 µm initial interference, `SOLID185` + `CONTA174`, 32 circumferential
+  sectors, linear elastic E = 700 MPa, ν = 0.42, µ = 0.18. Seating by displacement, then the gland
+  force is held at **10 200 N** and the inlet is loaded with 20 MPa.
+- **Leak path** — `ray.py` computes the gap between the deformed shaft surface and the lip surface
+  in narrow angular strips; `paths.py` chains the three rings in series and counts only
+  continuous paths; 1 024 strips are a post-processing refinement of the 32-sector structural
+  mesh. Rheology of LSR 4370 at 40 °C from `phase_flow.py` / `leak_physics.py`; cycle transport
+  from `cycle_leak.py`; the cut is integrated separately (`flow.py`, 8 s static).
+- **Cycle** — rotation, injection and rotation-retraction 1 s each (100 mm axial, 200 rpm), then
+  5 s at rest. Near the threshold the leakage is dominated by the retraction carrying silicone.
+- **What moves the number** — 256 / 512 / 1 024 strips give ≈ 31 240 / 31 171 / 31 401 cycles;
+  excluding strips whose narrowest gap is ≤ 0.1 µm or ≤ 0.5 µm gives ≈ 31 691 or 34 337 cycles
+  (sensitivity, not a confidence interval). Whole-element STAT screening and GAP screening
+  disagree at 40 µm (≈ 0 vs 248 mg / 1000 cycles), so local mixed contact matters.
+  Doubling the wear coefficient halves the cycles to reach the same wear.
+
+> Static/kinematic decoupling — no pressure penetration, gap change during axial motion, mixed
+> bypass or roughness; measured wear coefficient and retraction carry-over are still missing.
+> The analysis scripts are in the companion repository under `builders/leak_3d/`.
+
+Contents: `首漏复算.md`, `summary.csv`, `leak_check.csv`, `gap_only.csv`, `rolling.csv`, `check.log`;
+sub-study notes and their figures (`Comp/`, `Extended/`, `ForceTest/`, `Restore/`, `Reset957/`,
+`R326/`, `Direct3/`); and `GF30/` — three selection PDFs, 21 sheets and `FabDigit.xlsx`
+(30 % glass-filled variant check).
