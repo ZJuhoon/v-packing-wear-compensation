@@ -1,0 +1,72 @@
+from pathlib import Path
+import math
+p=Path('speed');p.mkdir(exist_ok=True)
+for name,pressure,cap in [('p150',150,360),('p245',245,360),('limit',245,200)]:
+ m=2*0.01*(2*math.pi/.02)**2
+ load=pressure*121*math.pi
+ inertia=(m+120)*.5/.017
+ force=cap*2*2*math.pi*.9/.02
+ print(name,m,load,inertia,force,(load+inertia)*.02/(4*math.pi*.9))
+ s=f'''/prep7
+! SI units. 2 identical axes reflected to one coordinate.
+et,1,mass21
+keyopt,1,3,2
+r,1,{m}
+r,2,120
+et,2,combin14
+keyopt,2,2,1
+r,3,5e8,38000
+n,1,0,0,0
+n,2,0,0,0
+type,1
+real,1
+e,1
+real,2
+e,2
+type,2
+real,3
+e,1,2
+d,all,uy
+d,all,uz
+finish
+/solu
+antype,trans
+trnopt,full
+outres,all,all
+autots,off
+timint,on
+kbc,1
+ic,2,ux,{-load/5e8},0
+f,1,fx,{load}
+f,2,fx,-{load}
+time,0.0001
+nsubst,1
+solve
+timint,on
+
+kbc,0
+'''
+ for t,fac,count in [(2,1,20),(17,1,150),(19,0,20),(39,0,200),(41,-1,20),(56,-1,150),(58,0,20),(68,0,100)]:
+  s+=f'time,{(t+.1)/1000:.7f}\nf,1,fx,{load+fac*min(force-load,inertia)}\nnsubst,{count}\nsolve\n'
+ s+='''finish
+save
+/post26
+nsol,2,2,v,x
+nsol,3,2,u,x
+nsol,4,1,v,x
+nsol,5,1,u,x
+store,merge
+*dim,ts,array,681,5
+vget,ts(1,1),1
+vget,ts(1,2),2
+vget,ts(1,3),3
+vget,ts(1,4),4
+vget,ts(1,5),5
+*cfopen,'''+name+''',dat
+*vwrite,ts(1,1),ts(1,2),ts(1,3),ts(1,4),ts(1,5)
+(5e20.10)
+*cfclos
+finish
+/exit,nosave
+'''
+ (p/(name+'.inp')).write_text(s)

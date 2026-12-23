@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>M11 轴系干涉定位与修改建议</title>
+<style>body{background:#eef3f6;color:#1a364e;font:17px/1.75 "Microsoft YaHei",sans-serif;max-width:1080px;margin:auto}section{background:white;padding:4%;margin:18px 0}h1,h2{line-height:1.35}h2{color:#125f69}img,svg{width:100%}small{color:#4c677e}aside{padding:14px 20px;border-left:5px solid #be321b;background:#fff3ec}table{border-collapse:collapse;width:100%}th,td{text-align:left;border-bottom:1px solid #dfe7ed;padding:8px}th{background:#eff5f7}article{padding:18px;background:#edf5f6}button,a{display:inline-block;background:#164766;color:white;padding:7px 12px;border:0;text-decoration:none;font:inherit;border-radius:4px;margin:3px}input{width:60%;vertical-align:middle}b{color:#a73221}button{cursor:pointer}li{margin-bottom:9px}@media print{section{break-before:page;margin:0}article,table,svg{break-inside:avoid}button,a,input{display:none}}</style>
+<section><small>100 T　·　Φ22　·　LCP-GF30　·　M11 R57S6　/　射出子装配局部坐标</small>
+<h1>主轴在哪里干涉，先改哪个零件？</h1>
+<aside>最先核对 M01_144。它在总装中已解析并可见，但名称包含 REF_ORIGINAL_SHAFT_UNMODIFIED。若实际制造轴另有版本，应换入工作轴复查，避免按参考件改坏料筒或压盖。</aside>
+<p><a href="M11_3D.html">打开可旋转的三维局部图 ↗</a>　将两份 HTML 放在同一目录下，浏览器支持 WebGL 即可离线查看。</p>
+<h2>01　保存位置已有螺棱干涉</h2><img src="IMG_A">
+<p>主轴 M01_144 与料筒 M01_165 同轴。螺棱半径 11.50 mm，孔半径 11.00 mm。每侧超出 0.50 mm，直径差 1.00 mm，所以仅调整同轴度或向前后移动几毫米，都无法消除整段冲突。若按图刚性装配，螺棱会碰壁，强行旋转或往复有刮伤、卡滞风险。</p>
+<h3>修改顺序</h3><ol><li>用生产螺杆图纸核对螺棱顶径、光轴外径及料筒最小内径。先排除 Φ23 与 Φ22 不同规格零件误配。</li><li>若保留 Φ22 料筒，优先重新设计配套螺杆。所需单边冷态名义间隙记作 c，则螺棱目标外径为 22 − 2c。直接减到 Φ22 仍是名义零间隙。用热态最小孔径与最大螺棱直径差的一半，扣除偏心、跳动和受载挠曲后，仍须满足工作间隙。复查螺槽深度、耐磨层及塑化回流。</li><li>若保留 Φ23 螺棱，应另行校核匹配料筒、止逆件、射出排量与推力。不要仅扩大现有料筒。光轴与孔配合段也需独立检查。</li></ol>
+</section>
+<section><h2>02　压盖在相对前移后才与轴肩干涉</h2><img src="IMG_B">
+<p>总装保存位置取为 0，保持 M01_016 与 M01_024 固定。轴沿 −Z 向喷嘴运动。M01_144 的 Φ22 直段到 Z=24.00 mm 后，以 30° 半角扩至 Φ32。压盖的内锥面也为 30°，入口在 Z=12.60 mm 附近。随着主轴前进，较粗的轴肩进入内锥面，两个相同斜率的面沿一圈同时相碰。</p>
+<table><tr><th>相对前移 mm</th><th>上半重叠 mm³</th><th>下半重叠 mm³</th><th>位置</th></tr>
+<tr><td>0 / 12.70</td><td>0</td><td>0</td><td>12.70 近似贴合，不代表有工作余量</td></tr>
+<tr><td>12.80</td><td>17.83</td><td>17.83</td><td>内锥面</td></tr>
+<tr><td>15.00</td><td>366.95</td><td>366.95</td><td>内锥面和后续过渡段</td></tr>
+<tr><td>16.00</td><td>490.39</td><td>490.39</td><td>另出现 Φ22.4 小孔处的重叠</td></tr></table>
+<p>较靠近填料的 Φ22.4 孔段位于 Z=4.50 至 8.80 mm。轴肩到达该孔的理论前移量约为 24 − 8.8 + 0.2 / tan30° ≈ 15.55 mm。只扩大这段孔，不能消除更早出现的内锥面干涉。</p></section>
+<section><h2>03　怎么修改轴肩位置</h2>
+<article><strong>局部轴向剖面　·　仅示上侧轮廓，尺寸单位 mm</strong><br>
+<label>相对前移 <input id="s" type=range min=0 max=20 step=.1 value=15> <b id="v"></b></label><br>
+<button onclick="setD(0)">原轴肩</button><button onclick="setD(3)">试算后移 3 mm</button><button onclick="s.value=12.7;setD(0)">查看初碰</button>
+<svg viewBox="0 0 900 350" id="fig"></svg><div id="res"></div></article>
+<p>计算采用内锥面母线上的点（Z=11.73923，R=11.25359），将该直线延长至 R=11，得到 Z≈11.30。主轴锥面在 R=11 时 Z=24，故两锥面名义相碰的相对位移为 24 − 11.30 = 12.70 mm。剖面图简化了端部倒角与圆弧，重叠体积以 SolidWorks 实体求交为准。</p>
+<h3>优先按实际行程决定是否需要修改</h3>
+<ol><li>标出计量后退端、射出终点与压盖随动量。所需的是相对保存位置的最大向前位移 S，不能直接代入约 100 mm 理论总行程。如果保存位置已是射出终点，继续前移的碰撞可能不属于工作范围。</li>
+<li>若确需更大前移量，优先延长 Φ22 直段，将轴肩往驱动端移。原锥度不变时，理论后移量至少为 max(0, S − 12.70 + 轴向设计余量)。例如 S=15 时，后移 2.30 只达到贴合。试算后移 3.00 后，名义轴向余量约 0.70。此例不含公差、热伸长及动态超调，不能直接下发加工。</li>
+<li>若驱动端限制轴肩后移，可以按全行程扫掠包络重新设计两半压盖的内锥面和过渡圆角。保留填料支承面与导向功能，复核剩余壁厚、紧固孔、碟簧座、预紧力传递和密封间隙。若需要大幅增加行程，应重新布置轴与压盖。</li>
+<li>改版后先做含极限公差和热变形的全行程干涉检查，再校核新轴肩的应力、疲劳与密封。不要通过强行压装或加大预紧力消除几何冲突。</li></ol>
+<small>依据为 M11_001 下的 M11_002 及原配料筒。实体求交取自 SolidWorks，图片为其几何数据的三维重绘截图。红色螺棱按孔半径筛选；压盖图使用上半求交体并镜像展示下半，下半另行求交核对。未改原始 CAD，未将刚性重叠换算为碰撞力。</small></section>
+<script>
+let D=0,s=document.getElementById('s'),fig=document.getElementById('fig')
+function setD(d){D=d;let S=+s.value,L=24-S+D,k=Math.sqrt(3),X=z=>40+32*z,Y=r=>270-(r-10)*27;
+let path=a=>a.map(([x,y])=>X(x)+','+Y(y)).join(' ')
+let shaft=z=>Math.min(16,11+Math.max(z-L,0)/k)
+let cap=[[4.5,11.2],[8.8,11.2],[8.6,14],[12.6,14],[12.6,11+(12.6-11.3)/k],[19.381,15.665],[20.65,16.5],[25,16.5],[25,18],[4.5,18]]
+let line=Array.from({length:501},(_,i)=>[i/20,shaft(i/20)])
+let a='<polygon points="'+path(cap)+'" fill="#68a3c8"/><polygon points="'+path([...line,[25,9],[0,9]])+'" fill="#95a6b1"/>'
+for(let [z,r] of line){
+let t=z>=4.5&&z<=8.8?11.2:z>=12.6&&z<=19.38?11+(z-11.3)/k:z>19.38&&z<20.65?15.665+(z-19.38)*.835/1.27:30
+if(r>t+.00001)a+='<rect x="'+X(z)+'" y="'+Y(r)+'" width="1.8" height="'+27*(r-t)+'" fill="#d43523"/>'}
+for(let z of [0,4.5,8.8,12.6,19.38,25])a+='<text x="'+X(z)+'" y="326" text-anchor="middle">'+z+'</text>'
+fig.innerHTML=a+'<text x="202" y="84" fill="white">压盖</text><text x="55" y="281">主轴</text><text x="820" y="346">Z</text><text x="40" y="30" fill="#b02314">红色表示局部重叠</text><text x="500" y="30">轴肩向驱动侧后移 '+D+' mm</text>'
+v.textContent=S.toFixed(2)+' mm'
+let gap=12.7+D-S
+res.textContent='相对锥面初碰位置，'+(Math.abs(gap)<.0001?'两锥面名义贴合。':gap<0?'已超过 '+(-gap).toFixed(2)+' mm。':'尚余 '+gap.toFixed(2)+' mm。')+'  此值仅指轴向位移。'}
+s.oninput=()=>setD(D);setD(0)
+</script></html>

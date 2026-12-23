@@ -1,0 +1,72 @@
+<!doctype html><meta charset=utf-8><title>M11 R57S6　干涉定位</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:"Microsoft YaHei",sans-serif;background:#edf2f6;color:#153049}main{position:relative;width:1200px;height:780px;background:linear-gradient(#fff,#edf3f7);overflow:hidden;transform-origin:0 0}canvas{position:absolute;top:100px;left:0}header{position:absolute;top:26px;left:42px;font-size:16px;color:#287579;letter-spacing:2px}h1{font-size:31px;margin:6px 0;letter-spacing:0;color:#17334b}aside{position:absolute;top:30px;right:42px;text-align:right;font-size:16px;color:#53677b}b{font-size:29px;color:#bf3425}footer{position:absolute;bottom:0;background:#14334e;color:white;font-size:17px;width:100%;padding:16px 40px;line-height:1.7}svg{position:absolute;left:0;top:0;pointer-events:none}nav{position:fixed;bottom:0;left:0;width:100%;background:white;padding:10px;text-align:center}button{padding:8px 12px;border:1px solid #a9bbc8;background:#f6fafc;border-radius:6px;font-size:15px;margin:3px;cursor:pointer}canvas{cursor:grab;touch-action:none}</style>
+<main><canvas></canvas><header></header><aside></aside><svg width="1200" height="780"></svg><footer></footer></main><nav><button id=a>① 螺棱与料筒</button><button id=b>② 轴肩与压盖</button><button id=c>显示 / 隐藏外件</button><button id=d>恢复视角与标注</button>　拖动旋转 · 滚轮缩放</nav>
+<script type=module>
+import * as T from 'data:text/javascript;base64,LIBRARY'
+const data=GEOMETRY, $=x=>document.querySelector(x), V=T.Vector3
+let scene,cam,r=new T.WebGLRenderer({canvas:$('canvas'),antialias:true,alpha:true,preserveDrawingBuffer:true}),A=true,angle,tilt,mag,labels,outer,focus,show=true
+r.setSize(1200,560);r.setPixelRatio(1.6);r.localClippingEnabled=true
+function geo(n){
+let bytes=Uint8Array.from(atob(data[n]),c=>c.charCodeAt(0)),g=new T.BufferGeometry()
+g.setAttribute('position',new T.BufferAttribute(new Float32Array(bytes.buffer),3));g.computeVertexNormals();return g}
+let parts=Object.fromEntries(Object.keys(data).map(k=>[k,geo(k)]))
+function obj(name,color,opacity=1,clip=[]){
+let mat=new T.MeshStandardMaterial({color,metalness:.22,roughness:.53,side:T.DoubleSide,opacity,transparent:opacity<1,depthWrite:opacity==1,clippingPlanes:clip})
+let mesh=new T.Mesh(parts[name],mat);scene.add(mesh);return mesh}
+function init(mode){
+A=mode;show=true;angle=A?.26:.40;tilt=A?.28:.34;mag=1;labels=true
+scene=new T.Scene();let w=A?118:118
+cam=new T.OrthographicCamera(-w/2,w/2,w*560/2400,-w*560/2400,.1,1300)
+focus=new V(0,0,A?-521:15)
+scene.add(new T.HemisphereLight(0xf7fcff,0xb2c4d4,1.7))
+for(let [x,y,z,p] of [[-5,7,-2,2.1],[4,3,2,1.6],[-3,-2,1,.55]]){let l=new T.DirectionalLight(0xffffff,p);l.position.set(x,y,z);scene.add(l)}
+let shaft=obj('144',0xa6b6c3);shaft.position.z=A?0:-15
+outer=[]
+if(A){
+shaft.material.onBeforeCompile=s=>{
+s.vertexShader='varying vec3 loc;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nloc=position;')
+s.fragmentShader='varying vec3 loc;\n'+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nif(length(loc.xy)>11.0) diffuseColor.rgb=vec3(0.97,0.047,0.012);')}
+let clip=[new T.Plane(new V(0,0,1),558),new T.Plane(new V(0,0,-1),484),new T.Plane(new V(0,-1,0),6)]
+outer.push(obj('165',0x167ca9,.23,clip))
+let shell=new T.CylinderGeometry(11,11,74,128,1,true);shell.rotateX(Math.PI/2);parts.bore=shell
+let bore=obj('bore',0x037db2,.12);bore.position.z=-521;outer.push(bore)
+for(let z of [-558,-484]){let g=new T.TorusGeometry(11,.115,8,96);parts.edge=g;let ring=obj('edge',0x036c97);ring.position.z=z;outer.push(ring)}
+}else{
+for(let n of ['016','024']){let m=obj(n,0x17719d,.18,[new T.Plane(new V(1,0,0),3)]);outer.push(m)}
+for(let i of [-1,1]){let m=obj('hit',0xf03517);m.scale.y=i;m.material.polygonOffset=true;m.material.polygonOffsetFactor=-4;m.material.polygonOffsetUnits=-8;m.material.emissive.setHex(0x670905)}
+}
+$('header').innerHTML='M11  /  R57S6　　'+(A?'01　保存位置':'02　固定压盖，轴向喷嘴前移 15 mm')+'<h1>'+(A?'螺棱外径超过料筒内孔':'轴肩锥面进入压盖内侧台阶')+'</h1>'
+$('aside').innerHTML=(A?'整段实体求交体积':'上下半压盖合计重叠体积')+'<br><b>'+(A?'1,213.17':'733.91')+' mm³</b>'
+$('footer').innerHTML=A?'红色为超出 Φ22 内孔的螺棱表面。蓝色圆环标出孔径，料筒局部剖开并透明显示。<br>局部展示 Z = −558 至 −484 mm 的料筒。整段干涉体沿轴向分布于 Z = −662 至 −334.2 mm。':'红色为前移 15 mm 的重叠区域，上下各约 366.95 mm³。压盖局部剖开并透明显示。<br>固定压盖时，前移 12.7 mm 未检出重叠，12.8 mm 已重叠。此图不代表实际射出起点或最大行程。'
+draw()}
+function draw(){
+cam.position.set(-Math.cos(angle)*Math.cos(tilt),Math.sin(tilt),Math.sin(angle)*Math.cos(tilt)).multiplyScalar(600).add(focus)
+cam.lookAt(focus);cam.zoom=mag;cam.updateProjectionMatrix();outer.forEach(m=>m.visible=show);r.render(scene,cam)
+let svg=$('svg');svg.innerHTML=''
+function tag(p,x,y,str,col='#164766'){
+let v=p.project(cam),u=(v.x+1)*600,t=380-v.y*280
+let width=str.length*19+22, cx=x+width/2, cy=y+19
+svg.innerHTML+='<path d="M'+u+','+t+' L'+cx+','+cy+'" stroke="'+col+'" stroke-width="2" fill="none"/><circle cx="'+u+'" cy="'+t+'" r="5" fill="'+col+'" stroke="white" stroke-width="2"/><rect x="'+x+'" y="'+y+'" rx="5" width="'+width+'" height="38" fill="'+col+'"/><text x="'+cx+'" y="'+(y+26)+'" fill="white" text-anchor="middle" font-size="18">'+str+'</text>'}
+if(!labels)return
+if(A){
+let pos=parts['144'].attributes.position,p,dist=1e5
+for(let i=0;i<pos.count;i++){let v=new V().fromBufferAttribute(pos,i),d=v.distanceTo(new V(-9,6,-516));if(v.x*v.x+v.y*v.y>131.8&&d<dist){p=v;dist=d}}
+tag(p,620,141,'螺棱 Φ23　单边重叠 0.50 mm','#bb301f')
+tag(new V(-11,0,-558),40,175,'料筒内孔 Φ22')
+tag(new V(-8,0,-488),860,560,'主轴 M01_144')
+}else{
+tag(new V(-14,4,16.4),442,135,'干涉区　轴肩与内台阶','#bb301f')
+tag(new V(-10,2,-5),40,190,'主轴 Φ22 直段')
+tag(new V(0,21,24),905,225,'上半压盖 M01_016')
+tag(new V(0,-21,23),888,550,'下半压盖 M01_024')
+svg.innerHTML+='<path d="M330 555H107l15 -9m-15 9l15 9" fill="none" stroke="#18646e" stroke-width="4"/><text x="110" y="590" font-size="19" fill="#18646e">向喷嘴前移（−Z）</text>'
+}}
+let canvas=$('canvas')
+canvas.onpointerdown=e=>canvas.setPointerCapture(e.pointerId)
+canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId)){angle-=e.movementX*.009;tilt=Math.max(-1.45,Math.min(1.45,tilt+e.movementY*.008));labels=false;draw()}}
+canvas.onwheel=e=>{e.preventDefault();mag=Math.max(.3,Math.min(5,mag*Math.exp(-e.deltaY*.001)));labels=false;draw()}
+$('#a').onclick=()=>init(true);$('#b').onclick=()=>init(false);$('#c').onclick=()=>{show=!show;labels=false;draw()};$('#d').onclick=()=>init(A)
+function size(){$('main').style.transform='scale('+Math.min(innerWidth/1200,(innerHeight-65)/780)+')'}
+onresize=size;size();init(true);window.ready=true
+</script>
+

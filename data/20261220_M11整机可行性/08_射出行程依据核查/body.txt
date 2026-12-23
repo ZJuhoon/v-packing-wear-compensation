@@ -1,0 +1,20 @@
+ISldWorks a=(ISldWorks)app;
+int e=0,w=0;
+a.SetCurrentWorkingDirectory(dir);
+using(var f=new StreamWriter("mates.txt")){
+f.AutoFlush=true;
+foreach(string pref in new string[]{"M11_001","M11_002","M01_013","M11_seal_assembly"}){
+var file=Directory.GetFiles(dir,pref+"*.SLDASM")[0];
+ModelDoc2 m=a.OpenDoc6(file,2,3,"",ref e,ref w);
+f.WriteLine(pref+" "+e+" "+w+" "+string.Join(",",(string[])m.GetConfigurationNames()));
+Feature feat=(Feature)m.FirstFeature();
+while(feat!=null){string k=feat.GetTypeName2();if(k=="MateGroup"){
+Feature sub=(Feature)feat.GetFirstSubFeature();int count=0;
+while(sub!=null){count++;f.WriteLine("mate "+sub.Name+" "+sub.GetTypeName2());sub=(Feature)sub.GetNextSubFeature();}
+f.WriteLine("mates "+count);}
+else if(k.Contains("Mate")||k.Contains("Motion")||k.Contains("Limit"))f.WriteLine(k+" "+feat.Name);
+feat=(Feature)feat.GetNextFeature();}
+foreach(Component2 c in (object[])((AssemblyDoc)m).GetComponents(true)){
+string n=c.Name2;if(n.Contains("M01_144")||n.Contains("M01_013")||n.Contains("M11_00")||n.Contains("M01_016")||n.Contains("M01_024")||n.Contains("M01_165")||n.Contains("M01_145")||n.Contains("120XV_MACHINE"))f.WriteLine(n+" fixed="+c.IsFixed());}
+f.WriteLine("end "+pref);
+}}

@@ -333,3 +333,71 @@ Report: `A22_LCP-GF30_工况核对.html` (plus `A22_几何复核.html`,
 
 Both folders were sanitised: machine-model tags and the vendor name were replaced by generic
 words (see the pattern used for the rest of this repository).
+
+---
+
+## Update 2026-12-23 — M11 machine feasibility, clamping / injection-speed check, XV 100 T review
+
+Three studies produced on 2026-12-20/21 are added under `data/`.
+
+### A. `data/20261220_M11整机可行性/` — M11 R57S6 injection-unit & preload feasibility
+
+Report: `M11_R57S6_射出与预紧可行性.html` (also `03_.../M11_3D.html`,
+`M11_干涉定位与修改说明.html`, `04_.../M11_位置.html`, `07_.../M11_纵剖定位.html`).
+
+- **Geometry conflicts of the reference shaft.** Screw flight radius 11.50 mm vs barrel bore
+  11.00 mm → local radial overlap **0.50 mm** (solid intersection 1 213 mm³). The shaft shoulder
+  starts entering the gland small bore at about **12.7 mm** forward travel (12.8 mm gives
+  17.8 mm³ overlap). The saved assembly position may already be near the injection end, so
+  12.7 mm cannot be read as the total stroke. A working shaft has to be re-checked against
+  thermal expansion, eccentricity, tolerance and back-flow.
+- **Disc-spring preload cannot be fixed from the drawing alone.** Four groups, each four discs,
+  OD 18 / ID 10 / thickness 0.60 mm, stack height 4.00 mm. With an assumed free height of
+  1.05 / 1.10 / 1.15 / 1.20 mm the four groups give 250.0 / 506.5 / 769.1 / 1 037.7 N.
+  Only a measured load–deflection curve can pin the initial force.
+- Also: the 38 cm³ theoretical shot volume ≈ 100 mm displacement (stroke-evidence check); the
+  full-assembly STEP was reviewed (1 149 parts, 1 919 instances) — a 3D annotation report
+  marks the interference locations and a proposed change.
+- Contents: 73 files (12.6 MB) — HTML reports, section / interference PNGs, ANSYS input decks
+  and result images, SolidWorks-related scripts. CAD, solver databases and the 245 MB zip are
+  not included.
+
+### B. `data/20261221_M11锁模与射速校核/` — 980 kN clamping & 500 mm/s electric injection
+
+Report: `M11_980kN与500射速校核.html`.
+
+| Part / loading window | Peak equivalent stress (MPa) | Note |
+|---|---:|---|
+| Upper plate, 455 mm | 110.9 | centred square load |
+| Upper plate, 250 mm | 130.9 | assumed smaller contact |
+| Lower plate, 100×75 pad | 69.5 | 4 support pads |
+| Turntable, 455 mm | 134.8 | centred load |
+| Turntable, 250 mm | **441.9** (tet: 434.2) | **highest risk** — small contact patch |
+
+- **980 kN** rated clamping force; the smaller (250 mm) loading window concentrates load between
+  the four pads — assumed case, not evidence the part has yielded.
+- **500 mm/s electric injection**: the 150 / 245 MPa figures are assumed load and spec maximum,
+  not a mould-flow prediction; servo torque at speed, screw speed limit and acceleration must be
+  verified before a full-load / full-speed acceptance.
+- Contents: report, 37 result images, small result CSVs, 22 geometry / check scripts.
+  Solver databases (`.db/.rst`), STEP parts and the withdrawn earlier version are not included.
+
+### C. `data/20261220_XV射台与模板校核/` — 100 T platen & injection-unit preliminary check
+
+Report: `XV_100T_ANSYS.html`; tables `velocity.csv`, `plate.csv`.
+
+- **980 kN centred**: hole-edge max principal tension 97.8 MPa, compression magnitude 122.9 MPa,
+  Mises 114.1 MPa. **1176 kN (1.2× assumed load)**: 117.4 / 147.5 / 137.0 MPa.
+  Offset + eccentric load cases are also tabulated.
+- **500 mm/s** dynamic response calculated under stated assumptions; mesh convergence at
+  980 kN centred: max |Uz| = 0.2875 / 0.2879 / 0.2883 mm for 26 / 17 / 12 mm meshes,
+  Mises peak 114.1 / 112.7 / 114.1 MPa.
+- Still open: real material grade / strength, mould support footprint, servo capability, melt
+  load, boundary conditions — no strength or speed sign-off is claimed.
+- Contents: HTML report, 3 figures (`compression.png`, `tension.png`, `preview.png`), CSVs,
+  scripts and the small `.inp` decks for m1 / m2 / m3 / speed.
+
+> The three studies are **engineering reviews with stated assumptions** — no bench validation.
+> Local absolute paths were replaced by `<study-dir>` / `<input-dir>` / `<study-root>`, and the
+> full assembly file name by `M11_seal_assembly.SLDASM`; machine / part codes (M11, R57S6, XV)
+> are kept because the reports refer to them throughout.

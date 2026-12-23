@@ -1,0 +1,22 @@
+M11_001 0 128 默认
+mates 0
+M01_145_G24_ORIG_00_V55LSR-22SC1279433-1 fixed=False
+M11_002_A22_R03_SEAL_ASSEMBLY-1 fixed=False
+end M11_001
+M11_002 0 128 VALVES_CLOSED
+mate 重合2 MateCoincident
+mate 重合3 MateCoincident
+mates 2
+M01_144_G24_CTX_REF_ORIGINAL_SHAFT_UNMODIFIED-1 fixed=False
+M01_013_G24_CTX_A22_R00_MOVING_GLAND-1 fixed=False
+end M11_002
+M01_013 0 128 默认
+mates 0
+M01_016_G24_CTX_R00_003_A22-04-1 fixed=False
+M01_024_G24_CTX_R00_011_A22-23-1 fixed=False
+end M01_013
+M11_seal_assembly 0 128 默认
+mates 0
+120XV_MACHINE_FIXED_REFERENCE-1 fixed=False
+M11_001_A22_SERVICE_FULL_ASSEMBLY-1 fixed=False
+end M11_seal_assembly

@@ -1,0 +1,41 @@
+from pathlib import Path
+for i,h in enumerate([1,.25]):
+ s=f'''/prep7
+/title,M11 165 - smooth OD105 bore22 - closed end 245 MPa
+et,1,183
+keyopt,1,3,1
+mp,ex,1,206000
+mp,prxy,1,.3
+rectng,11,52.5,0,20
+mshape,0,2d
+mshkey,1
+esize,{h}
+amesh,all
+nsel,s,loc,y,0
+d,all,uy,0
+nsel,s,loc,y,20
+sf,all,pres,-245*121/(52.5**2-121)
+nsel,s,loc,x,11
+sf,all,pres,245
+allsel
+finish
+/solu
+solve
+finish
+/post1
+set,last
+nsel,s,loc,x,11
+nsel,r,loc,y,10
+prnsol,s,prin
+prnsol,u,comp
+allsel
+/show,png
+/gfile,1400
+/edge,1,0
+plnsol,s,eqv
+/show,close
+save
+finish
+/exit,nosave
+'''
+ Path(f'b{i}.inp').write_text(s)
